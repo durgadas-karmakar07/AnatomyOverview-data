@@ -1,0 +1,10 @@
+# Blender and raw source files stay out of the repository
+*.blend
+*.blend1
+
+# Logs, editors and OS files
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
