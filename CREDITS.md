@@ -39,3 +39,11 @@ None yet.
 ## Structured data
 
 `structures.json` is generated from the Z-Anatomy object names and group labels (see above). Body regions come from the "Main divisions" collections of the same file. The `kind` of each part is a first guess from its name and system and will be checked against sourced data.
+
+### Latin names
+
+| Source | Authors | Licence | Use |
+| --- | --- | --- | --- |
+| [TA2.csv in the Z-Anatomy repository](https://github.com/Z-Anatomy/Models-of-human-anatomy/blob/ba601dcd58059ae2d8502fc712e0743efaaf6c02/TA2.csv), revision `ba601dcd58` (13 May 2026) | Compiled by the Z-Anatomy team from Terminologia Anatomica, 2nd edition (TA2), by the Federative International Programme for Anatomical Terminology (FIPAT) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (Z-Anatomy) | The `latin` and `ta2` fields of `structures.json` |
+
+The Latin name and TA2 number are matched to each structure by its English name, imported on 6 December 2026. Names are only cleaned where the meaning stays the same (outer brackets, `*`, a trailing quote or full stop); muscle attachment areas such as "Adductor longus (insertion)" have no Latin name of their own and get none. The source, revision, licence and import date are also stored in `structures.json` under `sources.latin`.
