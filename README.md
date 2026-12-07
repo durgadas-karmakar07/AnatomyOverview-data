@@ -6,11 +6,11 @@
 
 ## Layout
 
-| Path              | Contents                                                                                      |
-| ----------------- | --------------------------------------------------------------------------------------------- |
-| `models/`         | Compressed `.glb` files, one per body system, each in a desktop and a lighter phone version   |
-| `content/`        | One JSON file per structure, with source and licence for every text block (not added yet)     |
-| `structures.json` | Index of every structure: id, name, kind, system, regions, side, parent, children, model part |
+| Path              | Contents                                                                                                                 |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| `models/`         | Compressed `.glb` files, one per body system, each in a desktop and a lighter phone version                              |
+| `content/`        | One JSON file per structure, with source and licence for every text block (not added yet)                                |
+| `structures.json` | Index of every structure: id, name, Latin name and TA2 number, kind, system, regions, side, parent, children, model part |
 
 ## Models
 
