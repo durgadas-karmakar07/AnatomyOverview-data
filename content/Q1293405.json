@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "id": "Q1293405",
+  "name": "Lumbar region",
+  "structures": [
+    "lumbar-region-left",
+    "lumbar-region-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Lumbar",
+      "url": "https://en.wikipedia.org/w/index.php?title=Lumbar&oldid=1242110729",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Lumbar&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1242110729,
+      "revisionDate": "2024-08-25T01:52:02Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In tetrapod anatomy, lumbar is an adjective that means of or pertaining to the abdominal segment of the torso, between the diaphragm and the sacrum."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Description",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The actual spinal cord terminates between vertebrae one and two of this series, called L1 and L2. The nervous tissue that extends below this point are individual strands that collectively form the cauda equina. In between each lumbar vertebra a nerve root exits, and these nerve roots come together again to form the largest single nerve in the human body, the sciatic nerve. The sciatic nerve runs through the back of each leg and into the feet. This is why a disorder of the low back that affects a nerve root, such as a spinal disc herniation, can cause pain that radiates along the sciatic nerve (sciatica) down into the foot."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

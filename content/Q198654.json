@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "id": "Q198654",
+  "name": "Pineal gland",
+  "structures": [
+    "pineal-gland"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Pineal gland",
+      "url": "https://en.wikipedia.org/w/index.php?title=Pineal_gland&oldid=1386418550",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Pineal_gland&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1386418550,
+      "revisionDate": "2026-11-18T12:13:18Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Pineal gland",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Pineal_gland&oldid=9568617",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Pineal_gland&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 9568617,
+      "revisionDate": "2024-05-28T16:25:41Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The pineal gland (also called the pineal body) is a small endocrine gland in the brain of most vertebrates. It produces melatonin, a serotonin-derived hormone, which modulates sleep patterns following the diurnal cycles. The shape of the gland resembles a pine cone, which gives it its name."
+          },
+          {
+            "type": "p",
+            "text": "The pineal gland is located in the epithalamus, near the center of the brain, between the two hemispheres, tucked in a groove where the two halves of the thalamus join. It is one of the neuroendocrine secretory circumventricular organs in which capillaries are mostly permeable to solutes in the blood."
+          },
+          {
+            "type": "p",
+            "text": "The pineal gland is present in almost all vertebrates, but is absent in protochordates, in which there is a simple pineal homologue. The hagfish, archaic vertebrates, lack a pineal gland. In some species of amphibians and reptiles, the gland is linked to a light-sensing organ, variously called the parietal eye, the pineal eye or the third eye. Reconstruction of the biological evolution pattern suggests that the pineal gland was originally a kind of atrophied photoreceptor that developed into a neuroendocrine organ."
+          },
+          {
+            "type": "p",
+            "text": "Galen in the 2nd century C.E. could not find any functional role and regarded the gland as a structural support for the brain tissue. He gave the name konarion, meaning small cone or pinecone, which during the Renaissance was translated into Latin as pinealis. The 17th-century philosopher René Descartes regarded the gland as the primary locus of mind-body interaction, describing it as the \"principal seat of the soul\"."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The pineal gland is a small endocrine gland in the middle of the brain of humans and other vertebrates. It makes and releases the hormone named melatonin."
+          },
+          {
+            "type": "p",
+            "text": "There is almost no melatonin in the blood in the daytime. At the end of the day, melatonin in the blood allows sleepiness in humans and other animals which sleep at night. There is melatonin in the blood all night, while the person or animal is sleeping. In the morning, there is less and less melatonin in the blood. When light enters the eyes, the melatonin of the blood goes away."
+          },
+          {
+            "type": "p",
+            "text": "Some people have circadian rhythm sleep disorders which make them sleepy much earlier or much later than normal. The most common one is Delayed Sleep-Phase Disorder (DSPD, or Delayed Sleep-Phase Syndrome, DSPS). People with DSPD usually go to bed at 3 in the morning or later but they sleep normally for at least eight hours."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The pineal gland is a pine cone-shaped (hence the name), unpaired midline brain structure. It is reddish-gray in colour and about the size of a grain of rice (5–8 mm) in humans. It forms part of the epithalamus. It is attached to the rest of the brain by a pineal stalk. The ventral lamina of the pineal stalk is continuous with the posterior commissure, and its dorsal lamina with the habenular commissure."
+          },
+          {
+            "type": "h",
+            "text": "Location"
+          },
+          {
+            "type": "p",
+            "text": "It normally lies in a depression between the two superior colliculi. It is situated between the laterally positioned thalamic bodies, and posterior to the habenular commissure. It is located in the quadrigeminal cistern behind the third ventricle, enclosing the pineal recess."
+          },
+          {
+            "type": "h",
+            "text": "Afferents"
+          },
+          {
+            "type": "p",
+            "text": "The afferent nerve supply of pineal gland is by the nervus conarii which receives postganglionic sympathetic afferents from the superior cervical ganglion, and parasympathetic afferents from the pterygopalatine ganglia and otic ganglia. According to research on animals, neurons of the trigeminal ganglion that are involved in pituitary adenylate cyclase-activating peptide neuropeptide signaling project the gland."
+          },
+          {
+            "type": "h",
+            "text": "Neural pathway for melatonin production"
+          },
+          {
+            "type": "p",
+            "text": "The canonical neural pathway regulating pineal melatonin production begins in the eye with the intrinsically photosensitive ganglion cells of the retina which project inhibitory GABAergic efferents to the paraventricular nucleus of hypothalamus via the retinohypothalamic tract. The paraventricular nucleus in turn projects to the superior cervical ganglia, which finally projects to the pineal gland. Darkness thus leads to disinhibition of the paraventricular nucleus, leading it to activate pineal gland melatonin production by way of the superior cervical ganglia."
+          },
+          {
+            "type": "h",
+            "text": "Microanatomy"
+          },
+          {
+            "type": "p",
+            "text": "The pineal body in humans consists of a lobular parenchyma of pinealocytes surrounded by connective tissue spaces. The gland's surface is covered by a pial capsule."
+          },
+          {
+            "type": "p",
+            "text": "The pineal gland consists mainly of pinealocytes, but four other cell types have been identified. As it is quite cellular (in relation to the cortex and white matter), it may be mistaken for a neoplasm."
+          },
+          {
+            "type": "h",
+            "text": "Symmetry"
+          },
+          {
+            "type": "p",
+            "text": "In the zebrafish the pineal gland does not straddle the midline, but shows a left-sided bias. In humans, functional cerebral dominance is accompanied by subtle anatomical asymmetry."
+          }
+        ]
+      }
+    },
+    "bloodSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Blood supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Unlike most of the mammalian brain, the pineal gland is not isolated from the body by the blood–brain barrier system; it has profuse blood flow, second only to the kidney, supplied from the choroidal branches of the posterior cerebral artery."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The human pineal gland grows in size until about 1–2 years of age, remaining stable thereafter, although its weight increases gradually from puberty onwards. The abundant melatonin levels in children are believed to inhibit sexual development, and pineal tumors have been linked with precocious puberty. When puberty arrives, melatonin production is reduced."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A principal function of the pineal gland is to produce melatonin, which has various functions in the central nervous system, the most important of which is to help modulate sleep patterns; melatonin production is stimulated by darkness and inhibited by light. Intrinsically photosensitive retinal ganglion cells in the retina detect light and send this signal to the suprachiasmatic nucleus (SCN), synchronizing the SCN to the day-night cycle. Fibers then relay the daylight information to the paraventricular nuclei and spinal cord via the sympathetic nervous system to the superior cervical ganglia, and then to the pineal gland."
+          },
+          {
+            "type": "h",
+            "text": "Regulation of the pituitary gland"
+          },
+          {
+            "type": "p",
+            "text": "Studies on rodents suggest that the pineal gland influences the pituitary gland's secretion of the sex hormones, follicle-stimulating hormone (FSH), and luteinizing hormone (LH). Pinealectomy performed on rodents produced no change in pituitary weight, but caused an increase in the concentration of FSH and LH within the gland."
+          },
+          {
+            "type": "p",
+            "text": "The pineal gland contains receptors for the regulatory neuropeptide endothelin 1, which, when injected in picomolar quantities into the lateral cerebral ventricle, causes a calcium-mediated increase in pineal glucose metabolism."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Calcification"
+          },
+          {
+            "type": "p",
+            "text": "Calcification of the pineal gland is typical in young adults, and has been observed in children as young as two years of age. Pineal gland calcification is detrimental to its ability to synthesize melatonin, although it remains inconclusive whether pineal calcification causes sleep problems."
+          },
+          {
+            "type": "p",
+            "text": "The calcified gland is often seen in skull X-rays. Calcification rates vary widely by country and correlate with an increase in age, with calcification occurring in an estimated 40% of Americans by age seventeen. Calcification of the pineal gland is associated with corpora arenacea, also known as \"brain sand\"."
+          },
+          {
+            "type": "h",
+            "text": "Tumors"
+          },
+          {
+            "type": "p",
+            "text": "Tumors of the pineal gland are called pinealomas. These tumors are rare and 50% to 70% are germinomas that arise from sequestered embryonic germ cells. Histologically they are similar to testicular seminomas and ovarian dysgerminomas."
+          },
+          {
+            "type": "p",
+            "text": "A pineal tumor can compress the superior colliculi and pretectal area of the dorsal midbrain, producing Parinaud's syndrome. Pineal tumors also can cause compression of the cerebral aqueduct, resulting in a noncommunicating hydrocephalus. Other manifestations are the consequence of their pressure effects and consist of visual disturbances, headache, mental deterioration, and sometimes dementia-like behaviour."
+          },
+          {
+            "type": "p",
+            "text": "These neoplasms are divided into three categories: pineoblastomas, pineocytomas, and mixed tumors, based on their level of differentiation, which, in turn, correlates with their neoplastic aggressiveness. The clinical course of patients with pineocytomas is prolonged, averaging up to several years. The position of these tumors makes them difficult to remove surgically."
+          },
+          {
+            "type": "h",
+            "text": "Other conditions"
+          },
+          {
+            "type": "p",
+            "text": "The morphology of the pineal gland differs markedly in different pathological conditions. For instance, it is known that its volume is reduced in both obese patients and those with primary insomnia."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

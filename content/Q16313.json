@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "id": "Q16313",
+  "name": "Temporal bone",
+  "structures": [
+    "temporal-bone-left",
+    "temporal-bone-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Temporal bone",
+      "url": "https://en.wikipedia.org/w/index.php?title=Temporal_bone&oldid=1363102419",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Temporal_bone&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1363102419,
+      "revisionDate": "2026-07-08T01:53:12Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Temporal bone",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Temporal_bone&oldid=11082123",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Temporal_bone&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 11082123,
+      "revisionDate": "2026-11-23T15:59:09Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q16313",
+      "url": "https://www.wikidata.org/w/index.php?title=Q16313&oldid=2574345820",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574345820,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The temporal bone is a paired bone situated at the sides and base of the skull, lateral to the temporal lobe of the cerebral cortex."
+          },
+          {
+            "type": "p",
+            "text": "The temporal bones are overlaid by the sides of the head known as the temples where four of the cranial bones fuse. Each temple is covered by a temporal muscle. The temporal bones house the structures of the ears. The lower seven cranial nerves and the major vessels to and from the brain traverse the temporal bone."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The temporal bones are at the sides and base of the skull. They protect the structures of the inner ear."
+          },
+          {
+            "type": "p",
+            "text": "The lower seven cranial nerves move along the inside of the temporal bones. The main blood vessels to and from the brain also move along the inside of the temporal bone."
+          },
+          {
+            "type": "p",
+            "text": "The temporal bones are not the same in all mammals. The inner ear is usually not protected in marsupials, and in other placentals it is protected by a structure called the auditory bulla."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The temporal bone consists of four parts—the squamous, mastoid, petrous and tympanic parts. The squamous part is the largest and most superiorly positioned relative to the rest of the bone. The zygomatic process is a long, arched process projecting from the lower region of the squamous part and it articulates with the zygomatic bone. Posteroinferior to the squamous is the mastoid part. Fused with the squamous and mastoid parts and between the sphenoid and occipital bones lies the petrous part, which is shaped like a pyramid. The tympanic part is relatively small and lies inferior to the squamous part, anterior to the mastoid part, and superior to the styloid process. The styloid, from the Greek stylos, is a phallic shaped pillar directed inferiorly and anteromedially between the parotid gland and internal jugular vein."
+          },
+          {
+            "type": "h",
+            "text": "Postnatal development"
+          },
+          {
+            "type": "p",
+            "text": "Apart from size increase, the chief changes from birth through puberty in the temporal bone are as follows:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The tympanic ring extends outward and backward to form the tympanic part. This extension does not, however, take place at an equal rate all around the circumference of the ring, but occurs more at its anterior and posterior portions. As these outgrowths meet, they create a foramen in the floor of the meatus, the foramen of Huschke. This foramen is usually closed about the fifth year, but may persist throughout life.",
+              "The mandibular fossa is at first extremely shallow, and looks lateral and inferior; it deepens and directs more inferiorly over time. The part of the squama which forms the fossa lies at first below the level of the zygomatic process. As, the base of the skull thickens, this part of the squama is directed horizontal and inwards to contribute to the middle cranial fossa, and its surfaces look upward and downward; the attached portion of the zygomatic process everts and projects like a shelf at a right angle to the squama.",
+              "The mastoid portion is at first flat, with the stylomastoid foramen and rudimentary styloid immediately behind the tympanic ring. With air cell development, the outer part of the mastoid component grows anteroinferiorly to form the mastoid process, with the styloid and stylomastoid foramen now on the under surface. The descent of the foramen is accompanied by a requisite lengthening of the facial canal.",
+              "The downward and forward growth of the mastoid process also pushes forward the tympanic part; as a result, its portion that formed the original floor of the meatus, and contained the foramen of Huschke, rotates to become the anterior wall.",
+              "The subarcuate fossa is nearly effaced."
+            ]
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The temporal bone is ossified from eight centers, exclusive of those for the internal ear and the tympanic ossicles: one for the squama including the zygomatic process, one for the tympanic part, four for the petrous and mastoid parts, and two for the styloid process. Just before the end of prenatal development [Fig. 6] the temporal bone consists of three principal parts:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The squama is ossified in membrane from a single nucleus, which appears near the root of the zygomatic process about the second month.",
+              "The petromastoid part is developed from four centers, which make their appearance in the cartilaginous ear capsule about the fifth or sixth month. One (proötic) appears in the neighborhood of the eminentia arcuata, spreads in front and above the internal auditory meatus and extends to the apex of the bone; it forms part of the cochlea, vestibule, superior semicircular canal, and medial wall of the tympanic cavity. A second (opisthotic) appears at the promontory on the medial wall of the tympanic cavity and surrounds the fenestra cochleæ; it forms the floor of the tympanic cavity and vestibule, surrounds the carotid canal, invests the lateral and lower part of the cochlea, and spreads medially below the internal auditory meatus. A third (pterotic) roofs in the tympanic cavity and antrum; while the fourth (epiotic) appears near the posterior semicircular canal and extends to form the mastoid process (Vrolik).",
+              "The tympanic ring is an incomplete circle, in the concavity of which is a groove, the tympanic sulcus, for the attachment of the circumference of the eardrum (tympanic membrane). This ring expands to form the tympanic part, and is ossified in membrane from a single center which appears about the third month. The styloid process is developed from the proximal part of the cartilage of the second branchial or hyoid arch by two centers: one for the proximal part, the tympanohyal, appears before birth; the other, comprising the rest of the process, is named the stylohyal, and does not appear until after birth. The tympanic ring unites with the squama shortly before birth; the petromastoid part and squama join during the first year, and the tympanohyal portion of the styloid process about the same time [Fig. 7, 8]. The stylohyal does not unite with the rest of the bone until after puberty, and in some skulls never at all."
+            ]
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Glomus jugulare tumor:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "A glomus jugulare tumor is a tumor of the part of the temporal bone in the skull that involves the middle and inner ear structures. This tumor can affect the ear, upper neck, base of the skull, and the surrounding blood vessels and nerves.",
+              "A glomus jugulare tumor grows in the temporal bone of the skull, in an area called the jugular foramen. The jugular foramen is also where the jugular vein and several important nerves exit the skull.",
+              "This area contains nerve fibers, called glomus bodies. Normally, these nerves respond to changes in body temperature or blood pressure.",
+              "These tumors most often occur later in life, around age 60 or 70, but they can appear at any age. The cause of a glomus jugulare tumor is unknown. In most cases, there are no known risk factors. Glomus tumors have been associated with changes (mutations) in a gene responsible for the enzyme succinate dehydrogenase (SDHD)."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Trauma"
+          },
+          {
+            "type": "p",
+            "text": "Temporal bone fractures were historically divided into three main categories, longitudinal, in which the vertical axis of the fracture paralleled the petrous ridge, horizontal, in which the axis of the fracture was perpendicular to the petrous ridge, and oblique, a mixed type with both longitudinal and horizontal components. Horizontal fractures were thought to be associated with injuries to the facial nerve, and longitudinal with injuries to the middle ear ossicles. More recently, delineation based on disruption of the otic capsule has been found as more reliable in predicting complications such as facial nerve injury, sensorineural hearing loss, intracerebral hemorrhage, and cerebrospinal fluid otorrhea."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1148039",
+          "name": "neurocranium"
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q16370",
+          "name": "mandible"
+        },
+        {
+          "wikidata": "Q16317",
+          "name": "Occipital bone",
+          "ids": [
+            "occipital-bone"
+          ]
+        },
+        {
+          "wikidata": "Q16298",
+          "name": "Parietal bone",
+          "ids": [
+            "parietal-bone-left",
+            "parietal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q16321",
+          "name": "Sphenoid bone",
+          "ids": [
+            "sphenoid-bone"
+          ]
+        },
+        {
+          "wikidata": "Q186102",
+          "name": "Zygomatic bone",
+          "ids": [
+            "zygomatic-bone-left",
+            "zygomatic-bone-right"
+          ]
+        }
+      ]
+    }
+  }
+}

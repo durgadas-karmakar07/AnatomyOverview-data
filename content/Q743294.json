@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "id": "Q743294",
+  "name": "Serratus anterior muscle",
+  "structures": [
+    "serratus-anterior-muscle-left",
+    "serratus-anterior-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Serratus anterior muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Serratus_anterior_muscle&oldid=1387367729",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Serratus_anterior_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387367729,
+      "revisionDate": "2026-11-23T17:16:58Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q743294",
+      "url": "https://www.wikidata.org/w/index.php?title=Q743294&oldid=2575069992",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575069992,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The serratus anterior, also known as serratus magnus, is a muscle of the chest. It originates at the side of the chest from the upper 9 ribs; it inserts along the entire length of the anterior aspect of the medial border of the scapula. It is innervated by the long thoracic nerve from the brachial plexus. The serratus anterior acts to pull the scapula forward around the thorax."
+          },
+          {
+            "type": "p",
+            "text": "The muscle is named from Latin: serrare = to saw (referring to the shape); and anterior = on the front side of the body."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Origin"
+          },
+          {
+            "type": "p",
+            "text": "Serratus anterior typically originates by ten muscle slips – arising from the 1st to 9th ribs; because two slips arise from the 2nd rib, the number of slips is greater than the number of ribs from which they originate."
+          },
+          {
+            "type": "h",
+            "text": "Insertion"
+          },
+          {
+            "type": "p",
+            "text": "The muscle is inserted along the medial border of the scapula between the superior and inferior angle of the scapula."
+          },
+          {
+            "type": "p",
+            "text": "The muscle is divided into three parts according to the points of insertion:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "the serratus anterior superior is inserted near the superior angle;",
+              "the serratus anterior intermediate is inserted along the medial border;",
+              "the serratus anterior inferior is inserted near the inferior angle."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Relations"
+          },
+          {
+            "type": "p",
+            "text": "The serratus anterior lies deep to the subscapularis, from which it is separated by the subscapularis (supraserratus) bursa. It is separated from the rib by the scapulothoracic (infraserratus) bursa."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The serratus anterior is innervated by the long thoracic nerve, a branch of the brachial plexus. The long thoracic nerve travels inferiorly on the surface of the serratus anterior muscle."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "All three parts described above pull the scapula forward around the thorax, which is essential for anteversion of the arm. As such, the muscle is an antagonist to the rhomboids. However, when the inferior and superior parts act together, they keep the scapula pressed against the thorax together with the rhomboids and therefore these parts also act as synergists to the rhomboids. The inferior part can pull the lower end of the scapula laterally and forward and thus rotates the scapula to make elevation of the arm possible. Additionally, all three parts can lift the ribs when the shoulder girdle is fixed, and thus assist in respiration."
+          },
+          {
+            "type": "p",
+            "text": "The serratus anterior is occasionally called the \"big swing muscle\" or \"boxer's muscle\" because it is largely responsible for the protraction of the scapula—that is, the pulling of the scapula forward and around the rib cage that occurs when someone throws a punch."
+          },
+          {
+            "type": "p",
+            "text": "The serratus anterior acts in concert with the upper and lower fibers of the trapezius muscle to sustain upward rotation of the scapula, which allows for overhead lifting."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The long thoracic nerve that supplies the serratus anterior muscle is vulnerable during certain types of surgery (for example, during lymph node clearance from the axilla for breast cancer). Damage to this nerve is the most common cause of winged scapula."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q51093562",
+          "name": "Eighth rib",
+          "ids": [
+            "eighth-rib-left",
+            "eighth-rib-right"
+          ]
+        },
+        {
+          "wikidata": "Q51078062",
+          "name": "Fifth rib",
+          "ids": [
+            "fifth-rib-left",
+            "fifth-rib-right"
+          ]
+        },
+        {
+          "wikidata": "Q5454239",
+          "name": "First rib",
+          "ids": [
+            "first-rib-left",
+            "first-rib-right"
+          ]
+        },
+        {
+          "wikidata": "Q51077998",
+          "name": "Fourth rib",
+          "ids": [
+            "fourth-rib-left",
+            "fourth-rib-right"
+          ]
+        },
+        {
+          "wikidata": "Q51094520",
+          "name": "Ninth rib",
+          "ids": [
+            "ninth-rib-left",
+            "ninth-rib-right"
+          ]
+        },
+        {
+          "wikidata": "Q12068630",
+          "name": "Second rib",
+          "ids": [
+            "second-rib-left",
+            "second-rib-right"
+          ]
+        },
+        {
+          "wikidata": "Q51079017",
+          "name": "Seventh rib",
+          "ids": [
+            "seventh-rib-left",
+            "seventh-rib-right"
+          ]
+        },
+        {
+          "wikidata": "Q51078161",
+          "name": "Sixth rib",
+          "ids": [
+            "sixth-rib-left",
+            "sixth-rib-right"
+          ]
+        },
+        {
+          "wikidata": "Q51077755",
+          "name": "Third rib",
+          "ids": [
+            "third-rib-left",
+            "third-rib-right"
+          ]
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q66559932",
+          "name": "medial border proper of scapula"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28791981",
+          "name": "lateral rotation of the pectoral girdle"
+        },
+        {
+          "wikidata": "Q28790965",
+          "name": "protraction of the pectoral girdle"
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q707624",
+          "name": "Lateral thoracic artery",
+          "ids": [
+            "lateral-thoracic-artery-left",
+            "lateral-thoracic-artery-right"
+          ]
+        },
+        {
+          "wikidata": "Q707632",
+          "name": "superior thoracic artery"
+        },
+        {
+          "wikidata": "Q707638",
+          "name": "Thoracodorsal artery",
+          "ids": [
+            "thoracodorsal-artery-left",
+            "thoracodorsal-artery-right"
+          ]
+        }
+      ]
+    },
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1311339",
+          "name": "Lateral thoracic vein",
+          "ids": [
+            "lateral-thoracic-vein-left",
+            "lateral-thoracic-vein-right"
+          ]
+        },
+        {
+          "wikidata": "Q66568781",
+          "name": "set of thoraco-epigastric veins"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1890743",
+          "name": "Long thoracic nerve",
+          "ids": [
+            "long-thoracic-nerve-left",
+            "long-thoracic-nerve-right"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "id": "Q16321",
+  "name": "Sphenoid bone",
+  "structures": [
+    "sphenoid-bone"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Sphenoid bone",
+      "url": "https://en.wikipedia.org/w/index.php?title=Sphenoid_bone&oldid=1387367182",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Sphenoid_bone&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387367182,
+      "revisionDate": "2026-11-23T17:13:03Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Sphenoid bone",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Sphenoid_bone&oldid=10216390",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Sphenoid_bone&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10216390,
+      "revisionDate": "2025-04-26T02:44:01Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q16321",
+      "url": "https://www.wikidata.org/w/index.php?title=Q16321&oldid=2575074546",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575074546,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The sphenoid bone is an unpaired bone of the neurocranium in mammals. It is situated in the middle of the skull towards the front, in front of the basilar part of the occipital bone. The sphenoid bone is one of the seven bones that articulate to form the orbit. The name originates from the Ancient Greek word sphekodes (σφηκώδης), meaning 'wasp-like', presumably referring to the bone's winged appearance."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The sphenoid bone is an unpaired bone of the neurocranium. It is in the middle of the skull towards the front."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "It is divided into the following parts:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "A median portion, known as the body of sphenoid bone, containing the sella turcica, which houses the pituitary gland as well as the paired paranasal sinuses, the sphenoidal sinuses",
+              "Two greater wings on the lateral side of the body and two lesser wings from the anterior side.",
+              "Pterygoid processes of the sphenoid, directed downwards from the junction of the body and the greater wings."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Two sphenoidal conchae are situated at the anterior and inferior part of the body."
+          },
+          {
+            "type": "h",
+            "text": "Intrinsic ligaments of the sphenoid"
+          },
+          {
+            "type": "p",
+            "text": "The more important of these are:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The pterygospinous, which stretches between the spina angularis and the lateral pterygoid plate, superiorly attached to the root of the lateral pterygoid plate anteriorly;",
+              "The interclinoid ligament, a band of dura mater that connects the anterior clinoid process and posterior clinoid process of the sphenoid bone;",
+              "The caroticoclinoid, connecting the anterior to the middle clinoid process."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "These ligaments occasionally ossify, though the incidence of ligamentous ossification (both partial and complete) varies according to the ligament type, with the interclinoid ligament being most commonly identified as having ossified and the pterygoalar ligament least commonly identified."
+          },
+          {
+            "type": "h",
+            "text": "Features"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Pterygoid notch",
+              "Pterygoid fossa",
+              "Scaphoid fossa",
+              "Pterygoid hamulus",
+              "Pterygoid canal",
+              "Pterygospinous process",
+              "Sella turcica"
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Articulations"
+          },
+          {
+            "type": "p",
+            "text": "The sphenoid articulates with the frontal, parietal, ethmoid, temporal, zygomatic, palatine, vomer, and occipital bones and helps to connect the neurocranium to the facial skeleton."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "This bone assists with the formation of the base and the sides of the skull and the floors and walls of the orbits. It is the site of attachment for most of the muscles of mastication. Many foramina and fissures are located in the sphenoid that carry nerves and blood vessels of the head and neck, such as the superior orbital fissure (with ophthalmic nerve), foramen rotundum (with maxillary nerve) and foramen ovale (with mandibular nerve)."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q16331",
+          "name": "Ethmoid bone",
+          "ids": [
+            "ethmoid-bone"
+          ]
+        },
+        {
+          "wikidata": "Q16295",
+          "name": "Frontal bone",
+          "ids": [
+            "frontal-bone"
+          ]
+        },
+        {
+          "wikidata": "Q16317",
+          "name": "Occipital bone",
+          "ids": [
+            "occipital-bone"
+          ]
+        },
+        {
+          "wikidata": "Q237632",
+          "name": "Palatine bone",
+          "ids": [
+            "palatine-bone-left",
+            "palatine-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q16298",
+          "name": "Parietal bone",
+          "ids": [
+            "parietal-bone-left",
+            "parietal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q16313",
+          "name": "Temporal bone",
+          "ids": [
+            "temporal-bone-left",
+            "temporal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q193527",
+          "name": "Vomer",
+          "ids": [
+            "vomer"
+          ]
+        },
+        {
+          "wikidata": "Q186102",
+          "name": "Zygomatic bone",
+          "ids": [
+            "zygomatic-bone-left",
+            "zygomatic-bone-right"
+          ]
+        }
+      ]
+    }
+  }
+}

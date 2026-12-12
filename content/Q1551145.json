@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "id": "Q1551145",
+  "name": "Tibialis posterior muscle",
+  "structures": [
+    "tibialis-posterior-muscle-left",
+    "tibialis-posterior-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Tibialis posterior muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Tibialis_posterior_muscle&oldid=1382821012",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Tibialis_posterior_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1382821012,
+      "revisionDate": "2026-10-30T13:45:17Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1551145",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1551145&oldid=2575074381",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575074381,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The tibialis posterior muscle is the most central of all the leg muscles, and is located in the deep posterior compartment of the leg. It is the key stabilizing muscle of the lower leg."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The tibialis posterior muscle originates on the inner posterior border of the fibula laterally. It is also attached to the interosseous membrane medially, which attaches to the tibia and fibula."
+          },
+          {
+            "type": "p",
+            "text": "The tendon of the tibialis posterior muscle (sometimes called the Posterior tibial tendon) descends posterior to the medial malleolus. It terminates by dividing into plantar, main, and recurrent components. The main portion inserts into the tuberosity of the navicular bone. The smaller portion inserts into the plantar surface of the medial cuneiform (sin. first cuneiform). The plantar portion inserts into the bases of the second, third and fourth metatarsals, the intermediate (second) and lateral (third) cuneiforms and the cuboid. The recurrent portion inserts into the sustentaculum tali of the calcaneus."
+          },
+          {
+            "type": "p",
+            "text": "Blood is supplied to the muscle by the posterior tibial artery."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The tibialis posterior muscle is supplied by the tibial nerve."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The tibialis posterior muscle is a key muscle for stabilization of the lower leg. It also contracts to produce inversion of the foot, and assists in the plantarflexion of the foot at the ankle. The tibialis posterior has a major role in supporting the medial arch of the foot. Dysfunction of the tibialis posterior, including rupture of the tibialis posterior tendon, can lead to flat feet in adults, as well as a valgus deformity due to unopposed eversion when inversion is lost."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Injury to the distal tendon of the tibialis posterior muscle is rare. It may be caused during exercise. It usually presents with pain on the medial side of the ankle. Injuries including dislocations and tears often require surgery."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q12636757",
+          "name": "Interosseous membrane of leg",
+          "ids": [
+            "interosseous-membrane-of-leg-left",
+            "interosseous-membrane-of-leg-right"
+          ]
+        },
+        {
+          "wikidata": "Q66533752",
+          "name": "medial surface of fibula"
+        },
+        {
+          "wikidata": "Q66526560",
+          "name": "posterior surface of tibia"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q5476258",
+          "name": "Fourth metatarsal bone",
+          "ids": [
+            "fourth-metatarsal-bone-left",
+            "fourth-metatarsal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q3493614",
+          "name": "Intermediate cuneiform bone",
+          "ids": [
+            "intermediate-cuneiform-bone-left",
+            "intermediate-cuneiform-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q615837",
+          "name": "Lateral cuneiform bone",
+          "ids": [
+            "lateral-cuneiform-bone-left",
+            "lateral-cuneiform-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q1884889",
+          "name": "Medial cuneiform bone",
+          "ids": [
+            "medial-cuneiform-bone-left",
+            "medial-cuneiform-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q66524743",
+          "name": "navicular tuberosity"
+        },
+        {
+          "wikidata": "Q7443737",
+          "name": "Second metatarsal bone",
+          "ids": [
+            "second-metatarsal-bone-left",
+            "second-metatarsal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q7649728",
+          "name": "sustentaculum tali"
+        },
+        {
+          "wikidata": "Q7785071",
+          "name": "Third metatarsal bone",
+          "ids": [
+            "third-metatarsal-bone-left",
+            "third-metatarsal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q66574033",
+          "name": "tuberosity of cuboid bone"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792977",
+          "name": "inversion of the foot"
+        },
+        {
+          "wikidata": "Q28792947",
+          "name": "plantar flexion the ankle"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q66535043",
+          "name": "interosseous nerve of leg"
+        },
+        {
+          "wikidata": "Q1978198",
+          "name": "Tibial nerve",
+          "ids": [
+            "tibial-nerve-left",
+            "tibial-nerve-right"
+          ]
+        }
+      ]
+    }
+  }
+}

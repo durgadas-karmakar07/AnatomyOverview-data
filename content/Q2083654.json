@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "id": "Q2083654",
+  "name": "Iliopsoas muscle",
+  "structures": [
+    "iliopsoas-muscle"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Iliopsoas",
+      "url": "https://en.wikipedia.org/w/index.php?title=Iliopsoas&oldid=1360690555",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Iliopsoas&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1360690555,
+      "revisionDate": "2026-06-23T00:58:36Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q2083654",
+      "url": "https://www.wikidata.org/w/index.php?title=Q2083654&oldid=2574387103",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574387103,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The iliopsoas muscle (from Latin ile 'groin' and Ancient Greek ψόᾱ (psóā) 'muscles of the loins') refers to the joined psoas major and the iliacus muscles. The two muscles are separate in the abdomen, but usually merge in the thigh. They are usually given the common name iliopsoas. The iliopsoas muscle joins to the femur at the lesser trochanter. It acts as the strongest flexor of the hip."
+          },
+          {
+            "type": "p",
+            "text": "The iliopsoas muscle is supplied by the lumbar spinal nerves L1–L3 (psoas) and parts of the femoral nerve (iliacus)."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The iliopsoas muscle is a composite muscle formed from the psoas major muscle, and the iliacus muscle. The psoas major originates along the outer surfaces of the vertebral bodies of T12 and L1–L3 and their associated intervertebral discs. The iliacus originates in the iliac fossa of the pelvis."
+          },
+          {
+            "type": "p",
+            "text": "The psoas major unites with the iliacus at the level of the inguinal ligament. It crosses the hip joint to insert on the lesser trochanter of the femur. The iliopsoas is classified as an \"anterior hip muscle\" or \"inner hip muscle\". The psoas minor does contribute to the iliopsoas muscle."
+          },
+          {
+            "type": "p",
+            "text": "The inferior portion below the inguinal ligament forms part of the floor of the femoral triangle."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The psoas major is innervated by direct branches of the anterior rami of the lumbar plexus at the levels of L1–L3, while the iliacus is innervated by the femoral nerve (which is composed of nerves from the anterior rami of L2–L4)."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The iliopsoas is the prime mover of hip flexion, and is the strongest of the hip flexors (others are rectus femoris, sartorius, and tensor fasciae latae). The iliopsoas is important for standing, walking, and running. The iliacus and psoas major perform different actions when postural changes occur."
+          },
+          {
+            "type": "p",
+            "text": "The iliopsoas muscle is covered by the iliac fascia, which begins as a strong tube-shaped psoas fascia, which surround the psoas major muscle as it passes under the medial arcuate ligament. Together with the iliac fascia, it continues down to the inguinal ligament where it forms the iliopectineal arch which separates the muscular and vascular lacunae."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "It is a typical posture muscle dominated by slow-twitch red type 1 fibers. Since it originates from the lumbar vertebrae and discs and then inserts onto the femur, any structure from the lumbar spine to the femur can be affected directly. A short and tight iliopsoas often presents as externally rotated legs and feet. It can cause pain in the low or mid back, SI joint, hip, groin, thigh, knee, or any combination. The iliopsoas gets innervation from the L2-4 nerve roots of the lumbar plexus which also send branches to the superficial lumbar muscles. The femoral nerve passes through the muscle and innervates the quadriceps, pectineus, and sartorius muscles. It also comprises the intermediate femoral cutaneous and medial femoral cutaneous nerves which are responsible for sensation over the anterior and medial aspects of the thigh, medial shin, and arch of the foot nerves. The obturator nerve also passes through the muscle which is responsible for the sensory innervation of the skin of the medial aspect of the thigh and motor innervation of the adductor muscles of the lower extremity (external obturator, adductor longus, adductor brevis, adductor magnus, gracilis) and sometimes the pectineus. Any of these innervated structures can be affected."
+          },
+          {
+            "type": "h",
+            "text": "Bleeding"
+          },
+          {
+            "type": "p",
+            "text": "Iliopsoas muscle is a common site of bleeding in patients who are undergoing blood anticoagulation."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q5997960",
+          "name": "iliac fossa"
+        },
+        {
+          "wikidata": "Q482853",
+          "name": "vertebral column"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q6531656",
+          "name": "lesser trochanter"
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q545929",
+          "name": "Iliolumbar artery",
+          "ids": [
+            "iliolumbar-artery-left",
+            "iliolumbar-artery-right"
+          ]
+        },
+        {
+          "wikidata": "Q707096",
+          "name": "Medial circumflex femoral artery",
+          "ids": [
+            "medial-circumflex-femoral-artery-left",
+            "medial-circumflex-femoral-artery-right"
+          ]
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q545676",
+          "name": "Femoral nerve",
+          "ids": [
+            "femoral-nerve-left",
+            "femoral-nerve-right"
+          ]
+        },
+        {
+          "wikidata": "Q559439",
+          "name": "Lumbar plexus",
+          "ids": [
+            "lumbar-plexus"
+          ]
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q5998336",
+          "name": "(Iliopectineal bursa)",
+          "ids": [
+            "iliopectineal-bursa-left",
+            "iliopectineal-bursa-right"
+          ]
+        },
+        {
+          "wikidata": "Q66535465",
+          "name": "Subtendinous bursa of iliacus muscle",
+          "ids": [
+            "subtendinous-bursa-of-iliacus-muscle-left",
+            "subtendinous-bursa-of-iliacus-muscle-right"
+          ]
+        }
+      ]
+    }
+  }
+}

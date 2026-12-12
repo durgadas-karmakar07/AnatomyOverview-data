@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "id": "Q523799",
+  "name": "Gluteus minimus muscle",
+  "structures": [
+    "gluteus-minimus-muscle-left",
+    "gluteus-minimus-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Gluteus minimus",
+      "url": "https://en.wikipedia.org/w/index.php?title=Gluteus_minimus&oldid=1380879741",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Gluteus_minimus&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1380879741,
+      "revisionDate": "2026-10-18T14:23:05Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q523799",
+      "url": "https://www.wikidata.org/w/index.php?title=Q523799&oldid=2575107613",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575107613,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The gluteus minimus, or glutæus minimus, the smallest of the three gluteal muscles, is situated immediately beneath the gluteus medius."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "It is fan-shaped, arising from the outer surface of the ilium, between the anterior and inferior gluteal lines, and behind, from the margin of the greater sciatic notch."
+          },
+          {
+            "type": "p",
+            "text": "The fibers converge to the deep surface of a radiated aponeurosis, and this ends in a tendon which is inserted into an impression on the anterior border of the greater trochanter, and gives an expansion to the capsule of the hip joint."
+          },
+          {
+            "type": "h",
+            "text": "Relations"
+          },
+          {
+            "type": "p",
+            "text": "A bursa is interposed between the tendon and the greater trochanter."
+          },
+          {
+            "type": "p",
+            "text": "Between the gluteus medius and gluteus minimus are the deep branches of the superior gluteal vessels and the superior gluteal nerve."
+          },
+          {
+            "type": "p",
+            "text": "The deep surface of the gluteus minimus is in relation with the reflected tendon of the rectus femoris and the capsule of the hip joint."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variations",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The muscle may be divided into an anterior and a posterior part, or it may send slips to the piriformis, the superior gemellus or the outer part of the origin of the vastus lateralis."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The gluteus medius and gluteus minimus abduct the thigh, when the limb is extended, and are principally called into action in supporting the body on one limb, in conjunction with the tensor fasciæ latæ."
+          },
+          {
+            "type": "p",
+            "text": "Their anterior fibers also flex the hip, and by drawing the greater trochanter forward, rotate the thigh inward, in which action they are also assisted by the Tensor fasciæ latæ."
+          },
+          {
+            "type": "p",
+            "text": "Both gluteus minimus and medius have the same function. Their primary function is abduction of the femur, while internal rotation and flexion can occur depending on the position of the femur. Additionally, with the hip flexed, the gluteus minimus internally rotates the thigh. With the hip extended, gluteus minimus externally rotates the thigh."
+          },
+          {
+            "type": "p",
+            "text": "It is also a local stabilizer for the hip. The attachment to the superior capsule of the hip may also serve to retract the capsule away from the joint during motion. This mechanism may prevent capsular impingement similar to the role of the articularis genus in the knee."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Paralysis of this muscle or gluteus medius, such as may be caused by the superior gluteal nerve palsy, can lead to difficulty abducting the leg. People will compensate for their difficulty walking by adopting a Trendelenburg gait."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q66572503",
+          "name": "gluteal surface of ilium"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q5600920",
+          "name": "greater trochanter"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792773",
+          "name": "abducting of the hip joint"
+        },
+        {
+          "wikidata": "Q28792791",
+          "name": "medially rotating the hip joint"
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q707218",
+          "name": "Superior gluteal artery",
+          "ids": [
+            "superior-gluteal-artery-left",
+            "superior-gluteal-artery-right"
+          ]
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1761014",
+          "name": "Superior gluteal nerve",
+          "ids": [
+            "superior-gluteal-nerve-left",
+            "superior-gluteal-nerve-right"
+          ]
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q29072974",
+          "name": "Trochanteric bursa of gluteus minimus muscle",
+          "ids": [
+            "trochanteric-bursa-of-gluteus-minimus-muscle-left",
+            "trochanteric-bursa-of-gluteus-minimus-muscle-right"
+          ]
+        }
+      ]
+    }
+  }
+}

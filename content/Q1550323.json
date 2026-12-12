@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "id": "Q1550323",
+  "name": "Psoas major",
+  "structures": [
+    "psoas-major-left",
+    "psoas-major-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Psoas major muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Psoas_major_muscle&oldid=1373821279",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Psoas_major_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1373821279,
+      "revisionDate": "2026-09-08T03:29:07Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1550323",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1550323&oldid=2575070765",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575070765,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The psoas major (or; from Ancient Greek: ψόᾱ, romanized: psóā, lit. 'muscles of the loins') is a long fusiform muscle located in the lateral lumbar region between the vertebral column and the brim of the lesser pelvis. It joins the iliacus muscle to form the iliopsoas. In other animals, this muscle is equivalent to the tenderloin."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The psoas major is divided into a superficial and a deep part. The deep part originates from the transverse processes of lumbar vertebrae L1–L5. The superficial part originates from the lateral surfaces of the last thoracic vertebra, lumbar vertebrae L1–L4, and the neighboring intervertebral discs. The lumbar plexus lies between the two layers."
+          },
+          {
+            "type": "p",
+            "text": "Together, the iliacus muscle and the psoas major form the iliopsoas, which is surrounded by the iliac fascia. The iliopsoas runs across the iliopubic eminence through the muscular lacuna to its insertion on the lesser trochanter of the femur. The iliopectineal bursa separates the tendon of the iliopsoas muscle from the external surface of the hip-joint capsule at the level of the iliopubic eminence. The iliac subtendinous bursa lies between the lesser trochanter and the attachment of the iliopsoas."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Innervation of the psoas major is through the anterior rami of L1 to L3 nerves."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In fewer than 50 percent of human subjects, the psoas major is accompanied by the psoas minor muscle."
+          },
+          {
+            "type": "p",
+            "text": "One study using autopsy data found that the psoas major muscle is substantially thicker in black men than in white men, and that the occurrence of the psoas minor is also ethnically variant, being present in most of the white subjects and absent in most of the black subjects."
+          },
+          {
+            "type": "p",
+            "text": "In mice, it is mostly a fast-twitching, type II muscle, while in humans it combines slow- and fast-twitching fibers."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The psoas major joins the upper body and the lower body, the axial to the appendicular skeleton, the inside to the outside, and the back to the front. As part of the iliopsoas, psoas major contributes to flexion in the hip joint. On the lumbar spine, unilateral contraction bends the trunk laterally, while bilateral contraction raises the trunk from its supine position. In addition, attachment to the lesser trochanter, located on the posteromedial aspect of the femur, causes lateral rotation and weak adduction of the hip."
+          },
+          {
+            "type": "p",
+            "text": "It forms part of a group of muscles called the hip flexors, whose action is primarily to lift the upper leg towards the body when the body is fixed or to pull the body towards the leg when the leg is fixed."
+          },
+          {
+            "type": "p",
+            "text": "For example, when one performs a sit-up that brings the torso (including the lower back) away from the ground and towards the front of the leg, the hip flexors (including the iliopsoas) will flex the spine upon the pelvis."
+          },
+          {
+            "type": "p",
+            "text": "Owing to the frontal attachment on the vertebrae, rotation of the spine will stretch the psoas."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Tightness of the psoas can result in spasms or lower-back pain by compressing the lumbar discs. Alternatively inflammation or compression of the lumbar nerve roots from disc disease can present as psoas pain. A hypertonic and inflamed psoas can lead to irritation and entrapment of the ilioinguinal and the iliohypogastric nerves, resulting in a sensation of heat or water running down the front of the thigh."
+          },
+          {
+            "type": "p",
+            "text": "Psoas can be palpated with active flexion of the hip. A positive psoas contracture test and pain with palpation reported by the patient indicate clinical significance. Care should be taken around the abdominal organs, especially the colon when palpating deeply."
+          },
+          {
+            "type": "p",
+            "text": "The appearance of a protruding belly can visually indicate a hypertonic psoas, which pulls the spine forward while pushing the abdominal contents outward."
+          },
+          {
+            "type": "p",
+            "text": "The psoas lies posterolateral to the lumbar sympathetic ganglia, and when a lumbar sympathetic block is administered the needle tip will often pass through the psoas major."
+          },
+          {
+            "type": "p",
+            "text": "The genitofemoral nerve is formed in the midsection of the psoas muscle by the union of branches from the anterior rami of L1 and L2 nerve roots. The nerve then courses inferiorly within the psoas muscle and finally \"pierces\" the muscle and emerges on the anterior surface of the psoas distally. The nerve then traverses the retroperitoneum, descending over the anterior surface of the psoas."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q46993005",
+          "name": "L1 vertebra"
+        },
+        {
+          "wikidata": "Q46993006",
+          "name": "L2 vertebra"
+        },
+        {
+          "wikidata": "Q46993007",
+          "name": "L3 vertebra"
+        },
+        {
+          "wikidata": "Q46993008",
+          "name": "L4 vertebra"
+        },
+        {
+          "wikidata": "Q46993009",
+          "name": "L5 vertebra"
+        },
+        {
+          "wikidata": "Q46992883",
+          "name": "T12 vertebra"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q6531656",
+          "name": "lesser trochanter"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792786",
+          "name": "flexion of the hip joint"
+        },
+        {
+          "wikidata": "Q28793032",
+          "name": "flexion of the torso"
+        },
+        {
+          "wikidata": "Q28792791",
+          "name": "medially rotating the hip joint"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q27056994",
+          "name": "Anterior ramus of first lumbar nerve"
+        },
+        {
+          "wikidata": "Q27056997",
+          "name": "Anterior ramus of second lumbar nerve"
+        },
+        {
+          "wikidata": "Q27057000",
+          "name": "Anterior ramus of third lumbar nerve"
+        }
+      ]
+    }
+  }
+}

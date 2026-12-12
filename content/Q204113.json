@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "id": "Q204113",
+  "name": "Trapezius muscle",
+  "structures": [
+    "trapezius-muscle"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Trapezius",
+      "url": "https://en.wikipedia.org/w/index.php?title=Trapezius&oldid=1377970464",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Trapezius&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1377970464,
+      "revisionDate": "2026-10-02T04:48:20Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Trapezius muscle",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Trapezius_muscle&oldid=6070221",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Trapezius_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 6070221,
+      "revisionDate": "2018-04-19T14:50:41Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q204113",
+      "url": "https://www.wikidata.org/w/index.php?title=Q204113&oldid=2574378602",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574378602,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The trapezius, historically known as cucullaris, is a large paired trapezium-shaped surface muscle that extends longitudinally from the occipital bone to the lower thoracic vertebrae of the spine and laterally to the spine of the scapula. It moves the scapula and supports the arm."
+          },
+          {
+            "type": "p",
+            "text": "The trapezius has three functional parts:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "an upper (descending) part, which supports the weight of the arm;",
+              "a middle region (transverse), which retracts the scapula; and",
+              "a lower (ascending) part, which medially rotates and depresses the scapula."
+            ]
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In human, trapezius muscle or trapezius is a large muscle that extends longitudinally on the upper portion of a human spine. Its functions are to move the scapulae and support the arm."
+          },
+          {
+            "type": "p",
+            "text": "The trapezius has three functional regions: the superior region, which supports the weight of the arm; the intermediate region, which retracts the scapulae; and the inferior region, which rotates and depresses the scapulae."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The superior or upper (or descending) fibers of the trapezius originate from the spinous process of C7, the external occipital protuberance, the medial third of the superior nuchal line of the occipital bone (both in the back of the head), and the nuchal ligament. From this origin, they proceed downward and laterally to be inserted into the posterior border of the lateral third of the clavicle."
+          },
+          {
+            "type": "p",
+            "text": "The middle fibers, or transverse of the trapezius arise from the spinous process of the seventh cervical (both in the back of the neck), and the spinous processes of the first, second, and third thoracic vertebrae. They are inserted into the medial margin of the acromion, and into the superior lip of the posterior border of the spine of the scapula."
+          },
+          {
+            "type": "p",
+            "text": "The inferior or lower (or ascending) fibers of the trapezius arise from the spinous processes of the remaining thoracic vertebrae (T4–T12). From this origin, they proceed upward and laterally to converge near the scapula and end in an aponeurosis, which glides over the smooth triangular surface on the medial end of the spine, to be inserted into a tubercle at the apex of this smooth triangular surface."
+          },
+          {
+            "type": "p",
+            "text": "At its occipital origin, the trapezius is connected to the bone by a thin fibrous lamina, firmly adherent to the skin. The superficial and deep epimysia are continuous with an investing deep fascia that encircles the neck and also contains both sternocleidomastoid muscles."
+          },
+          {
+            "type": "p",
+            "text": "At the middle, the muscle is connected to the spinous processes by a broad semi-elliptical aponeurosis, which reaches from the sixth cervical to the third thoracic vertebræ and forms, with that of the opposite muscle, a well-marked tendinous ellipse (the so-called oval aponeurosis). The rest of the muscle arises by numerous short tendinous fibers."
+          },
+          {
+            "type": "p",
+            "text": "It is possible to feel the muscles of the superior trapezius as they become active by holding a weight in one hand in front of the body and, with the other hand, touching the area between the shoulder and the neck."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Motor function is supplied by the accessory nerve. Sensation, including pain and the sense of joint position (proprioception), travel via the ventral rami of the third (C3) and fourth (C4) cervical spinal nerves. Since it is a muscle of the upper limb, the trapezius is not innervated by dorsal rami, despite being placed superficially in the back."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Contraction of the trapezius muscle can have two effects: movement of the scapulae when the spinal origins are stable, and movement of the spine when the scapulae are stable. Its main function is to stabilize and move the scapula."
+          },
+          {
+            "type": "h",
+            "text": "Scapular movements"
+          },
+          {
+            "type": "p",
+            "text": "The upper fibers elevate the scapulae, the middle fibers retract the scapulae, and the lower fibers depress the scapulae."
+          },
+          {
+            "type": "p",
+            "text": "In addition to scapular translation, the trapezius induces scapular rotation. The upper and lower fibers tend to rotate the scapula around the sternoclavicular articulation so that the acromion and inferior angles move up and the medial border moves down (upward rotation). The upper and lower fibers work in tandem with serratus anterior to upwardly rotate the scapulae, and work in opposition to the levator scapulae and the rhomboids, which effect downward rotation."
+          },
+          {
+            "type": "p",
+            "text": "An example of trapezius function is an overhead press. When activating together, the upper and lower fibers also assist the middle fibers (along with other muscles such as the rhomboids) with scapular retraction/adduction."
+          },
+          {
+            "type": "p",
+            "text": "The trapezius also assists in abduction of the shoulder above 90 degrees by rotating the glenoid upward. Injury to cranial nerve XI will cause weakness in abducting the shoulder above 90 degrees."
+          },
+          {
+            "type": "h",
+            "text": "Spinal movements"
+          },
+          {
+            "type": "p",
+            "text": "When the scapulae are stable, a co-contraction of both sides can extend the neck."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Dysfunction of the trapezius can result in winged scapula, sometimes further specified as \"lateral winging\" and in an abnormal mobility or function of the scapula (scapular dyskinesia). There are multiple causes of trapezius dysfunction."
+          },
+          {
+            "type": "h",
+            "text": "Palsy"
+          },
+          {
+            "type": "p",
+            "text": "Trapezius palsy, due to damage of the spinal accessory nerve, is characterized by difficulty with arm adduction and abduction, and associated with a drooping shoulder, and shoulder and neck pain. Intractable trapezius palsy can be surgically managed with an Eden–Lange procedure."
+          },
+          {
+            "type": "h",
+            "text": "Facioscapulohumeral muscular dystrophy"
+          },
+          {
+            "type": "p",
+            "text": "The trapezius muscle is one of the commonly affected muscles in facioscapulohumeral muscular dystrophy (FSHD). The lower and middle fibers are affected initially, and the upper fibers are commonly spared until late in the disease."
+          },
+          {
+            "type": "h",
+            "text": "Underdevelopment"
+          },
+          {
+            "type": "p",
+            "text": "Although rare, underdevelopment or absence of the trapezius has been reported to correlate to neck pain and poor scapular control that are not responsive to physical therapy. Absence of the trapezius has been reported in association with Poland syndrome."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28793418",
+          "name": "extension of the head"
+        },
+        {
+          "wikidata": "Q28793402",
+          "name": "extension of the neck"
+        },
+        {
+          "wikidata": "Q28793315",
+          "name": "lateral flexion of the head and neck"
+        },
+        {
+          "wikidata": "Q28791981",
+          "name": "lateral rotation of the pectoral girdle"
+        },
+        {
+          "wikidata": "Q28790955",
+          "name": "retraction of the pectoral girdle"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q271987",
+          "name": "Accessory nerve (XI)",
+          "ids": [
+            "accessory-nerve-xi-left",
+            "accessory-nerve-xi-right"
+          ]
+        },
+        {
+          "wikidata": "Q27050934",
+          "name": "Anterior ramus of fourth cervical nerve"
+        },
+        {
+          "wikidata": "Q27050893",
+          "name": "Anterior ramus of third cervical nerve"
+        },
+        {
+          "wikidata": "Q498798",
+          "name": "greater occipital nerve"
+        },
+        {
+          "wikidata": "Q109370466",
+          "name": "spinal accessory nerve"
+        }
+      ]
+    }
+  }
+}

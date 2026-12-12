@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "id": "Q171093",
+  "name": "Thyroid cartilage",
+  "structures": [
+    "thyroid-cartilage"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Thyroid cartilage",
+      "url": "https://en.wikipedia.org/w/index.php?title=Thyroid_cartilage&oldid=1322026006",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Thyroid_cartilage&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1322026006,
+      "revisionDate": "2025-11-14T00:11:08Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q171093",
+      "url": "https://www.wikidata.org/w/index.php?title=Q171093&oldid=2575074793",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575074793,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The thyroid cartilage is the largest of the nine cartilages that make up the laryngeal skeleton, the cartilage structure in and around the trachea that contains the larynx. It does not completely encircle the larynx (only the cricoid cartilage encircles it)."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The thyroid cartilage is a hyaline cartilage structure that sits in front of the larynx and above the thyroid gland. The cartilage is composed of two halves, which meet in the middle at a peak called the laryngeal prominence, also called the Adam's apple, which is more prominent in males. In the midline above the prominence is the superior thyroid notch. A counterpart notch at the bottom of the cartilage is called the inferior thyroid notch."
+          },
+          {
+            "type": "p",
+            "text": "The two halves of the cartilage that make out the outer surfaces extend obliquely to cover the sides of the trachea. The posterior edge of each half articulates with the cricoid cartilage inferiorly at a joint called the cricothyroid joint. The most posterior part of the cartilage also has two projections upwards and downwards. The upper projection is called the superior horn (cornu), and the lower is called the inferior horn. The superior horn is long and narrow, backward, and medialward, and ends in a conical extremity, which gives attachment to the lateral thyrohyoid ligament. The inferior horn is short and thick; it is directed downward, with a slight inclination forward and medialward, and presents, on the medial side of its tip, a small oval articular facet for articulation with the side of the cricoid cartilage."
+          },
+          {
+            "type": "p",
+            "text": "The entire superior edge of the thyroid cartilage is attached to the hyoid bone by the thyrohyoid membrane. The thyroid cartilage is found between the levels of the C4 to C5 vertebrae."
+          },
+          {
+            "type": "p",
+            "text": "The oblique line is a line on the thyroid cartilage. It marks the upper lateral borders of the thyroid gland. Two muscles originate along the line, the thyrohyoid muscle and the inferior pharyngeal constrictor. The sternothyroid inserts along the line."
+          },
+          {
+            "type": "p",
+            "text": "Movement of the cartilage at this joint produces a change in tension at the vocal folds, which in turn produces variation in voice."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variations",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The thyroid cartilage may contain a variant foramen, known as thyroid foramen, in up to 39% of individuals."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The thyroid cartilage forms the bulk of the front wall of the larynx. It protects the vocal folds (\"vocal cords\"), which are located directly behind it."
+          },
+          {
+            "type": "p",
+            "text": "When the angle of the thyroid cartilage changes relative to the cricoid cartilage, this changes the pitch of voice."
+          },
+          {
+            "type": "p",
+            "text": "The cartilage also serves as an attachment for several muscles."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q9637",
+          "name": "Larynx",
+          "ids": [
+            "larynx"
+          ]
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q5166068",
+          "name": "conus elasticus"
+        },
+        {
+          "wikidata": "Q629371",
+          "name": "cricothyroid ligament"
+        },
+        {
+          "wikidata": "Q261411",
+          "name": "cricothyroid muscle"
+        },
+        {
+          "wikidata": "Q428090",
+          "name": "Lateral thyrohyoid ligament",
+          "ids": [
+            "lateral-thyrohyoid-ligament-left",
+            "lateral-thyrohyoid-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q966616",
+          "name": "Median thyrohyoid ligament",
+          "ids": [
+            "median-thyrohyoid-ligament"
+          ]
+        },
+        {
+          "wikidata": "Q7799740",
+          "name": "Thyrohyoid membrane",
+          "ids": [
+            "thyrohyoid-membrane"
+          ]
+        }
+      ]
+    }
+  }
+}

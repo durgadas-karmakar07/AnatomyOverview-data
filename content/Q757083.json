@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "id": "Q757083",
+  "name": "Pectoralis minor muscle",
+  "structures": [
+    "pectoralis-minor-muscle-left",
+    "pectoralis-minor-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Pectoralis minor",
+      "url": "https://en.wikipedia.org/w/index.php?title=Pectoralis_minor&oldid=1387367372",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Pectoralis_minor&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387367372,
+      "revisionDate": "2026-11-23T17:14:21Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q757083",
+      "url": "https://www.wikidata.org/w/index.php?title=Q757083&oldid=2575069818",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575069818,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pectoralis minor muscle is a thin, triangular muscle, situated at the upper part of the chest, beneath the pectoralis major in the human body. It arises from ribs III-V; it inserts onto the coracoid process of the scapula. It is innervated by the medial pectoral nerve. Its function is to stabilise the scapula by holding it fast in position against the chest wall."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Attachments"
+          },
+          {
+            "type": "p",
+            "text": "From the muscle's origin, the muscle's fibers pass superiorly and laterally, converging to form a flat tendon."
+          },
+          {
+            "type": "h",
+            "text": "Origin"
+          },
+          {
+            "type": "p",
+            "text": "Pectoralis minor muscle arises from the upper margins and outer surfaces of the 3rd, 4th, and 5th ribs near their costal cartilages, and from the aponeuroses covering the intercostalis."
+          },
+          {
+            "type": "h",
+            "text": "Insertion"
+          },
+          {
+            "type": "p",
+            "text": "Its tendon inserts onto the medial border and upper surface of the coracoid process of the scapula."
+          },
+          {
+            "type": "h",
+            "text": "Relations"
+          },
+          {
+            "type": "p",
+            "text": "Pectoralis minor muscle forms part of the anterior wall of the axilla. It is covered anteriorly (superficially) by the clavipectoral fascia. The medial pectoral nerve pierces the pectoralis minor and the clavipectoral fascia. In attaching to the coracoid process, the pectoralis minor forms a 'bridge' - structures passing into the upper limb from the thorax will pass directly underneath."
+          },
+          {
+            "type": "p",
+            "text": "Axillary nodes are classified according to their positions relative to the pectoralis minor muscle. Level 1 are lateral, Level 2 are deep, Level 3 are medial. The pectoralis minor divides the axillary artery into three parts (in contrary sequence compared to the nodes) - first part medial, second part deep/posterior, third part lateral in relation to the pectoralis minor."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The muscle receives motor innervation from the medial pectoral nerve."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variations",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The origin is from the second, third and fourth or fifth ribs. The tendon of insertion may extend over the coracoid process to the greater tubercle. It may be split into several parts. Absence of this muscle is rare but happens with certain uncommon diseases, such as the Poland syndrome."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pectoralis minor muscle depresses the point of the shoulder, drawing the scapula superior, towards the thorax, and throwing its inferior angle posteriorly."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q51078062",
+          "name": "Fifth rib",
+          "ids": [
+            "fifth-rib-left",
+            "fifth-rib-right"
+          ]
+        },
+        {
+          "wikidata": "Q51077998",
+          "name": "Fourth rib",
+          "ids": [
+            "fourth-rib-left",
+            "fourth-rib-right"
+          ]
+        },
+        {
+          "wikidata": "Q51077755",
+          "name": "Third rib",
+          "ids": [
+            "third-rib-left",
+            "third-rib-right"
+          ]
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q905716",
+          "name": "coracoid process"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28791984",
+          "name": "medial rotation of the pectoral girdle"
+        },
+        {
+          "wikidata": "Q28790965",
+          "name": "protraction of the pectoral girdle"
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q707632",
+          "name": "superior thoracic artery"
+        },
+        {
+          "wikidata": "Q493410",
+          "name": "Thoraco-acromial artery",
+          "ids": [
+            "thoraco-acromial-artery-left",
+            "thoraco-acromial-artery-right"
+          ]
+        }
+      ]
+    },
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q66568778",
+          "name": "pectoral veins"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1978103",
+          "name": "Medial pectoral nerve",
+          "ids": [
+            "medial-pectoral-nerve-left",
+            "medial-pectoral-nerve-right"
+          ]
+        }
+      ]
+    }
+  }
+}

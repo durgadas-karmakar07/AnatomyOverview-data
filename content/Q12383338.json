@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "id": "Q12383338",
+  "name": "Carpometacarpal joints",
+  "structures": [
+    "carpometacarpal-joints"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Carpometacarpal joint",
+      "url": "https://en.wikipedia.org/w/index.php?title=Carpometacarpal_joint&oldid=1365975969",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Carpometacarpal_joint&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1365975969,
+      "revisionDate": "2026-07-25T14:30:00Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q12383338",
+      "url": "https://www.wikidata.org/w/index.php?title=Q12383338&oldid=2575110131",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575110131,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The carpometacarpal (CMC) joints are five joints in the wrist that articulate the distal row of carpal bones and the proximal bases of the five metacarpal bones."
+          },
+          {
+            "type": "p",
+            "text": "The CMC joint of the thumb or the first CMC joint, also known as the trapeziometacarpal (TMC) joint, differs significantly from the other four CMC joints and is therefore described separately."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Osteoarthritis of the carpometacarpal joints is a type of joint disease that results from breakdown of joint cartilage and underlying bone. When it affects the thumb it is termed trapeziometacarpal osteoarthritis."
+          },
+          {
+            "type": "p",
+            "text": "Carpometacarpal bossing is the presence of a small immovable protuberance over the joint."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q232377",
+          "name": "carpal bone"
+        },
+        {
+          "wikidata": "Q237229",
+          "name": "metacarpal bones"
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q752369",
+          "name": "Capitate bone",
+          "ids": [
+            "capitate-bone-left",
+            "capitate-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q724563",
+          "name": "Fifth metacarpal bone",
+          "ids": [
+            "fifth-metacarpal-bone-left",
+            "fifth-metacarpal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q724569",
+          "name": "Fourth metacarpal bone",
+          "ids": [
+            "fourth-metacarpal-bone-left",
+            "fourth-metacarpal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q54393",
+          "name": "Hamate bone",
+          "ids": [
+            "hamate-bone-left",
+            "hamate-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q724555",
+          "name": "Second metacarpal bone",
+          "ids": [
+            "second-metacarpal-bone-left",
+            "second-metacarpal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q836581",
+          "name": "Third metacarpal bone",
+          "ids": [
+            "third-metacarpal-bone-left",
+            "third-metacarpal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q265617",
+          "name": "Trapezium bone",
+          "ids": [
+            "trapezium-bone-left",
+            "trapezium-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q847084",
+          "name": "Trapezoid bone",
+          "ids": [
+            "trapezoid-bone-left",
+            "trapezoid-bone-right"
+          ]
+        }
+      ]
+    }
+  }
+}

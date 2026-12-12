@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "id": "Q958194",
+  "name": "Navicular bone",
+  "structures": [
+    "navicular-bone-left",
+    "navicular-bone-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Navicular bone",
+      "url": "https://en.wikipedia.org/w/index.php?title=Navicular_bone&oldid=1372908464",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Navicular_bone&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1372908464,
+      "revisionDate": "2026-09-02T22:48:01Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Navicular bone",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Navicular_bone&oldid=9396915",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Navicular_bone&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 9396915,
+      "revisionDate": "2024-03-05T20:19:06Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q958194",
+      "url": "https://www.wikidata.org/w/index.php?title=Q958194&oldid=2575072690",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575072690,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The navicular bone is a small bone found in the feet of most mammals."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The navicular is a wedge-shaped bone that articulates with five tarsal bones (talus, cuboid, and three cuneiform bones) forming syndesmotic joints. It is located in the midfoot together with the cuboid and three cuneiform bones."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Human anatomy",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The navicular bone in humans is one of the tarsal bones, found in the foot. Its name derives from the human bone's resemblance to a small boat, caused by the strongly concave proximal (i.e., posterior) articular surface. The term navicular bone or hand navicular bone was historically used for the scaphoid bone, one of the carpal bones of the wrist."
+          },
+          {
+            "type": "p",
+            "text": "The navicular bone in humans is located on the medial side of the foot, and articulates proximally with the talus, distally with the three cuneiform bones, and laterally with the cuboid."
+          },
+          {
+            "type": "p",
+            "text": "It is the last of the foot bones to start ossification and does not tend to do so until the beginning of the fourth year in typical anatomy, although a large range of variation has been reported."
+          },
+          {
+            "type": "p",
+            "text": "The tibialis posterior is the only muscle that attaches to the navicular bone. The main portion of the muscle inserts into the tuberosity of the navicular bone. An accessory navicular bone may be present in 2–14% of the general population."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The human navicular is not a commonly broken bone but it breaks due to two reasons. The first mechanism is a stress fracture which happens commonly in athletes, and the other mechanism is a high energy trauma."
+          },
+          {
+            "type": "p",
+            "text": "The navicular bone is a keystone of the foot: it is part of the coxa pedis and articulates with the talus, first, second and third cuneiform, cuboid and calcaneus. It plays an important role in the biomechanics of the foot, helping in inversion, eversion, and motion; it is a structural link between midfoot and forefoot and it is part of the longitudinal and transverse arch of the foot."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q15807",
+          "name": "foot"
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q4904823",
+          "name": "bifurcated ligament"
+        },
+        {
+          "wikidata": "Q66534098",
+          "name": "Calcaneonavicular ligament",
+          "ids": [
+            "calcaneonavicular-ligament-left",
+            "calcaneonavicular-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q658424",
+          "name": "Cuboid bone",
+          "ids": [
+            "cuboid-bone-left",
+            "cuboid-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q5298772",
+          "name": "Dorsal cuboideonavicular ligament",
+          "ids": [
+            "dorsal-cuboideonavicular-ligament-left",
+            "dorsal-cuboideonavicular-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q5298774",
+          "name": "Dorsal cuneonavicular ligaments",
+          "ids": [
+            "dorsal-cuneonavicular-ligaments-left",
+            "dorsal-cuneonavicular-ligaments-right"
+          ]
+        },
+        {
+          "wikidata": "Q3493614",
+          "name": "Intermediate cuneiform bone",
+          "ids": [
+            "intermediate-cuneiform-bone-left",
+            "intermediate-cuneiform-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q615837",
+          "name": "Lateral cuneiform bone",
+          "ids": [
+            "lateral-cuneiform-bone-left",
+            "lateral-cuneiform-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q288821",
+          "name": "Medial collateral ligament of ankle",
+          "ids": [
+            "medial-collateral-ligament-of-ankle"
+          ]
+        },
+        {
+          "wikidata": "Q1884889",
+          "name": "Medial cuneiform bone",
+          "ids": [
+            "medial-cuneiform-bone-left",
+            "medial-cuneiform-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q1542293",
+          "name": "Plantar calcaneonavicular ligament",
+          "ids": [
+            "plantar-calcaneonavicular-ligament-left",
+            "plantar-calcaneonavicular-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q7201580",
+          "name": "Plantar cuboideonavicular ligament",
+          "ids": [
+            "plantar-cuboideonavicular-ligament-left",
+            "plantar-cuboideonavicular-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q16920093",
+          "name": "Plantar cuneonavicular ligaments",
+          "ids": [
+            "plantar-cuneonavicular-ligaments-left",
+            "plantar-cuneonavicular-ligaments-right"
+          ]
+        },
+        {
+          "wikidata": "Q5298809",
+          "name": "Talonavicular ligament",
+          "ids": [
+            "talonavicular-ligament-left",
+            "talonavicular-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q13100",
+          "name": "Talus",
+          "ids": [
+            "talus-left",
+            "talus-right"
+          ]
+        }
+      ]
+    }
+  }
+}

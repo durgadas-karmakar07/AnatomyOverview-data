@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "id": "Q1395055",
+  "name": "Falx cerebri",
+  "structures": [
+    "falx-cerebri"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Falx cerebri",
+      "url": "https://en.wikipedia.org/w/index.php?title=Falx_cerebri&oldid=1380879934",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Falx_cerebri&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1380879934,
+      "revisionDate": "2026-10-18T14:24:15Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1395055",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1395055&oldid=2574347589",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574347589,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The falx cerebri (also known as the cerebral falx) is a large, crescent-shaped fold of dura mater that descends vertically into the longitudinal fissure to separate the cerebral hemispheres. It supports the dural sinuses that provide venous and CSF drainage from the brain. It is attached to the crista galli anteriorly, and blends with the tentorium cerebelli posteriorly."
+          },
+          {
+            "type": "p",
+            "text": "The falx cerebri is often subject to age-related calcification, and a site of falcine meningiomas."
+          },
+          {
+            "type": "p",
+            "text": "The falx cerebri is named for its sickle-like shape."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Anatomy",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The falx cerebri is a strong, crescent-shaped sheet of dura mater lying in the sagittal plane between the two cerebral hemispheres. It is one of four dural partitions of the brain along with the falx cerebelli, tentorium cerebelli, and diaphragma sellae; it is formed through invagination of the dura mater into the longitudinal fissure between the cerebral hemispheres."
+          },
+          {
+            "type": "p",
+            "text": "Anteriorly, the falx cerebri is narrower, thinner, and may have a number of perforations. It is broader posteriorly."
+          },
+          {
+            "type": "h",
+            "text": "Attachments"
+          },
+          {
+            "type": "p",
+            "text": "The falx cerebri attaches anteriorly at the crista galli (proximally to the cribriform plate and to the frontal and ethmoid sinuses)."
+          },
+          {
+            "type": "p",
+            "text": "Posteriorly, it blends into the upper surface of the cerebellar tentorium."
+          },
+          {
+            "type": "p",
+            "text": "Its convex superior margin is attached to the internal surface of the skull on either side of the midline. This attachment runs as far back as the internal occipital protuberance (the latter representing its posterior-most point of attachment); the superior sagittal sinus runs in the cranial groove between the falx cerebri's two attachments."
+          },
+          {
+            "type": "p",
+            "text": "The (concave) inferior margin of the falx cerebri is free."
+          },
+          {
+            "type": "h",
+            "text": "Anatomical relations"
+          },
+          {
+            "type": "p",
+            "text": "The falx cerebri is situated in the longitudinal fissure, in between the cerebral hemispheres. The corpus callosum lies immediately inferior to the lower (free) margin of falx cerebri."
+          },
+          {
+            "type": "h",
+            "text": "Dural venous sinuses"
+          },
+          {
+            "type": "p",
+            "text": "The superior sagittal sinus is contained in the superior margin of the falx cerebri and overlies the longitudinal fissure of the brain."
+          },
+          {
+            "type": "p",
+            "text": "The inferior sagittal sinus is contained in the inferior free margin of the falx cerebri and arches over the corpus callosum, deep within the longitudinal fissure."
+          },
+          {
+            "type": "p",
+            "text": "The straight sinus courses along the juncture of the falx cerebri and cerebellar tentorium."
+          },
+          {
+            "type": "h",
+            "text": "Microanatomy"
+          },
+          {
+            "type": "p",
+            "text": "The falx cerebri contains blood vessels, and nerves."
+          }
+        ]
+      }
+    },
+    "bloodSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Vascular supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The falx cerebri receives its blood supply primarily from two vessels; the anterior portion receives blood supply from the anterior meningeal artery (a.k.a. anterior falx artery, or anterior falcine artery) (a branch of the anterior ethmoidal artery), and the posterior portion from the posterior meningeal artery (a branch of the ascending pharyngeal artery)."
+          },
+          {
+            "type": "p",
+            "text": "Lymphatic drainage of the falx cerebri occurs mostly via meningeal lymphatic vessels that run parallel to the dural sinuses and that eventually exit the cranial vault through the jugular foramen to empty into deep cervical lymph nodes. A minority of lymph from the falx cerebri is drained anteriorly through the cribiform plate into the lymphatics of the nasal mucosa."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The falx cerebri receives innervation from all three branches of the trigeminal nerve. It receives sympathetic innervation predominantly from the superior cervical ganglia. It may receive additional innervation from dorsal rami of CN 1 and CN 2, the hypoglossal nerve, and recurrent branches of the vagus nerve."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Anatomical variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Total or partial agenesis of the falx cerebri may occur, and may result in adherence of the cerebral hemispheres across the midline. Agenesis is usually associated with other developmental complications; falx cerebri agenesis in absence of other neural symptoms is exceedingly rare."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Calcification"
+          },
+          {
+            "type": "p",
+            "text": "Calcification of the falx cerebri is more prevalent in older patients, often without a determinable cause, and without pathogenic symptoms."
+          },
+          {
+            "type": "h",
+            "text": "Meningioma"
+          },
+          {
+            "type": "p",
+            "text": "Falcine meningioma is a meningioma arising from the falx cerebri and completely concealed by the overlying cortex. Falcine meningioma tends to grow predominantly into one cerebral hemisphere but is often bilateral, and in some patients the tumor grows into the inferior edge of the sagittal sinus. However, although much information is available regarding meningiomas, little is known about falcine meningiomas."
+          },
+          {
+            "type": "h",
+            "text": "Surgical landmark"
+          },
+          {
+            "type": "p",
+            "text": "The falx cerebri is a significant surgical landmark for access of the lateral ventricles via the interhemispheric transcallosal approach; agenesis (complete or partial) of the falx cerebri results in the adherence of the cerebral hemispheres, blocking midline transcallosal surgical access to the ventricles."
+          },
+          {
+            "type": "h",
+            "text": "Subfalcine brain herniation"
+          },
+          {
+            "type": "p",
+            "text": "Subfalcine herniation of the cingulate gyrus may occur following traumatic brain injury."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q833567",
+          "name": "crista galli"
+        },
+        {
+          "wikidata": "Q4115130",
+          "name": "frontal crest"
+        }
+      ]
+    }
+  }
+}

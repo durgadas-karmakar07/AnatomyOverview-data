@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "id": "Q192570",
+  "name": "Pons",
+  "structures": [
+    "pons-left",
+    "pons-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Pons",
+      "url": "https://en.wikipedia.org/w/index.php?title=Pons&oldid=1371450602",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Pons&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1371450602,
+      "revisionDate": "2026-08-26T14:30:13Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Pons",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Pons&oldid=5490239",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Pons&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 5490239,
+      "revisionDate": "2016-09-30T01:44:32Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q192570",
+      "url": "https://www.wikidata.org/w/index.php?title=Q192570&oldid=2574341289",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574341289,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The pons (from Latin pons, 'bridge') is the part of the brainstem that, in humans and other mammals, lies inferior to the midbrain, superior to the medulla oblongata, and anterior to the cerebellum."
+          },
+          {
+            "type": "p",
+            "text": "The pons is also called the pons Varolii ('bridge of Variolus'), after the Italian anatomist and surgeon Costanzo Varolio (1543–1575). The pons contains neural pathways and nerve tracts that conduct signals from the brain down to the cerebellum and medulla, as well as pathways that carry the sensory signals up into the thalamus."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The pons is part of the hindbrain, the ancient rear part of the brain. It acts as a bridge, and has nerve fibres connecting the cerebellum to the medulla oblongata. In humans it is above the medulla and below the midbrain."
+          },
+          {
+            "type": "p",
+            "text": "Mainly, its function is to carry white fibres (\"wiring\") which conduct signals from the cerebrum down to the cerebellum and medulla, and tracts that carry the sensory signals up into the thalamus."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The pons in humans measures about 2.5 centimetres (0.98 in) in length. It is the part of the brainstem situated between the midbrain and the medulla oblongata. The horizontal medullopontine sulcus demarcates the boundary between the pons and medulla oblongata on the ventral aspect of the brainstem, and the roots of cranial nerves 6, 7, and 8 emerge from the brainstem along this groove. The junction of pons, medulla oblongata, and cerebellum forms the cerebellopontine angle. The superior pontine sulcus separates the pons from the midbrain. Posteriorly, the pons curves on either side into a middle cerebellar peduncle."
+          },
+          {
+            "type": "p",
+            "text": "A cross-section of the pons divides it into a ventral and a dorsal area. The ventral pons is known as the basilar part, and the dorsal pons is known as the pontine tegmentum."
+          },
+          {
+            "type": "p",
+            "text": "The ventral aspect of the pons faces the clivus, with the pontine cistern intervening between the two structures. The ventral surface of the pons features a midline basilar sulcus along which the basilar artery may or may not course. There is a bulge to either side of the basilar sulcus, created by the pontine nuclei that are interweaved amid the descending fibres within the substance of the pons. The superior cerebellar artery winds around the upper margin of the pons."
+          },
+          {
+            "type": "h",
+            "text": "Nuclei"
+          },
+          {
+            "type": "p",
+            "text": "A number of cranial nerve nuclei are present in the pons:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "mid-pons: the principal sensory nucleus of trigeminal nerve (5)",
+              "mid-pons: the motor nucleus for the trigeminal nerve (5)",
+              "lower down in the pons: abducens nucleus (6)",
+              "lower down in the pons: facial nerve nucleus (7)",
+              "lower down in the pons: vestibulocochlear nuclei (vestibular nuclei and cochlear nuclei) (8)"
+            ]
+          }
+        ]
+      }
+    },
+    "bloodSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Vasculature",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Most of the pons is supplied by the pontine arteries, which arise from the basilar artery. A smaller portion of the pons is supplied by the anterior and posterior inferior cerebellar arteries."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "During embryonic development, the metencephalon develops from the rhombencephalon and gives rise to two structures: the pons and the cerebellum. The alar plate produces sensory neuroblasts, which will give rise to the solitary nucleus and its special visceral afferent (SVA) column; the cochlear and vestibular nuclei, which form the special somatic afferent (SSA) fibers of the vestibulocochlear nerve, the spinal and principal trigeminal nerve nuclei, which form the general somatic afferent column (GSA) of the trigeminal nerve, and the pontine nuclei, which relay to the cerebellum."
+          },
+          {
+            "type": "p",
+            "text": "Basal plate neuroblasts give rise to the abducens nucleus, which forms the general somatic efferent fibers (GSE); the facial and motor trigeminal nuclei, which form the special visceral efferent (SVE) column; and the superior salivatory nucleus, which forms the general visceral efferent fibers (GVE) of the facial nerve."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Functions of these four cranial nerves (5–8) include regulation of respiration; control of involuntary actions; sensory roles in hearing, equilibrium, and taste; and in facial sensations such as touch and pain, as well as motor roles in eye movement, facial expressions, chewing, swallowing, and the secretion of saliva and tears."
+          },
+          {
+            "type": "p",
+            "text": "The pons contains nuclei that relay signals from the forebrain to the cerebellum, along with nuclei that deal primarily with sleep, respiration, swallowing, bladder control, hearing, equilibrium, taste, eye movement, facial expressions, facial sensation, and posture."
+          },
+          {
+            "type": "p",
+            "text": "Within the pons is the pneumotaxic center consisting of the subparabrachial and the medial parabrachial nuclei. This center regulates the transition from inhalation to exhalation."
+          },
+          {
+            "type": "p",
+            "text": "The pons is implicated in sleep paralysis, and may also play a role in generating dreams."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Central pontine myelinolysis is a demyelinating disease that causes difficulty with sense of balance, walking, sense of touch, swallowing and speaking. In a clinical setting, it is often associated with transplant or rapid correction of blood sodium. Undiagnosed, it can lead to death or locked-in syndrome."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q182228",
+          "name": "Brainstem",
+          "ids": [
+            "brainstem"
+          ]
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q7228291",
+          "name": "pontine arteries"
+        }
+      ]
+    }
+  }
+}

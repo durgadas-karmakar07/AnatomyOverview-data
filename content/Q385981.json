@@ -1,0 +1,171 @@
+{
+  "version": 1,
+  "id": "Q385981",
+  "name": "Mandibular nerve",
+  "structures": [
+    "mandibular-nerve"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Mandibular nerve",
+      "url": "https://en.wikipedia.org/w/index.php?title=Mandibular_nerve&oldid=1388897048",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Mandibular_nerve&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1388897048,
+      "revisionDate": "2026-11-30T19:42:26Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q385981",
+      "url": "https://www.wikidata.org/w/index.php?title=Q385981&oldid=2574353315",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574353315,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In neuroanatomy, the mandibular nerve (V3) is the largest of the three divisions of the trigeminal nerve, the fifth cranial nerve (CN V). Unlike the other divisions of the trigeminal nerve (ophthalmic nerve, maxillary nerve) which contain only afferent fibers, the mandibular nerve contains both afferent and efferent fibers. These nerve fibers innervate structures of the lower jaw and face, such as the tongue, lower lip, and chin. The mandibular nerve also innervates the muscles of mastication."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Course"
+          },
+          {
+            "type": "p",
+            "text": "The large sensory root of mandibular nerve emerges from the lateral part of the trigeminal ganglion and exits the cranial cavity through the foramen ovale. The motor root (Latin: radix motoria s. portio minor), the small motor root of the trigeminal nerve, passes under the trigeminal ganglion and through the foramen ovale to unite with the sensory root just outside the skull."
+          },
+          {
+            "type": "p",
+            "text": "The mandibular nerve immediately passes between tensor veli palatini, which is medial, and lateral pterygoid, which is lateral, and gives off a meningeal branch (nervus spinosus) and the nerve to medial pterygoid from its medial side. The nerve then divides into a small anterior division and a large posterior division."
+          },
+          {
+            "type": "h",
+            "text": "Branches"
+          },
+          {
+            "type": "p",
+            "text": "The mandibular nerve gives off the following branches:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "From the main trunk (before the division):",
+              "meningeal branch (nervus spinosus) (sensory)",
+              "medial pterygoid nerve (motor)",
+              "From the anterior division:",
+              "masseteric nerve (motor)",
+              "deep temporal nerves (motor)",
+              "buccal nerve (sensory)",
+              "lateral pterygoid nerve (motor)",
+              "From the posterior division:",
+              "auriculotemporal nerve (sensory)",
+              "lingual nerve (sensory)",
+              "inferior alveolar nerve (mixed)",
+              "mylohyoid nerve (motor)",
+              "incisive nerve (sensory)",
+              "mental nerve (sensory)"
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Muscle Innervation"
+          },
+          {
+            "type": "p",
+            "text": "(Motor Innervation - Muscles of mastication)"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Masseteric nerve",
+              "Masseter muscle",
+              "Medial pterygoid nerve",
+              "Medial pterygoid muscle",
+              "Tensor tympani muscle",
+              "Tensor veli palatini (via tensor veli palatini branch)",
+              "Lateral pterygoid nerve",
+              "Lateral pterygoid muscle",
+              "Deep temporal nerve",
+              "Temporalis muscle",
+              "Mylohyoid nerve (Inferior alveolar)",
+              "Mylohyoid muscle",
+              "Anterior digastric muscle"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "(Sensory Innervation)"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Buccal nerve",
+              "Inside of the cheek (buccal mucosa), external cheek, lower molar gingiva",
+              "Meningeal branch (nervus spinosus)",
+              "Posterior section of the dura mater in middle cranial fossa"
+            ]
+          },
+          {
+            "type": "list",
+            "items": [
+              "Auriculotemporal nerve",
+              "External ear, temporal skin, temporomandibular joint, tympanic membrane",
+              "Incisive nerve",
+              "Mandibular incisors, canines and gingiva",
+              "Mental nerve",
+              "Skin of the chin, mucosa of lower lip, lower gingiva",
+              "Lingual nerve",
+              "General sensation to anterior 2/3 of the tongue"
+            ]
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The nerve is derived from the first pharyngeal arch, and follows similar development to the ophthalmic and maxillary branches, which includes three stages. A pioneer neurite emerges and other developing nerves fasciculate with this neurite over time, then the neurites separate and penetrate into the basal lamina, before finally growing between the cells which they will innervate and forming free nerve endings. The nerve is usually noticeable at around Carnegie stage 14 along with the other branches."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "branchOf": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q189763",
+          "name": "Trigeminal nerve (V)",
+          "ids": [
+            "trigeminal-nerve-v-left",
+            "trigeminal-nerve-v-right"
+          ]
+        }
+      ]
+    }
+  }
+}

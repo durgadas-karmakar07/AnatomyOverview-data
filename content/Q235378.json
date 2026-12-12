@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "id": "Q235378",
+  "name": "Epiglottis",
+  "structures": [
+    "epiglottis"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Epiglottis",
+      "url": "https://en.wikipedia.org/w/index.php?title=Epiglottis&oldid=1389088745",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Epiglottis&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1389088745,
+      "revisionDate": "2026-12-01T19:21:33Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Epiglottis",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Epiglottis&oldid=9517374",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Epiglottis&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 9517374,
+      "revisionDate": "2024-05-01T01:30:16Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The epiglottis (pl.: epiglottises or epiglottides) is a leaf-shaped flap in the throat that prevents food and water from entering the trachea and the lungs. It stays open during breathing, allowing air into the larynx. During swallowing, it closes to prevent aspiration of food into the lungs, forcing the swallowed liquids or food to go along the esophagus toward the stomach instead. It is thus the valve that diverts passage to either the trachea or the esophagus."
+          },
+          {
+            "type": "p",
+            "text": "The epiglottis is made of elastic cartilage covered with a mucous membrane, attached to the entrance of the larynx. It projects upwards and backwards behind the tongue and the hyoid bone."
+          },
+          {
+            "type": "p",
+            "text": "The epiglottis may be inflamed in a condition called epiglottitis, which is most commonly due to the vaccine-preventable bacterium Haemophilus influenzae. Dysfunction may cause the inhalation of food, called aspiration, which may lead to pneumonia or airway obstruction. The epiglottis is also an important landmark for intubation."
+          },
+          {
+            "type": "p",
+            "text": "The epiglottis has been identified as early as Aristotle, and gets its name from being above the glottis (epi- + glottis)."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The epiglottis is a thin flap that isn't a muscle in the oesophagus. It is the top part of the larynx. It closes to stop food from going down the trachea. It opens to allow breathing."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The epiglottis sits at the entrance of the larynx. It is shaped like a leaf of purslane and has a free upper part that rests behind the tongue, and a lower stalk (Latin: petiolus). The stalk originates from the back surface of the thyroid cartilage, connected by a thyroepiglottic ligament. At the sides, the stalk is connected to the arytenoid cartilages at the walls of the larynx by folds."
+          },
+          {
+            "type": "p",
+            "text": "The epiglottis originates at the entrance of the larynx, and is attached to the hyoid bone. From there, it projects upwards and backwards behind the tongue. The space between the epiglottis and the tongue is called the vallecula."
+          },
+          {
+            "type": "h",
+            "text": "Microanatomy"
+          },
+          {
+            "type": "p",
+            "text": "The epiglottis has two surfaces; a forward-facing anterior surface, and a posterior surface facing the larynx. The forward-facing surface is covered with several layers of thin cells (stratified squamous epithelium), and is not covered with keratin, the same surface as the back of the tongue. The back surface is covered in a layer of column-shaped cells with cilia, similar to the rest of the respiratory tract. It also has mucus-secreting goblet cells. There is an intermediate zone between these surfaces that contains cells that transition in shape. The body of the epiglottis consists of elastic cartilage."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The epiglottis arises from the hypopharyngeal eminence between the third and fourth pharyngeal arches. It can be seen as a distinct structure later than the other cartilage of the pharynx, visible around the fifth month of development. The position of the epiglottis also changes with ageing. In infants, it touches the soft palate, whereas in adults, its position is lower."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A high-rising epiglottis is a normal anatomical variation, visible during an examination of the mouth. It does not cause any serious problem apart from maybe a mild sensation of a foreign body in the throat. It is seen more often in children than adults and does not need any medical or surgical intervention. The front surface of the epiglottis is occasionally notched."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The epiglottis is normally pointed upward during breathing with its underside functioning as part of the pharynx. There are taste buds on the epiglottis."
+          },
+          {
+            "type": "h",
+            "text": "Swallowing"
+          },
+          {
+            "type": "p",
+            "text": "During swallowing, the epiglottis bends backwards, folding over the entrance to the trachea, and preventing food from going into it. The folding backwards is a complex movement the causes of which are not completely understood. It is likely that during swallowing the hyoid bone and the larynx move upward and forward, which increases passive pressure from the back of the tongue; the aryepiglottic muscles contract; the passive weight of the food pushes down; and the laryngeal and thyroarytenoid muscles contract. The consequence of this is that during swallowing the bent epiglottis blocks off the trachea, preventing food from going into it; food instead travels down the esophagus, which is behind it."
+          },
+          {
+            "type": "h",
+            "text": "Speech sounds"
+          },
+          {
+            "type": "p",
+            "text": "In many languages, the epiglottis is not essential for producing sounds. In some languages, the epiglottis is used to produce epiglottal consonant speech sounds, though this sound-type is rather rare."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Inflammation"
+          },
+          {
+            "type": "p",
+            "text": "The inflammation of the epiglottis is known as epiglottitis. Epiglottitis is mainly caused by Haemophilus influenzae. A person with epiglottitis may have a fever, sore throat, difficulty swallowing, and difficulty breathing. For this reason, acute epiglottitis is considered a medical emergency, because of the risk of obstruction of the pharynx. Epiglottitis is often managed with antibiotics, inhaled aerosolised epinephrine to act as a bronchodilator, and may require tracheal intubation or a tracheostomy if breathing is difficult."
+          },
+          {
+            "type": "p",
+            "text": "The incidence of epiglottitis has decreased significantly in countries where vaccination against Haemophilus influenzae is administered."
+          },
+          {
+            "type": "h",
+            "text": "Aspiration"
+          },
+          {
+            "type": "p",
+            "text": "When food or other objects travel down the respiratory tract rather than down the esophagus to the stomach, this is called aspiration. This can lead to the obstruction of airways, inflammation of lung tissue, and aspiration pneumonia; and in the long term, atelectasis and bronchiectasis. One reason aspiration can occur is because of failure of the epiglottis to close completely."
+          },
+          {
+            "type": "p",
+            "text": "If food or liquid enters the airway due to the epiglottis failing to close properly, throat-clearing or a cough reflex may occur to protect the respiratory system and expel material from the airway. Where there is impairment in laryngeal vestibule sensation, silent aspiration (entry of material to the airway that does not result in a cough reflex) may occur."
+          },
+          {
+            "type": "h",
+            "text": "Other"
+          },
+          {
+            "type": "p",
+            "text": "The epiglottis and vallecula are important anatomical landmarks in intubation. Abnormal positioning of the epiglottis is a rare cause of obstructive sleep apnoea."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

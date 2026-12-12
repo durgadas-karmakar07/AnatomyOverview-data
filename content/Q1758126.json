@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "id": "Q1758126",
+  "name": "Musculocutaneous nerve",
+  "structures": [
+    "musculocutaneous-nerve-left",
+    "musculocutaneous-nerve-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Musculocutaneous nerve",
+      "url": "https://en.wikipedia.org/w/index.php?title=Musculocutaneous_nerve&oldid=1388200703",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Musculocutaneous_nerve&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1388200703,
+      "revisionDate": "2026-11-27T01:14:29Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1758126",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1758126&oldid=2574379811",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574379811,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The musculocutaneous nerve is a mixed branch of the lateral cord of the brachial plexus derived from cervical spinal nerves C5-C7. It arises opposite the lower border of the pectoralis minor. It provides motor innervation to the muscles of the anterior compartment of the arm: the coracobrachialis, biceps brachii, and brachialis. It provides sensory innervation to the lateral forearm (via its terminal branch). It courses through the anterior part of the arm, terminating 2 cm above elbow; after passing the lateral edge of the tendon of biceps brachii it is becomes known as the lateral cutaneous nerve of the forearm."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Course"
+          },
+          {
+            "type": "p",
+            "text": "Musculocutaneous nerve arises from the lateral cord of the brachial plexus with root value of C5 to C7 of the spinal cord. It follows the course of the third part of the axillary artery (part of the axillary artery distal to the pectoralis minor) laterally and enters the frontal aspect of the arm where it penetrates the coracobrachialis muscle. It then passes downwards and laterally between the biceps brachii (above) and the brachialis muscles (below), to the lateral side of the arm; at 2 cm above the elbow it pierces the deep fascia lateral to the tendon of the biceps brachii and is continued into the forearm as the lateral cutaneous nerve of the forearm."
+          },
+          {
+            "type": "h",
+            "text": "Distribution"
+          },
+          {
+            "type": "h",
+            "text": "Motor innervation"
+          },
+          {
+            "type": "p",
+            "text": "In its course through the arm it innervates the coracobrachialis, biceps brachii, and the greater part of the brachialis."
+          },
+          {
+            "type": "h",
+            "text": "Sensory innervation"
+          },
+          {
+            "type": "p",
+            "text": "Its terminal branch, the lateral cutaneous nerve of the forearm, supplies the sensation of the lateral side of the forearm from the elbow to the wrist."
+          },
+          {
+            "type": "p",
+            "text": "The musculocutaneous nerve also gives articular branches to the elbow joint and to the humerus."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The musculocutaneous nerve presents frequent variations and communications with the median nerve."
+          },
+          {
+            "type": "list",
+            "items": [
+              "It may adhere for some distance to the median and then pass outward, beneath the biceps brachii, instead of through the coracobrachialis.",
+              "Some of the fibers of the median may run for some distance in the musculocutaneous and then leave it to join their proper trunk; less frequently the reverse is the case, and the median sends a branch to join the musculocutaneous.",
+              "The nerve may pass under the coracobrachialis or through the biceps brachii.",
+              "Occasionally it gives a filament to the pronator teres, and it supplies the dorsal surface of the thumb when the superficial branch of the radial nerve is absent."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q379859",
+          "name": "upper arm"
+        }
+      ]
+    },
+    "branchOf": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q596725",
+          "name": "lateral cord"
+        }
+      ]
+    }
+  }
+}

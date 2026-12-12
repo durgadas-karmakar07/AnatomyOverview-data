@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "id": "Q1508879",
+  "name": "Iliacus muscle",
+  "structures": [
+    "iliacus-muscle-left",
+    "iliacus-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Iliacus muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Iliacus_muscle&oldid=1387369446",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Iliacus_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387369446,
+      "revisionDate": "2026-11-23T17:27:46Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1508879",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1508879&oldid=2575071278",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575071278,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The iliacus is a flat, triangular muscle which fills the iliac fossa. It forms the lateral portion of iliopsoas, providing flexion of the thigh and lower limb at the acetabulofemoral joint."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The iliacus arises from the iliac fossa on the interior side of the hip bone, and also from the region of the anterior inferior iliac spine (AIIS). It joins the psoas major to form the iliopsoas. It proceeds across the iliopubic eminence through the muscular lacuna to its insertion on the lesser trochanter of the femur. Its fibers are often inserted in front of those of the psoas major and extend distally over the lesser trochanter."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The iliopsoas is innervated by the femoral nerve and direct branches from the lumbar plexus."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In open-chain exercises, as part of the iliopsoas, the iliacus is important for lifting (flexing) the femur forward (e.g. front scale). In closed-chain exercises, the iliopsoas bends the trunk forward and can lift the trunk from a lying posture (e.g. sit-ups, back scale) because the psoas major crosses several vertebral joints and the sacroiliac joint. From its origin in the lesser pelvis the iliacus acts exclusively on the hip joint."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q5997960",
+          "name": "iliac fossa"
+        },
+        {
+          "wikidata": "Q233316",
+          "name": "Sacrum",
+          "ids": [
+            "sacrum"
+          ]
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q6531656",
+          "name": "lesser trochanter"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792786",
+          "name": "flexion of the hip joint"
+        },
+        {
+          "wikidata": "Q28792791",
+          "name": "medially rotating the hip joint"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q66512099",
+          "name": "nerve to iliacus"
+        }
+      ]
+    }
+  }
+}

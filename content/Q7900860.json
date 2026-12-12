@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "id": "Q7900860",
+  "name": "Urogenital region",
+  "structures": [
+    "urogenital-region-left",
+    "urogenital-region-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Urogenital triangle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Urogenital_triangle&oldid=1380893172",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Urogenital_triangle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1380893172,
+      "revisionDate": "2026-10-18T15:59:26Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The urogenital triangle is the anterior part of the perineum. In female mammals, it contains the vulva, while in male mammals, it contains the penis and scrotum."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The urogenital triangle is the area bound by a triangle with one vertex at the pubic symphysis and the two other vertices at the iliac tuberosities of the pelvic bone."
+          },
+          {
+            "type": "h",
+            "text": "Components"
+          },
+          {
+            "type": "p",
+            "text": "As might be expected, the contents of the urogenital triangle differ greatly between the male and the female. Some of the components include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Posterior scrotal nerves / posterior labial nerves",
+              "Urethra",
+              "Vagina",
+              "Bulbourethral gland / Bartholin's gland",
+              "Muscles",
+              "Superficial transverse perineal muscle",
+              "Ischiocavernosus muscle",
+              "Bulbospongiosus muscle",
+              "Penile crura / clitoral crura",
+              "Bulb of penis / vestibular bulbs",
+              "Urogenital diaphragm",
+              "Muscular perineal body",
+              "Superficial and deep perineal pouch",
+              "Blood vessels and lymphatics"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

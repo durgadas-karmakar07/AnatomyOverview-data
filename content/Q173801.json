@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "id": "Q173801",
+  "name": "Tympanic membrane",
+  "structures": [
+    "tympanic-membrane-left",
+    "tympanic-membrane-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Eardrum",
+      "url": "https://en.wikipedia.org/w/index.php?title=Eardrum&oldid=1388572231",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Eardrum&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1388572231,
+      "revisionDate": "2026-11-28T21:28:54Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Tympanic membrane",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Tympanic_membrane&oldid=9183506",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Tympanic_membrane&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 9183506,
+      "revisionDate": "2023-11-10T21:53:00Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q173801",
+      "url": "https://www.wikidata.org/w/index.php?title=Q173801&oldid=2574338362",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574338362,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In the anatomy of humans and various other tetrapods, the eardrum, also called the tympanic membrane or myringa, is a thin, cone-shaped membrane that separates the external ear from the middle ear. Its function is to transmit changes in pressure of sound from the air to the ossicles inside the middle ear, and thence to the oval window in the fluid-filled cochlea. The ear thereby converts and amplifies vibration in the air to vibration in cochlear fluid. The malleus bone bridges the gap between the eardrum and the other ossicles."
+          },
+          {
+            "type": "p",
+            "text": "Rupture or perforation of the eardrum can lead to conductive hearing loss. Collapse or retraction of the eardrum can cause conductive hearing loss or cholesteatoma."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The tympanic membrane, also called an eardrum, is a thin membrane that separates the external ear from the middle ear in humans and other animals. It moves sound from the air to the ossicles inside the middle ear. The malleus bone bridges the gap between the eardrum and the other ossicles."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Examination"
+          },
+          {
+            "type": "p",
+            "text": "When the eardrum is illuminated during a medical examination, a cone of light radiates from the tip of the malleus to the periphery in the anteroinferior quadrant, this is what is known clinically as 5 o'clock."
+          },
+          {
+            "type": "h",
+            "text": "Rupture"
+          },
+          {
+            "type": "p",
+            "text": "Unintentional perforation (rupture) has been described in blast injuries and air travel, typically in patients experiencing upper respiratory congestion that prevents equalization of pressure in the middle ear. It is also known to occur in swimming, diving (including scuba diving), and martial arts."
+          },
+          {
+            "type": "p",
+            "text": "Patients with tympanic membrane rupture may experience bleeding, tinnitus, hearing loss, vertigo. However, they rarely require medical intervention, as between 80 and 95 percent of ruptures recover completely within two to four weeks."
+          },
+          {
+            "type": "h",
+            "text": "Surgical puncture for treatment of middle ear infections"
+          },
+          {
+            "type": "p",
+            "text": "In some cases, the pressure of fluid in an infected middle ear is great enough to cause the eardrum to rupture naturally. Usually, this consists of a small hole (perforation), from which fluid can drain out of the middle ear. If this does not occur naturally, a myringotomy (tympanotomy, tympanostomy) can be performed. A myringotomy is a surgical procedure in which a tiny incision is created in the eardrum to relieve pressure caused by excessive buildup of fluid, or to drain pus from the middle ear. The fluid or pus comes from a middle ear infection (otitis media), which is a common problem in children. Without the insertion of a tube, the incision usually heals spontaneously in two to three weeks. Depending on the type, the tube is either naturally extruded in 6 to 12 months or removed during a minor procedure."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q609753",
+          "name": "External ear",
+          "ids": [
+            "external-ear"
+          ]
+        },
+        {
+          "wikidata": "Q501553",
+          "name": "Middle ear",
+          "ids": [
+            "middle-ear"
+          ]
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q319636",
+          "name": "malleus"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "id": "Q285715",
+  "name": "Inguinal ligament",
+  "structures": [
+    "inguinal-ligament-left",
+    "inguinal-ligament-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Inguinal ligament",
+      "url": "https://en.wikipedia.org/w/index.php?title=Inguinal_ligament&oldid=1387362927",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Inguinal_ligament&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387362927,
+      "revisionDate": "2026-11-23T16:42:52Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q285715",
+      "url": "https://www.wikidata.org/w/index.php?title=Q285715&oldid=2575103471",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575103471,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The inguinal ligament, also known as Poupart's ligament or groin ligament, is a band running from the pubic tubercle to the anterior superior iliac spine. It forms the base of the inguinal canal through which an indirect inguinal hernia may develop. Additionally, the term \"pubic ligament\" is colloquially used to refer to the inguinal ligament."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The inguinal ligament runs from the anterior superior iliac crest of the ilium to the pubic tubercle of the pubic bone. It is formed by the external abdominal oblique aponeurosis and is continuous with the fascia lata of the thigh."
+          },
+          {
+            "type": "p",
+            "text": "There is some dispute over the attachments."
+          },
+          {
+            "type": "p",
+            "text": "Structures that pass deep to the inguinal ligament include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Psoas major, iliacus, pectineus",
+              "Femoral nerve, artery, and vein",
+              "Lateral cutaneous nerve of thigh",
+              "Lymphatics"
+            ]
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The ligament serves to contain soft tissues as they course anteriorly from the trunk to the lower extremity. This structure demarcates the superior border of the femoral triangle. It demarcates the inferior border of the inguinal triangle."
+          },
+          {
+            "type": "p",
+            "text": "The midpoint of the inguinal ligament, halfway between the anterior superior iliac spine and pubic tubercle, is the landmark for the femoral nerve. The mid-inguinal point, halfway between the anterior superior iliac spine and the pubic symphysis, is the landmark for the femoral artery. The external iliac arteries pass the inguinal ligament posteriorly and inferiorly."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q4771403",
+          "name": "anterior superior iliac spine"
+        },
+        {
+          "wikidata": "Q5436624",
+          "name": "Cribriforme Fascia"
+        },
+        {
+          "wikidata": "Q1397347",
+          "name": "Fascia lata",
+          "ids": [
+            "fascia-lata-left",
+            "fascia-lata-right"
+          ]
+        },
+        {
+          "wikidata": "Q5998334",
+          "name": "Iliopectineal arch",
+          "ids": [
+            "iliopectineal-arch-left",
+            "iliopectineal-arch-right"
+          ]
+        },
+        {
+          "wikidata": "Q7257273",
+          "name": "pubic tubercle"
+        }
+      ]
+    }
+  }
+}

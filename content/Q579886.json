@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "id": "Q579886",
+  "name": "Submandibular gland",
+  "structures": [
+    "submandibular-gland-left",
+    "submandibular-gland-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Submandibular gland",
+      "url": "https://en.wikipedia.org/w/index.php?title=Submandibular_gland&oldid=1380879457",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Submandibular_gland&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1380879457,
+      "revisionDate": "2026-10-18T14:21:15Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Submandibular gland",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Submandibular_gland&oldid=9183449",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Submandibular_gland&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 9183449,
+      "revisionDate": "2023-11-10T21:24:01Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q579886",
+      "url": "https://www.wikidata.org/w/index.php?title=Q579886&oldid=2574343428",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574343428,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The paired submandibular glands (historically known as submaxillary glands) are major salivary glands located beneath the floor of the mouth. In adult humans, they each weigh about 15 grams and contribute some 60–67% of unstimulated saliva secretion; on stimulation, their contribution decreases in proportion as parotid gland secretion rises to 50%. The average length of the normal adult human submandibular salivary gland is approximately 27 mm, while the average width is approximately 14.3 mm."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The submandibular glands are salivary glands. They are under the bottom part of the mouth."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Each submandibular gland is divided into a superficial part and a deep part, which are separated by the mylohyoid muscle:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The superficial part comprises most of the gland and lies inferior and superficial to the mylohyoid muscle.",
+              "The smaller deep part curves around the posterior free border of the mylohyoid muscle and extends into the floor of the mouth."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Submandibular duct"
+          },
+          {
+            "type": "p",
+            "text": "The submandibular duct, also called Wharton's duct, is approximately 5 cm long. It arises from the deep part of the gland and runs anteriorly through the floor of the mouth. The lingual nerve loops beneath the duct, passing from its lateral to its medial side. The duct opens at the sublingual caruncle on either side of the lingual frenulum."
+          },
+          {
+            "type": "p",
+            "text": "The gland can be bilaterally palpated inferior and posterior to the body of the mandible by moving inward from the inferior border of the mandible near its angle while the head is tilted forwards."
+          },
+          {
+            "type": "h",
+            "text": "Submandibular gland papilla"
+          },
+          {
+            "type": "p",
+            "text": "The terminal part of the submandibular duct is located in the floor of the mouth and opens through the orifice of the submandibular duct papilla. The position of the duct and its 0.5–1.5 mm-wide ostium is invariably symmetric but quite unpredictable; consequently, the submandibular duct papillae can occasionally be challenging to recognize. Based on the macroscopic appearance of the papillae and a sialoendoscopic approach, Aničin et al. described four different types of submandibular gland papillae: types A, B, C, and D."
+          },
+          {
+            "type": "h",
+            "text": "Microanatomy"
+          },
+          {
+            "type": "p",
+            "text": "The lobes contain smaller lobules, which contain adenomeres, the secretory units of the gland. Each adenomere contains one or more acini, or alveoli, which are small clusters of cells that secrete their products into a duct."
+          },
+          {
+            "type": "p",
+            "text": "The submandibular gland is a mixed, branched tubuloacinar gland containing both serous and mucous secretory cells. Serous acini predominate, while mucous acini account for a smaller proportion of the secretory units."
+          },
+          {
+            "type": "p",
+            "text": "Serous cells produce a watery, protein-rich secretion containing enzymes such as salivary amylase. Mucous cells produce mucins that lubricate the oral cavity and food bolus. Some mucous acini may appear capped by crescent-shaped serous demilunes."
+          },
+          {
+            "type": "p",
+            "text": "The primary acinar secretion is modified as it passes through the duct system. The gland has relatively short intercalated ducts and well-developed striated ducts, which modify the electrolyte composition of saliva."
+          },
+          {
+            "type": "h",
+            "text": "Relations"
+          },
+          {
+            "type": "p",
+            "text": "The submandibular gland occupies most of the submandibular triangle and rests partly within the submandibular fossa on the medial surface of the mandible. Its larger superficial part lies inferior to the mylohyoid muscle, while its smaller deep part curves around the posterior border of the mylohyoid and enters the floor of the mouth."
+          },
+          {
+            "type": "p",
+            "text": "The facial artery has a close relationship with the posterior and deep surfaces of the gland, while the facial vein generally passes superficially. The marginal mandibular branch of the facial nerve lies superficial to the facial vessels and is an important surgical relation."
+          },
+          {
+            "type": "p",
+            "text": "The lingual nerve and submandibular ganglion are closely related to the deep part of the gland and the submandibular duct. The lingual nerve passes beneath the duct as it travels from the lateral to the medial side. The hypoglossal nerve lies deep and inferior to the duct and gland."
+          }
+        ]
+      }
+    },
+    "bloodSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Blood supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The gland receives its arterial blood supply from branches of the facial and lingual arteries. It is supplied particularly by the submental and sublingual arteries and is drained by the facial and lingual veins."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The secretion of the submandibular gland is regulated by both the parasympathetic and sympathetic nervous systems."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Parasympathetic innervation originates in the superior salivatory nucleus. Preganglionic fibres travel through the facial nerve and chorda tympani, join the lingual nerve, and synapse in the submandibular ganglion. Postganglionic fibres then supply the gland. Parasympathetic stimulation promotes a relatively large volume of watery saliva."
+            ]
+          },
+          {
+            "type": "list",
+            "items": [
+              "Sympathetic innervation originates from the superior cervical ganglion. Postganglionic fibres reach the gland through periarterial plexuses associated with branches of the external carotid artery. Sympathetic stimulation promotes vasoconstriction and increases the protein content of the secretion."
+            ]
+          }
+        ]
+      }
+    },
+    "lymphaticDrainage": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Lymphatic drainage",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The lymphatic vessels of the submandibular gland first drain into the submandibular lymph nodes and subsequently into the upper deep cervical lymph nodes, including the jugulodigastric nodes."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The submandibular salivary glands develop later than the parotid glands and appear late in the sixth week of prenatal development. They develop bilaterally from epithelial buds in the sulcus surrounding the sublingual folds on the floor of the primitive mouth. Solid cords branch from the buds and grow posteriorly, lateral to the developing tongue."
+          },
+          {
+            "type": "p",
+            "text": "The cords of the submandibular gland later branch further and become canalized to form the ductal system. The submandibular gland acini develop from the rounded terminal ends of the cords at approximately 12 weeks, and secretory activity through the submandibular duct begins at approximately 16 weeks."
+          },
+          {
+            "type": "p",
+            "text": "Growth of the submandibular gland continues after birth through the formation of additional acini. Lateral to both sides of the tongue, a linear groove develops and closes to form the submandibular duct."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The submandibular glands are one of the three paired major salivary glands. The other two are the parotid and sublingual glands."
+          },
+          {
+            "type": "p",
+            "text": "The submandibular glands produce most of the saliva secreted under unstimulated resting conditions. During stimulation, such as chewing, the relative contribution of the parotid glands increases."
+          },
+          {
+            "type": "p",
+            "text": "Their mixed serous and mucous secretion lubricates the oral mucosa and food bolus, assists mastication, swallowing and speech, and begins starch digestion through the activity of salivary amylase."
+          },
+          {
+            "type": "p",
+            "text": "Saliva also contributes to oral protection. Mucins help lubricate oral tissues, bicarbonate helps buffer acids, and components including immunoglobulins, lysozyme and lactoferrin contribute to antimicrobial defence."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The submandibular gland is commonly affected by salivary duct calculi, also known as sialoliths. Its susceptibility has been associated with the long, upward course of the submandibular duct and the character of its mixed secretion."
+          },
+          {
+            "type": "p",
+            "text": "Obstruction of the duct may cause recurrent pain and swelling, particularly during meals. Persistent obstruction can promote salivary stasis, inflammation and secondary bacterial sialadenitis."
+          },
+          {
+            "type": "p",
+            "text": "Small or accessible calculi may be treated using gland massage, duct dilation, transoral removal, lithotripsy or sialoendoscopy. Recurrent obstruction, chronic sialadenitis or neoplasia may require excision of the gland."
+          },
+          {
+            "type": "p",
+            "text": "Structures at risk during submandibular gland surgery include the marginal mandibular branch of the facial nerve, the lingual nerve, the hypoglossal nerve, and the facial artery and vein."
+          },
+          {
+            "type": "p",
+            "text": "Benign and malignant tumours can also develop in the submandibular gland."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q4306444",
+          "name": "glandular branches of facial artery"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1076379",
+          "name": "Chorda tympani",
+          "ids": [
+            "chorda-tympani-left",
+            "chorda-tympani-right"
+          ]
+        }
+      ]
+    }
+  }
+}

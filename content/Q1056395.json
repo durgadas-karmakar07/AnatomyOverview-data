@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "id": "Q1056395",
+  "name": "Soft palate",
+  "structures": [
+    "soft-palate"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Soft palate",
+      "url": "https://en.wikipedia.org/w/index.php?title=Soft_palate&oldid=1387366745",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Soft_palate&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387366745,
+      "revisionDate": "2026-11-23T17:09:37Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Soft palate",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Soft_palate&oldid=9181313",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Soft_palate&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 9181313,
+      "revisionDate": "2023-11-09T20:10:44Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1056395",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1056395&oldid=2581067621",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2581067621,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The soft palate (also known as the velum, palatal velum, or muscular palate) is, in mammals, the soft tissue constituting the back of the roof of the mouth. The soft palate is part of the palate of the mouth; the other part is the hard palate. The soft palate is distinguished from the hard palate at the front of the mouth in that it does not contain bone."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The soft palate is a part of the mouth, at the roof of the back of the throat, above the uvula (also called the \"palatine uvula\"). When something touches there, it creates a gag reflex."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Muscles"
+          },
+          {
+            "type": "p",
+            "text": "The five muscles of the soft palate play important roles in swallowing and breathing. The muscles are:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Tensor veli palatini, which is involved in swallowing",
+              "Palatoglossus, involved in swallowing",
+              "Palatopharyngeus, involved in breathing",
+              "Levator veli palatini, involved in swallowing",
+              "Musculus uvulae, which moves the uvula"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "These muscles are innervated by the pharyngeal plexus via the vagus nerve, with the exception of the tensor veli palatini. The tensor veli palatini is innervated by the mandibular division of the trigeminal nerve (V3)."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The soft palate is moveable, consisting of muscle fibers sheathed in mucous membrane. It is responsible for closing off the nasal passages during the act of swallowing, and also for closing off the airway. During sneezing, it protects the nasal passage by diverting a portion of the excreted substance to the mouth."
+          },
+          {
+            "type": "p",
+            "text": "In humans, the uvula hangs from the end of the soft palate. Touching the uvula or the end of the soft palate evokes a strong gag reflex in most people."
+          },
+          {
+            "type": "h",
+            "text": "Speech"
+          },
+          {
+            "type": "p",
+            "text": "A speech sound made with the middle part of the tongue (dorsum) touching the soft palate is known as a velar consonant."
+          },
+          {
+            "type": "p",
+            "text": "It is possible for the soft palate to retract and elevate during speech to separate the oral cavity (mouth) from the nasal cavity in order to produce the oral speech sounds. When the soft palate is lowered, air can flow freely through the nasal cavity, thus producing the nasal speech sounds, such as [m], [n] and [ŋ]."
+          },
+          {
+            "type": "h",
+            "text": "Modelling"
+          },
+          {
+            "type": "p",
+            "text": "Within the microstructure of the soft palate lie a variety of variably-oriented fibers that create a nonuniform surface with a nonuniform density distribution. The tissue has been characterized as viscoelastic, nonlinear, and anisotropic in the direction of the fibers. Young modulus values range from 585 Pa at the posterior free edge of the soft palate to 1409 Pa where the soft palate attaches to the maxilla. These properties are useful when quantifying the effects of corrective orthopedic devices such as the Hotz Plate on cleft lip."
+          },
+          {
+            "type": "p",
+            "text": "Quantitative analyses have been done on bilateral and unilateral cleft palate to better understand geometric differences in cleft palate throughout the course of its development and correction. Despite the difficulty in finding common, comparable landmarks between normal soft palates and cleft palates, analytical methods have been devised to assess differences in degree of curvature of the alveolar crest, two-dimensional and three-dimensional surface area, and slope of the alveolar crest."
+          },
+          {
+            "type": "p",
+            "text": "Finite element analysis has demonstrated effective modeling of soft-palate extension and movement. It has also been an effective tool for evaluating the craniofacial effects of corrective orthopedic devices and cleft lip."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Disease"
+          },
+          {
+            "type": "p",
+            "text": "Pathology of the soft palate includes mucosal lesions such as pemphigus vulgaris dsg - 3, herpangina and migratory stomatitis, and muscular conditions such as the congenital cleft palate and cleft uvula."
+          },
+          {
+            "type": "p",
+            "text": "Petechiae on the soft palate are mainly associated with streptococcal pharyngitis, and as such it is an uncommon but highly specific finding. 10 to 30 percent of palatal petechiae cases are estimated to be caused by suction, which can be habitual or secondary to fellatio."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q27042858",
+          "name": "oral cavity"
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q6531618",
+          "name": "Lesser palatine arteries"
+        }
+      ]
+    }
+  }
+}

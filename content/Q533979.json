@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "id": "Q533979",
+  "name": "Extra-ocular muscles",
+  "structures": [
+    "extra-ocular-muscles"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Extraocular muscles",
+      "url": "https://en.wikipedia.org/w/index.php?title=Extraocular_muscles&oldid=1389998538",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Extraocular_muscles&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1389998538,
+      "revisionDate": "2026-12-06T23:33:20Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The extraocular muscles, or extrinsic ocular muscles, are the seven extrinsic muscles of the eye in humans and other animals. Six of the extraocular muscles, the four recti muscles, and the superior and inferior oblique muscles, control movement of the eye. The other muscle, the levator palpebrae superioris, controls eyelid elevation. The actions of the six muscles responsible for eye movement depend on the position of the eye at the time of muscle contraction."
+          },
+          {
+            "type": "p",
+            "text": "The ciliary muscle, pupillary sphincter muscle and pupillary dilator muscle sometimes are called intrinsic ocular muscles or intraocular muscles."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Since only a small part of the eye called the fovea provides sharp vision, the eye must move to follow a target. Eye movements must be precise and fast. This is seen in scenarios like reading, where the reader must shift gaze constantly. Although under voluntary control, most eye movement is accomplished without conscious effort. Precisely how the integration between voluntary and involuntary control of the eye occurs is a subject of continuing research. It is known, however, that the vestibulo-ocular reflex plays an important role in the involuntary movement of the eye."
+          },
+          {
+            "type": "p",
+            "text": "The levator palpebrae superioris is responsible for raising the upper eyelid, and this can be a voluntary or involuntary action. The other six extraocular muscles are involved in movements of the eye; these are the four recti (straight) muscles, and two oblique muscles."
+          },
+          {
+            "type": "h",
+            "text": "Recti muscles"
+          },
+          {
+            "type": "p",
+            "text": "The four recti muscles are named according to their relative positions of attachment – the superior rectus muscle, lateral rectus muscle, medial rectus muscle, and inferior rectus muscle. The recti muscles are all of almost equal length of around 40 mm but the lengths of their associated tendons differ."
+          },
+          {
+            "type": "h",
+            "text": "Oblique muscles"
+          },
+          {
+            "type": "p",
+            "text": "The two oblique muscles are the inferior oblique muscle and the superior oblique muscle."
+          },
+          {
+            "type": "h",
+            "text": "Pulley system"
+          },
+          {
+            "type": "p",
+            "text": "The movements of the extraocular muscles take place under the influence of a system of extraocular muscle pulleys, soft tissue pulleys in the orbit. The extraocular muscle pulley system is fundamental to the movement of the eye muscles, in particular also to ensure conformity to Listing's law. Certain diseases of the pulleys (heterotopy, instability, and hindrance of the pulleys) cause particular patterns of incomitant strabismus. Defective pulley functions can be improved by surgical interventions."
+          },
+          {
+            "type": "h",
+            "text": "Origins and insertions"
+          },
+          {
+            "type": "p",
+            "text": "Four of the extraocular muscles have their origin in the back of the orbit in a fibrous ring called the common tendinous ring: the four recti muscles. The four recti muscles attach directly to the front half of the eye (anterior to the eye's equator), and are named after their straight paths."
+          },
+          {
+            "type": "p",
+            "text": "Medial and lateral are relative terms. Medial indicates near the midline, and lateral describes a position away from the midline. Thus, the medial rectus is the muscle closest to the nose. The superior and inferior recti do not pull straight back on the eye, because both muscles also pull slightly medially. This posterior medial angle causes the eye to roll with contraction of either the superior rectus muscle or the inferior rectus muscle. The extent of rolling in the recti is less than the oblique, and opposite from it."
+          },
+          {
+            "type": "p",
+            "text": "The superior oblique muscle originates at the back of the orbit (a little closer to the medial rectus, though medial to it), getting rounder as it courses forward to a rigid, cartilaginous pulley, called the trochlea, on the upper, nasal wall of the orbit. The muscle becomes tendinous about 10mm before it passes through the pulley, turning sharply across the orbit, and inserts on the lateral, posterior part of the globe. Thus, the superior oblique travels posteriorly for the last part of its path, going over the top of the eye. Due to its unique path, the superior oblique, when activated, pulls the eye downward and laterally."
+          },
+          {
+            "type": "p",
+            "text": "The last muscle is the inferior oblique, which originates at the lower front of the nasal orbital wall, passes inferiorly over the inferior rectus muscle on its path laterally and posteriorly, and inserts under the lateral rectus muscle on the lateral, posterior part of the globe. Thus, the inferior oblique pulls the eye upward and laterally."
+          }
+        ]
+      }
+    },
+    "bloodSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Blood supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The extraocular muscles are supplied mainly by branches of the ophthalmic artery. This is done either directly or indirectly, as in the lateral rectus muscle, via the lacrimal artery, a main branch of the ophthalmic artery. Additional branches of the ophthalmic artery include the ciliary arteries, which branch into the anterior ciliary arteries. Each rectus muscle receives blood from two anterior ciliary arteries, except for the lateral rectus muscle, which receives blood from only one. The exact number and arrangement of these ciliary arteries may vary. Branches of the infraorbital artery supply the inferior rectus and inferior oblique muscles."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The nuclei or bodies of these nerves are found in the brain stem. The nuclei of the abducens and oculomotor nerves are connected. This is important in coordinating the motion of the lateral rectus in one eye and the medial action on the other. In one eye, in two antagonistic muscles, like the lateral and medial recti, contraction of one leads to inhibition of the other. Muscles show small degrees of activity even when resting, keeping the muscles taut. This \"tonic\" activity is brought on by discharges of the motor nerve to the muscle."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The extraocular muscles develop along with Tenon's capsule (part of the ligaments) and the fatty tissue of the eye socket (orbit). There are three centers of growth that are important in the development of the eye, and each is associated with a nerve. Hence the subsequent nerve supply (innervation) of the eye muscles is from three cranial nerves. The development of the extraocular muscles is dependent on the normal development of the eye socket, while the formation of the ligament is fully independent."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Eye movement"
+          },
+          {
+            "type": "p",
+            "text": "The oculomotor nerve (III), trochlear nerve (IV) and abducens nerve (VI) coordinate eye movement. The oculomotor nerve controls all muscles of the eye except for the superior oblique muscle controlled by the trochlear nerve (IV), and the lateral rectus muscle controlled by the abducens nerve (VI). This means the ability of the eye to look down and inwards is controlled by the trochlear nerve (IV), the ability to look outwards is controlled by the abducens nerve (VI), and all other movements are controlled by the oculomotor nerve (III)."
+          },
+          {
+            "type": "h",
+            "text": "Movement coordination"
+          },
+          {
+            "type": "p",
+            "text": "Intermediate directions are controlled by simultaneous actions of multiple muscles. When one shifts the gaze horizontally, one eye will move laterally (toward the side) and the other will move medially (toward the midline). This may be neurally coordinated by the central nervous system, to make the eyes move together and almost involuntarily. This is a key factor in the study of strabismus, namely, the inability of the eyes to be directed to one point."
+          },
+          {
+            "type": "p",
+            "text": "There are two main kinds of movement: conjugate movement (the eyes move in the same direction) and disjunctive (opposite directions). The former is typical when shifting gaze right or left, the latter is convergence of the two eyes on a near object. Disjunction can be performed voluntarily, but is usually triggered by the nearness of the target object. A \"see-saw\" movement, namely, one eye looking up and the other down, is possible, but not voluntarily; this effect is brought on by putting a prism in front of one eye, so the relevant image is apparently displaced. To avoid double vision from non-corresponding points, the eye with the prism must move up or down, following the image passing through the prism. Likewise conjugate torsion (rolling) on the anteroposterior axis (from the front to the back) can occur naturally, such as when one tips one's head to one shoulder; the torsion, in the opposite direction, keeps the image vertical."
+          },
+          {
+            "type": "p",
+            "text": "The muscles show little inertia – a shutdown of one muscle is not due to checking of the antagonist, so the motion is not ballistic."
+          },
+          {
+            "type": "h",
+            "text": "Compensatory movements"
+          },
+          {
+            "type": "p",
+            "text": "The vestibulo-ocular reflex is a reflex that stabilizes gaze when the head is moved. The reflex involves compensatory eye movements driven by inhibitory and excitatory signals."
+          },
+          {
+            "type": "h",
+            "text": "Table"
+          },
+          {
+            "type": "p",
+            "text": "Below is a table of each extraocular muscle and their innervation, origins and insertions, and the primary actions of the muscles (the secondary and tertiary actions are also included, where applicable)."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Damage to the cranial nerves may affect the movement of the eye. Damage may result in double vision (diplopia) because the movements of the eyes are not synchronized. Abnormalities of visual movement may also be seen on examination, such as jittering (nystagmus)."
+          },
+          {
+            "type": "p",
+            "text": "Damage to the oculomotor nerve (III) can cause double vision and inability to coordinate the movements of both eyes (strabismus), also eyelid drooping (ptosis) and pupil dilation (mydriasis). Lesions may also lead to inability to open the eye due to paralysis of the levator palpebrae muscle. Individuals suffering from a lesion to the oculomotor nerve may compensate by tilting their heads to alleviate symptoms due to paralysis of one or more of the eye muscles it controls."
+          },
+          {
+            "type": "p",
+            "text": "Damage to the trochlear nerve (IV) can also cause double vision with the eye adducted and elevated. The result will be an eye which can not move downwards properly (especially downwards when in an inward position). This is due to impairment in the superior oblique muscle."
+          },
+          {
+            "type": "p",
+            "text": "Damage to the abducens nerve (VI) can also result in double vision. This is due to impairment in the lateral rectus muscle, supplied by the abducens nerve."
+          },
+          {
+            "type": "p",
+            "text": "Amblyopia also known as lazy eye is a condition of diminished sight in one eye."
+          },
+          {
+            "type": "p",
+            "text": "Ophthalmoparesis is weakness or paralysis of one or more extraocular muscles."
+          },
+          {
+            "type": "h",
+            "text": "Examination"
+          },
+          {
+            "type": "p",
+            "text": "The initial clinical examination of the extraocular eye muscles is done by examining the movement of the globe of the eye through the six cardinal eye movements. When the eye is turned out (temporally) and horizontally, the function of the lateral rectus muscle is tested. When the eye is turned in (nasally) and horizontally, the function of the medial rectus muscle is being tested. When turning the eye down and in, the inferior rectus is contracting. When turning it up and in the superior rectus is contracting. Paradoxically, turning the eye up and out uses the inferior oblique muscle, and turning it down and out uses the superior oblique. All of these six movements can be tested by drawing a large \"H\" in the air with a finger or other object in front of a patient's face and having them follow the tip of the finger or object with their eyes without moving their head. Having them focus on the object as it is moved in toward their face in the midline will test convergence, or the eyes' ability to turn inward simultaneously to focus on a near object."
+          },
+          {
+            "type": "p",
+            "text": "To evaluate for weakness or imbalance of the muscles, a penlight is shone directly on the corneas. Expected normal results of the corneal light reflex is when the penlight's reflection is located in the centre of both corneas, equally."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

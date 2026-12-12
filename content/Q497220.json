@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "Q497220",
+  "name": "Hallucial eminence",
+  "structures": [
+    "hallucial-eminence-left",
+    "hallucial-eminence-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Ball (foot)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Ball_(foot)&oldid=1245345819",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Ball_(foot)&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1245345819,
+      "revisionDate": "2024-09-12T14:02:41Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The ball of the foot is the padded portion of the sole between the toes and the arch, underneath the heads of the metatarsal bones."
+          },
+          {
+            "type": "p",
+            "text": "In comparative foot morphology, the ball is most analogous to the metacarpal (forepaw) or metatarsal (hindpaw) pad in many mammals with paws, and serves mostly the same functions."
+          },
+          {
+            "type": "p",
+            "text": "The ball is a common area in which people develop pain, known as metatarsalgia. People who frequently wear high heels often develop pain in the balls of their feet from the immense amount of pressure that is placed on them for long periods of time, due to the inclination of the shoes. To remedy this, there is a market for ball-of-foot or general foot cushions that are placed into shoes to relieve some of the pressure. Alternately, people can have a procedure done in which a dermal filler is injected into the balls of the feet to add cushioning."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

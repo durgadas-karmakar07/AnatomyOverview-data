@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "id": "Q367570",
+  "name": "Superior mesenteric artery",
+  "structures": [
+    "superior-mesenteric-artery"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Superior mesenteric artery",
+      "url": "https://en.wikipedia.org/w/index.php?title=Superior_mesenteric_artery&oldid=1390275645",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Superior_mesenteric_artery&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1390275645,
+      "revisionDate": "2026-12-08T14:54:18Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q367570",
+      "url": "https://www.wikidata.org/w/index.php?title=Q367570&oldid=2575070223",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575070223,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In human anatomy, the superior mesenteric artery (SMA) is an artery which arises from the anterior surface of the abdominal aorta, just inferior to the origin of the celiac trunk, and supplies blood to the intestine from the lower part of the duodenum through two-thirds of the transverse colon, as well as the pancreas."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Origin"
+          },
+          {
+            "type": "p",
+            "text": "In the adult, the SMA arises anterior to inferior border of vertebra L1 (transpyloric plane). It is usually 1 cm lower than the celiac trunk."
+          },
+          {
+            "type": "h",
+            "text": "Course and relations"
+          },
+          {
+            "type": "p",
+            "text": "It initially travels in an anterior/inferior direction, passing behind/under the neck of the pancreas and the splenic vein. Located under this portion of the superior mesenteric artery, between it and the aorta, are the following:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "left renal vein - travels between the left kidney and the inferior vena cava (can be compressed between the SMA and the abdominal aorta at this location, leading to nutcracker syndrome).",
+              "the third part of the duodenum, a segment of the small intestines (can be compressed by the SMA at this location, leading to superior mesenteric artery syndrome).",
+              "uncinate process of pancreas - this is a small part of the pancreas that hooks around the SMA."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The SMA typically runs to the left of its associated vein, the superior mesenteric vein. After passing the neck of the pancreas it starts giving off its branches."
+          },
+          {
+            "type": "h",
+            "text": "Branches"
+          },
+          {
+            "type": "p",
+            "text": "The number of arterial arcades in the ileum is more than the number of arcades in the jejunum."
+          },
+          {
+            "type": "p",
+            "text": "The middle, right, and ileocecal branches anastomose with each other to form a marginal artery along the inner border of the colon. This artery is completed by branches of the left colic which is a branch of the inferior mesenteric artery."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Compared to other vessels of similar size, the SMA is largely spared from the effects of atherosclerosis. This may be due to protective haemodynamic conditions.",
+              "Acute occlusion of the SMA almost invariably leads to intestinal ischemia and often has devastating consequences, with up to 80% of SMA occlusions leading to death.However, in select cases, preexisting collateral circulation between visceral arteries can bypass an acute SMA occlusion or accidental surgical ligation and preserve bowel viability.",
+              "The SMA can compress the left renal vein, leading to nutcracker syndrome; and/or the third (horizontal) part of the duodenum, leading to superior mesenteric artery syndrome."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "branchOf": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q2264329",
+          "name": "Abdominal aorta",
+          "ids": [
+            "abdominal-aorta"
+          ]
+        }
+      ]
+    }
+  }
+}

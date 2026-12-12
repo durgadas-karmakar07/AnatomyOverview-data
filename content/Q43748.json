@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "id": "Q43748",
+  "name": "Eyebrow",
+  "structures": [
+    "eyebrow-left",
+    "eyebrow-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Eyebrow",
+      "url": "https://en.wikipedia.org/w/index.php?title=Eyebrow&oldid=1384331907",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Eyebrow&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1384331907,
+      "revisionDate": "2026-11-07T19:38:06Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Eyebrow",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Eyebrow&oldid=8803099",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Eyebrow&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 8803099,
+      "revisionDate": "2023-05-02T20:13:23Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "An eyebrow is an area of short terminal hairs above each eye that follows the shape of the lower margin of the brow ridges of some mammals. In humans, eyebrows serve two main functions: first, prevention of sweat, water, and other debris from falling down into the eye socket, and second, communication through facial expression. It is relatively common for people to modify their eyebrows by means of hair removal and makeup."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "An eyebrow is the stripe of hair about 2 cm over the eye. Eyebrows protect the eyes, if water runs over the face or if there is too much sunlight. The eyebrow's ability to move is also important in facial expression."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Functions",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A number of theories have been proposed to explain the function of the eyebrow in humans. One approach suggests that its main function is to prevent moisture (mostly sweat and rain) from flowing into the eye. Another theory holds that clearly visible eyebrows, paired with eyelashes, formed eyespots to deter predators when early hominid groups started sleeping on the ground."
+          },
+          {
+            "type": "p",
+            "text": "Recent research, however, suggests eyebrows in humans developed as a means of communication and that this is their primary function. Humans developed a smooth forehead with visible, hairy eyebrows capable of a wide range of movement. Such eyebrows can express a wide range of subtle emotions – including recognition and sympathy."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

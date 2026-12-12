@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "id": "Q994554",
+  "name": "Thoracic cavity",
+  "structures": [
+    "thoracic-cavity"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Thoracic cavity",
+      "url": "https://en.wikipedia.org/w/index.php?title=Thoracic_cavity&oldid=1257136243",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Thoracic_cavity&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1257136243,
+      "revisionDate": "2024-11-13T12:21:33Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q994554",
+      "url": "https://www.wikidata.org/w/index.php?title=Q994554&oldid=2574346246",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574346246,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The thoracic cavity (or chest cavity) is the chamber of the body of vertebrates that is protected by the thoracic wall (rib cage and associated skin, muscle, and fascia). The central compartment of the thoracic cavity is the mediastinum. There are two openings of the thoracic cavity, a superior thoracic aperture known as the thoracic inlet and a lower inferior thoracic aperture known as the thoracic outlet."
+          },
+          {
+            "type": "p",
+            "text": "The thoracic cavity includes the tendons as well as the cardiovascular system which could be damaged from injury to the back, spine or the neck."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Structures within the thoracic cavity include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "structures of the cardiovascular system, including the heart and great vessels, which include the thoracic aorta, the pulmonary artery and all its branches, the superior and inferior vena cava, the pulmonary veins, and the azygos vein",
+              "structures of the respiratory system, including the diaphragm, trachea, bronchi and lungs",
+              "structures of the digestive system, including the esophagus,",
+              "endocrine glands, including the thymus gland,",
+              "structures of the nervous system including the paired vagus nerves, and the paired sympathetic chains,",
+              "lymphatics including the thoracic duct."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "It contains three potential spaces lined with mesothelium: the paired pleural cavities and the pericardial cavity. The mediastinum comprises those organs which lie in the centre of the chest between the lungs. The cavity also contains two openings one at the top, the superior thoracic aperture also called the thoracic inlet, and a lower inferior thoracic aperture which is much larger than the inlet."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "If the pleural cavity is breached from the outside, as by a bullet wound or knife wound, a pneumothorax, or air in the cavity, may result. If the volume of air is significant, one or both lungs may collapse, which requires immediate medical attention."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q9645",
+          "name": "thorax"
+        }
+      ]
+    }
+  }
+}

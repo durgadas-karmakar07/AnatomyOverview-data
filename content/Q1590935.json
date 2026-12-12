@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "id": "Q1590935",
+  "name": "Vastus medialis muscle",
+  "structures": [
+    "vastus-medialis-muscle-left",
+    "vastus-medialis-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Vastus medialis",
+      "url": "https://en.wikipedia.org/w/index.php?title=Vastus_medialis&oldid=1336718053",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Vastus_medialis&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1336718053,
+      "revisionDate": "2026-02-05T09:15:05Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1590935",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1590935&oldid=2575071483",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575071483,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The vastus medialis (vastus internus or teardrop muscle) is an extensor muscle located medially in the thigh that extends the knee. The vastus medialis is part of the quadriceps muscle group."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The vastus medialis is a muscle present in the anterior compartment of thigh, and is one of the four muscles that make up the quadriceps muscle. The others are the vastus lateralis, vastus intermedius and rectus femoris. It is the most medial of the \"vastus\" group of muscles. The vastus medialis arises medially along the entire length of the femur, and attaches with the other muscles of the quadriceps in the quadriceps tendon."
+          },
+          {
+            "type": "p",
+            "text": "The vastus medialis muscle originates from a continuous line of attachment on the femur, which begins on the front and middle side (anteromedially) on the intertrochanteric line of the femur. It continues down and back (posteroinferiorly) along the pectineal line and then descends along the inner (medial) lip of the linea aspera and onto the medial supracondylar line of the femur. The fibers converge onto the inner (medial) part of the quadriceps tendon and the inner (medial) border of the patella."
+          },
+          {
+            "type": "p",
+            "text": "The obliquus genus muscle is the most distal segment of the vastus medialis muscle. Its specific training plays an important role in maintaining patella position and limiting injuries to the knee. With no clear delineation, it is simply the most distal group of fibers of the vastus medialis."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The vastus medialis is one of four muscles in the anterior compartment of the thigh. It is involved in knee extension, along with the other muscles which make up the quadriceps muscle. The vastus medialis also contributes to correct tracking of the patella."
+          },
+          {
+            "type": "p",
+            "text": "A division of the vastus medialis muscle into two groups of fibers has been hypothesized, a long and relatively inline group of fibres with the quadriceps ligament, the vastus medialis longus; and a shorter and more obliquely oriented with group of fibres, the vastus medialis obliquus. There is as yet insufficient evidence to conclusively confirm or deny this hypothesis."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Knee pain"
+          },
+          {
+            "type": "p",
+            "text": "Knee pain is thought to be primarily associated with specific quadriceps muscle weakness or fatigue, especially in the vastus medialis obliquus (VMO). It is known that fatigue can be caused by many different mechanisms, ranging from the accumulation of metabolites within muscle fibers to the generation of an inadequate motor command in the motor cortex. Characteristics of the vastus medialis, including its angle of insertion, correlate with presence of knee joint pain (patellofemoral pain syndrome). However, this syndrome is complex and definitive evidence of causality has not yet been published."
+          },
+          {
+            "type": "p",
+            "text": "Misfiring and fatiguing of the VMO causes mal-tracking of the patella and subsequent damage to surrounding structures creating increased force on the knees, often resulting in injuries such as patellofemoral pain syndrome, anterior cruciate ligament rupture, chondromalacia, and tendinitis. Through the use of electromyography, researchers can evaluate and record the electrical activity produced by the skeletal muscle of the VMO to analyze the biomechanics and detect any possible abnormalities, weakness, or fatigue. With an analysis of muscle activity of the VMO through the use of electromyography, proper rehabilitative plans and goals can be established to not only correct the already established abnormality, but even prevent such injuries if tested sooner. Preventing injuries is crucial as well as teaching proper training techniques to ensure there are no valgus collapse forces causing unplanned stress on other structures of the knee, causing asymmetry, and predisposing that individual for injury."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q66533458",
+          "name": "intertrochanteric line of femur"
+        },
+        {
+          "wikidata": "Q51880160",
+          "name": "medial lip of linea aspera of femur"
+        },
+        {
+          "wikidata": "Q51880269",
+          "name": "medial supracondylar line"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q229081",
+          "name": "Patella",
+          "ids": [
+            "patella-left",
+            "patella-right"
+          ]
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792861",
+          "name": "extension of the knee joint"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q66542249",
+          "name": "vastus medialis branch of femoral nerve"
+        }
+      ]
+    }
+  }
+}

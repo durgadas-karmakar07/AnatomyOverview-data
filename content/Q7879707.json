@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "id": "Q7879707",
+  "name": "Ulnar collateral ligament",
+  "structures": [
+    "ulnar-collateral-ligament-left",
+    "ulnar-collateral-ligament-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Ulnar collateral ligament of elbow joint",
+      "url": "https://en.wikipedia.org/w/index.php?title=Ulnar_collateral_ligament_of_elbow_joint&oldid=1241609903",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Ulnar_collateral_ligament_of_elbow_joint&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1241609903,
+      "revisionDate": "2024-08-22T05:27:41Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q7879707",
+      "url": "https://www.wikidata.org/w/index.php?title=Q7879707&oldid=2382846528",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2382846528,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The ulnar collateral ligament (UCL) or internal lateral ligament is a thick triangular ligament at the medial aspect of the elbow uniting the distal aspect of the humerus to the proximal aspect of the ulna."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "It consists of two portions, an anterior and posterior united by a thinner intermediate portion. Note that this ligament is also referred to as the medial collateral ligament and should not be confused with the lateral ulnar collateral ligament (LUCL)."
+          },
+          {
+            "type": "p",
+            "text": "The anterior portion, directed obliquely forward, is attached, above, by its apex, to the front part of the medial epicondyle of the humerus; and, below, by its broad base to the medial margin of the coronoid process of the ulna."
+          },
+          {
+            "type": "p",
+            "text": "The posterior portion, also of triangular form, is attached, above, by its apex, to the lower and back part of the medial epicondyle; below, to the medial margin of the olecranon."
+          },
+          {
+            "type": "p",
+            "text": "Between these two bands a few intermediate fibers descend from the medial epicondyle to blend with a transverse band which bridges across the notch between the olecranon and the coronoid process."
+          },
+          {
+            "type": "p",
+            "text": "This ligament is in relation with the triceps brachii and flexor carpi ulnaris and the ulnar nerve, and gives origin to part of the flexor digitorum superficialis."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Injury",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "During activities such as overhand baseball pitching, this ligament is subjected to extreme tension, which places the overhand-throwing athlete at risk for injury. Acute or chronic disruption and/or attenuation of the ulnar collateral ligament often result in medial elbow pain, valgus instability, and impaired throwing performance. There are both non-surgical and surgical treatment options."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q11611456",
+          "name": "Elbow joint",
+          "ids": [
+            "elbow-joint"
+          ]
+        }
+      ]
+    }
+  }
+}

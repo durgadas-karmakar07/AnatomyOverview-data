@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "id": "Q185765",
+  "name": "Jejunum",
+  "structures": [
+    "jejunum"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Jejunum",
+      "url": "https://en.wikipedia.org/w/index.php?title=Jejunum&oldid=1387362262",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Jejunum&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387362262,
+      "revisionDate": "2026-11-23T16:38:01Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Jejunum",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Jejunum&oldid=4486456",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Jejunum&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 4486456,
+      "revisionDate": "2013-07-06T13:10:48Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q185765",
+      "url": "https://www.wikidata.org/w/index.php?title=Q185765&oldid=2574337531",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574337531,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The jejunum is the second part of the small intestine in humans and most higher vertebrates, including mammals, reptiles, and birds. Its lining is specialized for the absorption by enterocytes of small nutrient molecules which have been previously digested by enzymes in the duodenum."
+          },
+          {
+            "type": "p",
+            "text": "The jejunum lies between the duodenum and the ileum and is considered to start at the suspensory muscle of the duodenum, a location called the duodenojejunal flexure. The division between the jejunum and ileum is not anatomically distinct. In adult humans, the small intestine is usually 6–7 m (20–23 ft) long (post mortem), about two-fifths of which (about 2.5 m (8.2 ft)) is the jejunum."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The jejunum is a section of the small intestine between the duodenum and the ileum. It is between 1 and 2 meters long.The term \"jejunum\" derives from the Latin \"jejunus,\" which means \"empty of food,\" \"meager,\" or \"hungry.\" The ancient Greeks noticed at death that this part of the intestine was always empty of food. Hence, the name the jejunum."
+          },
+          {
+            "type": "p",
+            "text": "The Latin \"jejunus\" also gave rise to \"jejune\" means lacking in nutritive value and devoid of substance, significance or interest, that is dull. A jejune argument is one that is empty (like the jejunum) and totally devoid of interest."
+          },
+          {
+            "type": "p",
+            "text": "Famous quote....\"Have You Ever Been Punched in The Jejunum?\""
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The interior surface of the jejunum—which is exposed to ingested food—is covered in finger–like projections of mucosa, called villi, which increase the surface area of tissue available to absorb nutrients from ingested foodstuffs. The epithelial cells which line these villi have microvilli. The transport of nutrients across epithelial cells through the jejunum and ileum includes the passive transport of sugar fructose and the active transport of amino acids, small peptides, vitamins, and most glucose. The villi in the jejunum are much longer than in the duodenum or ileum."
+          },
+          {
+            "type": "p",
+            "text": "The pH in the jejunum is usually between 7 and 8 (neutral or slightly alkaline)."
+          },
+          {
+            "type": "p",
+            "text": "The jejunum and the ileum are suspended by mesentery which gives the bowel great mobility within the abdomen. It also contains circular and longitudinal smooth muscle which helps to move food along by a process known as peristalsis."
+          },
+          {
+            "type": "h",
+            "text": "Histology"
+          },
+          {
+            "type": "p",
+            "text": "The jejunum contains very few Brunner's glands (found in the duodenum) or Peyer's patches (found in the ileum). However, there are a few jejunal lymph nodes suspended in its mesentery. The jejunum has many large circular folds in its submucosa called plicae circulares that increase the surface area for nutrient absorption. The plicae circulares are best developed in the jejunum."
+          },
+          {
+            "type": "p",
+            "text": "There is no line of demarcation between the jejunum and the ileum. However, there are subtle histological differences:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The jejunum has less fat inside its mesentery than the ileum.",
+              "The jejunum is typically of larger diameter than the ileum.",
+              "The villi of the jejunum look like long, finger-like projections, and are a histologically identifiable structure.",
+              "While the length of the entire intestinal tract contains lymphoid tissue, only the ileum has abundant Peyer's patches, which are unencapsulated lymphoid nodules that contain large numbers of lymphocytes and immune cells, like microfold cells."
+            ]
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The lining of the jejunum is specialized for the absorption by enterocytes of small nutrient particles which have been previously digested by enzymes in the duodenum. Once absorbed, nutrients (with the exception of fat, which goes to the lymph) pass from the enterocytes into the enterohepatic circulation and enter the liver via the hepatic portal vein, where the blood is processed."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q368208",
+          "name": "jejunal arteries"
+        }
+      ]
+    },
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q4116715",
+          "name": "jejunal veins"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q190140",
+          "name": "Vagus nerve (X)",
+          "ids": [
+            "vagus-nerve-x-left",
+            "vagus-nerve-x-right"
+          ]
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q134955",
+          "name": "Duodenum",
+          "ids": [
+            "duodenum"
+          ]
+        },
+        {
+          "wikidata": "Q233345",
+          "name": "ileum"
+        }
+      ]
+    }
+  }
+}

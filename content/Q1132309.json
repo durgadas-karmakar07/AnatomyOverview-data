@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "id": "Q1132309",
+  "name": "Caudate nucleus",
+  "structures": [
+    "caudate-nucleus-left",
+    "caudate-nucleus-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Caudate nucleus",
+      "url": "https://en.wikipedia.org/w/index.php?title=Caudate_nucleus&oldid=1380485512",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Caudate_nucleus&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1380485512,
+      "revisionDate": "2026-10-16T00:39:42Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The caudate nucleus is one of the structures that make up the corpus striatum, which is part of the basal ganglia in the human brain. Although the caudate nucleus has long been associated with motor processes because of its relation to Parkinson's disease and Huntington's disease, it also plays important roles in nonmotor functions, such as procedural learning, associative learning, and inhibitory control of action. The caudate is also one of the brain structures that compose the reward system, and it functions as part of the cortico-basal ganglia-thalamo-cortical loop. In a study of the cingulate gyrus in monkeys, it was found that the two cingulates form a network including the caudate nucleus, the claustrum, the thalamic nuclei (AM AV LD), the lateral prefrontal cortex and the posterior parietal cortex."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Along with the putamen, the caudate forms the dorsal striatum, which is considered a single functional structure; anatomically, it is separated by a large white-matter tract, the internal capsule, so it is sometimes also described as two structures—the medial dorsal striatum (the caudate) and the lateral dorsal striatum (the putamen). In this vein, the two are functionally distinct not because of structural differences, but merely because of the topographical distribution of function."
+          },
+          {
+            "type": "p",
+            "text": "The caudate nuclei are near the center of the brain, sitting astride the thalamus. There is a caudate nucleus in each hemisphere of the brain. Each nucleus is C-shaped, with a wider \"head\" (caput in Latin) at the front, tapering to a \"body\" (corpus) and a \"tail\" (cauda). Sometimes a part of the caudate nucleus is called the \"knee\" (genu). The caudate head receives its blood supply from the lenticulostriate artery; the tail of the caudate receives its blood supply from the anterior choroidal artery."
+          },
+          {
+            "type": "p",
+            "text": "The head and body of the caudate nucleus form part of the floor of the anterior horn of the lateral ventricle. The body travels briefly towards the back of the head; the tail then curves back toward the anterior, forming the roof of the inferior horn of the lateral ventricle. This means that a coronal section (on a plane parallel to the face) that cuts through the tail will also cross the body and head of the caudate nucleus."
+          },
+          {
+            "type": "h",
+            "text": "Neurochemistry"
+          },
+          {
+            "type": "p",
+            "text": "The caudate is highly innervated by dopaminergic neurons that originate from the substantia nigra pars compacta (SNc). The SNc is in the midbrain and contains cell projections to the caudate and putamen, using the neurotransmitter dopamine. There are also inputs from various association cortices."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Caudate stroke"
+          },
+          {
+            "type": "p",
+            "text": "Strokes can occur in the caudate nucleus and studies of patients with these kinds of strokes followed the introduction and widespread availability of computed tomography (CT) scanning in the 1970s and early 1980s. Major studies of caudate strokes have included Stein et al. (1984), Weisberg et al. (1984), Mendez et al. (1989), Caplan et al. (1990), Caplan & Helgason (1995), Bokura & Robinson (1997), Kumral et al. (1999), Gnanashanmugam (2011), and Kumral et al. (2023). A number of literature reviews on caudate nucleus strokes have been published, as well as a 1994 meta-analysis of basal ganglia lesions that included analysis of caudate lesions (Bhatia & Marsden, 1994). Caudate strokes are rare, representing only 1% of all strokes in one population of about 3,000 stroke patients. Caudate hemorrhages account for about 7% of all intracerebral hemorrhages. Research on caudate strokes has consisted of small clinical series of patients and case reports. A 2002 review described 108 patients with 119 caudate infarcts that had been characterized, with three of the largest series having a total of 64 patients. In the 1994 meta-analysis, there were 43 patients with lesions confined to the caudate nucleus and 129 patients with lesions involving both the caudate and other structures, with 172 patients in total."
+          },
+          {
+            "type": "p",
+            "text": "Caudate nucleus strokes can be diagnosed with CT or magnetic resonance imaging (MRI) scanning. They are a type of subcortical stroke and are classified as ischemic (infarcts) or hemorrhagic. In one series of patients, 80% of strokes were ischemic and 20% were hemorrhagic. Caudate infarcts can be lacunar infarcts, which are small and are due to a single perforating artery occlusion, or can be striatocapsular (caudate–putamen–internal capsule) infarcts, which are larger and are due to multiple perforating artery occlusion. Caudate nucleus strokes infrequently affect only the caudate, but usually also involve neighboring areas like the anterior portion of the putamen, adjacent anterior limb of the internal capsule, adjacent corona radiata white matter, and globus pallidus. About 25 to 30% of lesions are confined exclusively to the caudate. Caudate strokes are usually unilateral, but can also be bilateral, affecting both the left and right caudate nuclei. In the 1994 meta-analysis, 90% of isolated caudate infarcts were unilateral and 10% were bilateral. Small vessel disease or penetrating-branch disease is a major mechanism of caudate strokes. Major risk factors and causes of caudate infarcts include hypertension, hypercholesterolemia, diabetes mellitus, previous myocardial infarct, cigarette smoking, large artery lesions, rupture of internal carotid artery aneurysms, rupture of arteriovenous malformations, cardiac embolism, and carotid artery stenosis and occlusion. Less common risk factors may include non-valvular atrial fibrillation, myocardial dyskinesia, cardiac aneurysm with a mural thrombus, syphilis, Hodgkin's lymphoma, and Moyamoya disease. Additionally, a case report of lacunar infarction of the caudate and adjacent structures due to high-dose oral methylphenidate use has been published."
+          },
+          {
+            "type": "p",
+            "text": "Caudate nucleus strokes have been associated with a variety of clinical symptoms. In studies of patients with caudate infarcts, frequently occurring symptoms have included dysarthria or dysphonia (61–86%), motor weakness (40–100%), and cognitive/behavioral abnormalities (39–78%), including abulia (26–48%), agitation (29%), restlessness, hyperactivity, disinhibition (9–11%), executive dysfunction or frontal system abnormalities (26%), memory impairment, minor speech or linguistic deficits (23–50% of left-sided lesions), attention difficulties, and mood changes or depression (14–33%). Motor weakness is often absent, minor/slight, or transient, and reportedly does not occur with lesions confined exclusively to the caudate nucleus. Abulia is defined as decreased spontaneous verbal and motor activity and slowness, with symptoms including apathy, disinterest, flattened affect, lethargy, and lack of initiative for usual daily activities. Cognitive and memory impairment includes poor free recall of episodic and semantic items, verbal amnesia (33% of left-sided lesions), and visual amnesia (right-sided lesions), among other deficits. Less commonly, there are motor disorders (20–23%), like chorea (6–7%), ballism, tremor, parkinsonism (2–3%), and dystonia (9–16%), as well as more severe cognitive and behavioral problems, like psychic akinesia (loss of psychic self-activation) (12%), neglect (10% with right-sided lesions), aphasia (2–5%), and global dementia (9%, or 1 of 11 and with bilateral lesions). Among strokes in general, and/or among basal ganglia strokes specifically, certain sequelae, including apathy, abulia, fatigue, and depression, have been particularly associated with caudate strokes relative to strokes occurring in other regions. Strokes in the caudate nucleus have also been strongly associated with post-stroke restless legs syndrome (RLS). Other behavioral conditions, like obsessive–compulsive disorder, perseverations, and mania, have been reported rarely in individuals with caudate strokes as well. In one case report of bilateral caudate head damage, severe prospective memory impairment was measured, along with other deficits."
+          },
+          {
+            "type": "p",
+            "text": "The sizes, locations, and involvements of neighboring structures define the symptoms of caudate lesions. Damage to the caudate nucleus usually presents with cognitive and behavioral symptoms rather than with neurological signs. Cognitive and behavioral symptoms are more common than motor problems (e.g., respective rates of 39% vs. 20% in the 1994 meta-analysis). Due to the predominance of cognitive and behavioral symptoms over neurological symptoms, and frequent absence of classical stroke signs, people with caudate strokes can be misdiagnosed as having primarily psychogenic illness. This can result in enduring cognitive and behavioral deficits, which can result in significant functional limitations, being overlooked. The symptoms of caudate strokes are usually more severe and persistent when they are bilateral rather than unilateral. In addition, they are more severe when other adjacent structures are also involved. Mendez et al. (1989) categorized caudate stroke patients into three groups based on stroke location and patterns of clinical symptoms: (1) apathetic or abulic, with difficulties perseverating in tasks (dorsolateral caudate); (2) restless, agitated, hyperactive, disinhibited, inappropriate, impulsive, distractible, and/or inattentive (ventromedial caudate); and (3) affective disturbances (anxiety, depression, bipolar disorder) with psychotic features (hallucinations, delusions) (dorsolateral caudate, with larger lesions and more often extending into adjacent areas). Sometimes, abulia can alternate with periods of disinhibition and agitation in people with caudate strokes. The symptoms of caudate infarcts are assumed to be due to interruption of neural circuits such as cortico–striatal–thalamic–cortical loops."
+          },
+          {
+            "type": "p",
+            "text": "Caudate nucleus hemorrhages can mimic the symptoms of subarachnoid hemorrhage and can include headache, nausea, vomiting, neck stiffness, decreased level of consciousness, hemiparesis, aphasia, neuropsychological disturbances, disorientation, aphasia, mental confusion, and gaze abnormalities, among others. Caudate hemorrhages are due to rupture of penetrating arteries. Aside from additional acute subarachnoid hemorrhage-like symptoms, symptoms of caudate hemorrhages are similar to those of caudate infarcts, including features like behavioral abnormalities, dysarthria, movement disorders, language disorders, and memory problems."
+          },
+          {
+            "type": "p",
+            "text": "The prognosis of caudate strokes has been considered good and benign, with majorities of individuals recovering and becoming independent. However, patients with caudate strokes can have residual deficits and dependency needs, can worsen clinically with time, or can require institutionalization. Bokura & Robinson (1997) found that some individuals with caudate strokes deteriorated on the mini-mental state examination (MMSE), a short clinical test of basic cognitive function and impairment, during follow-up over 1 to 2 years, whereas patients with other subcortical lesions tended to improve over 2 years. People with caudate strokes only rarely die, and generally because of underlying heart disease or other problems rather than the stroke itself. However, although having favorable prognosis in the short-term, and having previously thought to be relatively benign, lacunar strokes in general are associated with greatly increased risk of stroke recurrence, cognitive impairment and dementia, and early death in the mid- to long-term. Treatment of caudate strokes may consist of antiplatelet or anticoagulant agents and management of stroke risk factors like hypertension and diabetes mellitus to reduce the risk of additional strokes. On the basis of case reports and small case series, disorders of diminished motivation, like apathy, abulia, and akinetic mutism, secondary to stroke and other causes, may be treated with dopaminergic agents and other pro-motivational medications, including psychostimulants, bupropion, atomoxetine, modafinil, dopamine agonists, levodopa, selegiline, and acetylcholinesterase inhibitors."
+          },
+          {
+            "type": "h",
+            "text": "Caudate resection"
+          },
+          {
+            "type": "p",
+            "text": "The caudate nucleus is sometimes surgically resected to treat glioma that has infiltrated the structure. Opinions in this area are mixed about resecting the caudate, with some authors reporting relatively few deficits upon caudate removal, and others recommending against removal due to poor cognitive and behavioral outcomes, for instance abulia."
+          },
+          {
+            "type": "h",
+            "text": "Alzheimer's disease"
+          },
+          {
+            "type": "p",
+            "text": "A 2013 study has suggested a link between Alzheimer's patients and the caudate nucleus. MRI images were used to estimate the volume of caudate nuclei in patients with Alzheimer's and normal volunteers. The study found a \"significant reduction in the caudate volume\" in Alzheimer's patients when compared to the normal volunteers. While the correlation does not indicate causation, the finding may have implications for early diagnosis."
+          },
+          {
+            "type": "h",
+            "text": "Parkinson's disease"
+          },
+          {
+            "type": "p",
+            "text": "Parkinson's disease is likely the most studied basal ganglia disorder. Patients with this progressive neurodegenerative disorder often first experience movement related symptoms (the three most common being tremors at rest, muscular rigidity, and akathisia) which are later combined with various cognitive deficiencies, including dementia. Parkinson's disease depletes dopaminergic neurons in the nigrostriatal tract, a dopamine pathway that is connected to the head of the caudate. As such, many studies have correlated the loss of dopaminergic neurons that send axons to the caudate nucleus and the degree of dementia in Parkinson's patients. And while a relationship has been drawn between the caudate and Parkinson's motor deficiencies, the caudate has also been associated with Parkinson's concomitant cognitive impairments. One review contrasts the performance of patients with Parkinson's and patients that strictly had frontal-lobe damage in the Tower of London test. The differences in performance between the two types of patients (in a test that, in short, requires subjects to select appropriate intermediate goals with a larger goal in mind) draws a link between the caudate and goal-directed action. However, the studies are not conclusive. While the caudate has been associated with executive function (see \"Goal-Directed Action\"), it remains \"entirely unclear whether executive deficits in [Parkinson's patients] reflect pre-dominantly their cortical or subcortical damage.\""
+          },
+          {
+            "type": "h",
+            "text": "Huntington's disease"
+          },
+          {
+            "type": "p",
+            "text": "In Huntington's disease, a genetic mutation occurs in the HTT gene which encodes for Htt protein. The Htt protein interacts with over 100 other proteins, and appears to have multiple biological functions. The behavior of this mutated protein is not completely understood, but it is toxic to certain cell types, particularly in the brain. Early damage is most evident in the striatum, but as the disease progresses, other areas of the brain are also more conspicuously affected. Early symptoms are attributable to functions of the striatum and its cortical connections—namely control over movement, mood and higher cognitive function."
+          },
+          {
+            "type": "h",
+            "text": "Attention deficit hyperactivity disorder"
+          },
+          {
+            "type": "p",
+            "text": "A 2002 study draws a relationship between caudate asymmetry and symptoms related to attention deficit hyperactivity disorder (ADHD). The authors used MR images to compare the relative volumes of the caudate nuclei (as the caudate is a bilateral structure), and drew a connection between any asymmetries and symptoms of ADHD: \"The degree of caudate asymmetry significantly predicted cumulative severity ratings of inattentive behaviors.\" This correlation is congruent with previous associations of the caudate with attentional functioning. A more recent 2018 study replicated these findings, and demonstrated that the caudate asymmetries related to ADHD were more pronounced in the dorsal medial regions of the caudate."
+          },
+          {
+            "type": "h",
+            "text": "Schizophrenia"
+          },
+          {
+            "type": "p",
+            "text": "The volume of white matter in the caudate nucleus has been linked with patients diagnosed with schizophrenia. A 2004 study uses magnetic resonance imaging to compare the relative volume of white matter in the caudate among schizophrenia patients. Those patients with the disorder have \"smaller absolute and relative volumes of white matter in the caudate nucleus than healthy subjects.\""
+          },
+          {
+            "type": "h",
+            "text": "Bipolar I disorder"
+          },
+          {
+            "type": "p",
+            "text": "A 2014 study found bipolar I disorder patients had relatively higher volume of gray and white matter in the caudate nucleus and other areas associated with reward processing and decision making, compared to controls and bipolar II disorder subjects. Overall the amount of gray and white matter in bipolar patients was lower than controls."
+          },
+          {
+            "type": "h",
+            "text": "Obsessive–compulsive disorder"
+          },
+          {
+            "type": "p",
+            "text": "It has been theorized that the caudate nucleus may be dysfunctional in people with obsessive–compulsive disorder (OCD), in that it may perhaps be unable to properly regulate the transmission of information regarding worrying events or ideas between the thalamus and the orbitofrontal cortex."
+          },
+          {
+            "type": "p",
+            "text": "A neuroimaging study with positron emission tomography found that the right caudate nucleus had the largest change in glucose metabolism after patients had been treated with paroxetine. Recent SDM meta-analyses of voxel-based morphometry studies comparing people with OCD and healthy controls have found people with OCD to have increased grey matter volumes in bilateral lenticular nuclei, extending to the caudate nuclei, while decreased grey matter volumes in bilateral dorsal medial frontal/anterior cingulate gyri. These findings contrast with those in people with other anxiety disorders, who evince decreased (rather than increased) grey matter volumes in bilateral lenticular / caudate nuclei, while also decreased grey matter volumes in bilateral dorsal medial frontal/anterior cingulate gyri."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

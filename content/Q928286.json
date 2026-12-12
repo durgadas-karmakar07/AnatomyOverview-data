@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "id": "Q928286",
+  "name": "Glenoid labrum",
+  "structures": [
+    "glenoid-labrum-left",
+    "glenoid-labrum-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Glenoid labrum",
+      "url": "https://en.wikipedia.org/w/index.php?title=Glenoid_labrum&oldid=1360678624",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Glenoid_labrum&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1360678624,
+      "revisionDate": "2026-06-22T23:24:29Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q928286",
+      "url": "https://www.wikidata.org/w/index.php?title=Q928286&oldid=2574482964",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574482964,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The glenoid labrum (glenoid ligament) is a fibrocartilaginous (but not fibrocartilage, as previously thought) structure attached around the rim of the glenoid cavity on the shoulder blade. The shoulder joint is considered a ball-and-socket joint. However, in bony terms the 'socket' (the glenoid fossa of the scapula) is quite shallow and small, covering at most only a third of the 'ball' (the head of the humerus). The socket is deepened by the glenoid labrum, stabilizing the shoulder joint."
+          },
+          {
+            "type": "p",
+            "text": "The labrum is triangular in section; the base is fixed to the circumference of the cavity, while the free edge is thin and sharp."
+          },
+          {
+            "type": "p",
+            "text": "It is continuous above with the tendon of the long head of the biceps brachii, which gives off two fascicles to blend with the fibrous tissue of the labrum."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Injury"
+          },
+          {
+            "type": "p",
+            "text": "Tearing of the labrum can occur from either acute trauma or repetitive shoulder motion such as in the sports of swimming, baseball and football. Acute trauma may be from dislocation of the shoulder, direct blows to the shoulder, and other accidents of the sort. Tears are classified as either superior or inferior in regards to where the tear is in the glenoid cavity. A SLAP lesion (superior labrum, anterior to posterior) is a tear where the glenoid labrum meets the tendon of the long head of the biceps muscle. Symptoms include increased pain with overhead activity, popping or grinding, loss of strength, and trouble localizing a specific point of pain. Because a SLAP lesion involves the biceps, pain and weakness may also be felt when performing elbow flexion with resistance."
+          },
+          {
+            "type": "h",
+            "text": "Diagnosis"
+          },
+          {
+            "type": "p",
+            "text": "Clinicians can use any combination of the following manual tests to assist in determining if a labral tear has occurred; Jobe Relocation, O'Brien, Anterior Apprehension, Bicipital Groove Tenderness, Crank, Speed, and Yergason tests. As a general rule, abnormal pain experienced during any of these tests will indicate a positive result, or a tear of the glenoid labrum. All of the tests take advantage of the fact that the labrum meets the tendon of the long head of the biceps muscle, and thus will normally produce pain in the region if a tear is present. Additionally, clinicians may order an MRI (Magnetic Resonance Imaging) or CT (Computed Tomography) scan to be conducted utilizing contrast injections to highlight where tears may be present. However, due to inherent variability between humans, manual tests, when possible, are more accurate in determining the presence of a labral tear."
+          },
+          {
+            "type": "h",
+            "text": "Treatment"
+          },
+          {
+            "type": "p",
+            "text": "Detachment of the glenoid labrum often requires surgery to reattach it to the glenoid fossa. Arthroscopic surgical techniques can also be used for more minor detachments."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q201363",
+          "name": "Biceps brachii muscle",
+          "ids": [
+            "biceps-brachii-muscle"
+          ]
+        },
+        {
+          "wikidata": "Q19544",
+          "name": "glenoid fossa"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "id": "Q735505",
+  "name": "Ductus deferens",
+  "structures": [
+    "ductus-deferens-left",
+    "ductus-deferens-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Vas deferens",
+      "url": "https://en.wikipedia.org/w/index.php?title=Vas_deferens&oldid=1389443614",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Vas_deferens&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1389443614,
+      "revisionDate": "2026-12-03T19:27:09Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Vas deferens",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Vas_deferens&oldid=10938623",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Vas_deferens&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10938623,
+      "revisionDate": "2026-07-26T14:48:47Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q735505",
+      "url": "https://www.wikidata.org/w/index.php?title=Q735505&oldid=2574351113",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574351113,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The vas deferens (pl.: vasa deferentia), ductus deferens (pl.: ductūs deferentes), or sperm duct is part of the male reproductive system of many vertebrates. In mammals, spermatozoa are produced in the seminiferous tubules and flow into the epididymal duct. The end of the epididymis is connected to the vas deferens. The vas deferens ends with an opening into the ejaculatory duct at a point where the duct of the seminal vesicle also joins the ejaculatory duct. The vas deferens is a partially coiled tube which exits the abdominal cavity through the inguinal canal."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The vas deferens (or ductus deferens) is a duct in the body of man. It is also in other male vertebrates. Its function is to carry sperm away from the testes, towards the penis. Sperm that are removed from the vas deferens might swim in circles."
+          },
+          {
+            "type": "p",
+            "text": "Mature sperm is stored in the vas deferens. If sperm are removed from the start of the vas deferens (the cauda epididymis) they might also display movement which seems directive, like they are swimming in a direction on purpose. Maturation is a complex process and has been getting much attention since at least before 1965."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The human vas deferens measures 30–35 cm in length, and 2–3 mm in diameter. It is continuous proximally with the tail of the epididymis, and exhibits a tortuous, convoluted initial/proximal section (which measures 2–3 cm in length). Distally, it forms a dilated and tortuous segment termed the ampulla of vas deferens before ending by uniting with a duct of the seminal vesicle to form the ejaculatory duct. Together they form part of the spermatic cord."
+          },
+          {
+            "type": "h",
+            "text": "Anatomical relations"
+          },
+          {
+            "type": "p",
+            "text": "Within the spermatic cord, the vas deferens is situated posterior (and parallel to) the vessels of the spermatic cord."
+          },
+          {
+            "type": "p",
+            "text": "The vas deferens traverses the inguinal canal to reach the pelvic cavity; it enters the pelvic cavity lateral to the inferior epigastric vessels. At the deep inguinal ring, the vas deferens diverges from the testicular vessels to pass medially to reach the base of the prostate posteriorly."
+          },
+          {
+            "type": "h",
+            "text": "Histology"
+          },
+          {
+            "type": "p",
+            "text": "The vas deferens consists of an external adventitial sheath containing blood vessels and nerves, a muscular middle layer composed of three layers of smooth muscle (with a circular muscle layer interposed between two longitudinal muscle layers), and an internal mucosal lining consisting of pseudostratified columnar epithelium (which bears the non-motile stereocilia)."
+          },
+          {
+            "type": "p",
+            "text": "The vas deferens has the greatest muscle-to-lumen ratio of any hollow organ."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": "Anatomy",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "There are two of the ducts, which are tubes surrounded by smooth muscle. The smooth muscle protects the vas deferens. They connect the left and right epididymis to the ejaculatory ducts in order to move sperm."
+          },
+          {
+            "type": "list",
+            "items": [
+              "the vas deferens and ejaculatory duct are part of the spermatic cord. It transports mature sperm to the urethra during ejaculation",
+              "It runs from the epididymis into the pelvic cavity, to the urethra when the penis is ejaculting. This is posterior to the bladder",
+              "The spermatic cord transports mature sperm to the urethra during ejaculation."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Sperm goes to the vas deferens from the testes to be stored as mature sperm until it is time to ejaculate. The sperm goes to the vas deferens upwards, along the posterior (front) of the testicles."
+          }
+        ]
+      }
+    },
+    "bloodSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Blood supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The vasa deferentia are supplied with blood by accompanying arteries, the (arteries of vas deferens). These arteries normally arises from the superior (sometimes inferior) vesical arteries, a branch of the internal iliac arteries."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The vas deferens receives innervation from an autonomic plexus of post-ganglionic sympathetic fibres derived from the inferior hypogastric plexus."
+          },
+          {
+            "type": "p",
+            "text": "It is innervated by a variety of nerve endings, although of the efferent nerves the sympathetic innervation dominates. Adrenergic junctions (those which release noradrenaline) are found in the smooth muscle layers. Cholinergic synapses and vasoactive intestinal peptide synapses are found in the connective tissue of the mucosa."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "During ejaculation, the smooth muscle in the walls of the vas deferens contracts reflexively, thus propelling the sperm forward. This is also known as peristalsis. The epithelial sodium channel ENaC is strongly expressed in smooth muscle cells of the vas deferens. It has been suggested that ENaC functions as a mechanosensor in vascular smooth muscle cells that initiate pressure‐induced constriction known as the \"myogenic response\". Ion channels ENaC and CFTR, aquaporin of type AQP9 are localized on the apical border of the epithelia. Thus, these channels are involved concurrently in the regulation of fluid and electrolyte balance in the lumen of the vas deferens."
+          },
+          {
+            "type": "p",
+            "text": "The sperm are transferred from each vas deferens into the urethra, partially mixing with secretions from the male accessory sex glands such as the seminal vesicles, prostate gland and the bulbourethral glands, which form the bulk of semen."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Damage to the vas deferens during inguinal hernia repair may cause infertility."
+          },
+          {
+            "type": "h",
+            "text": "Contraception"
+          },
+          {
+            "type": "p",
+            "text": "A vasectomy is a method of contraception in which the vasa deferentia are permanently cut. In some cases, it can be reversed. A modern variation, vas-occlusive contraception, involves injecting an obstructive material into the ductus to block the flow of sperm."
+          },
+          {
+            "type": "h",
+            "text": "Disease"
+          },
+          {
+            "type": "p",
+            "text": "The vas deferens may be obstructed, or it may be completely absent in a condition known as congenital absence of the vas deferens (CAVD, a potential feature of cystic fibrosis), causing male infertility. Acquired obstructions can occur due to infections. To treat these causes of male infertility, sperm can be harvested by testicular sperm extraction (TESE) or microsurgical epididymal sperm aspiration (MESA)."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q707692",
+          "name": "superior vesical artery"
+        }
+      ]
+    },
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1169783",
+          "name": "pampiniform venous plexus"
+        }
+      ]
+    },
+    "lymphaticDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q5422034",
+          "name": "external iliac lymph nodes"
+        }
+      ]
+    }
+  }
+}

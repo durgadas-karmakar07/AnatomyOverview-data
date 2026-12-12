@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "id": "Q324663",
+  "name": "Endocrine glands",
+  "structures": [
+    "endocrine-glands"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Endocrine gland",
+      "url": "https://en.wikipedia.org/w/index.php?title=Endocrine_gland&oldid=1381556251",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Endocrine_gland&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1381556251,
+      "revisionDate": "2026-10-23T08:42:34Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Endocrine gland",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Endocrine_gland&oldid=10426632",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Endocrine_gland&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10426632,
+      "revisionDate": "2025-07-30T17:50:40Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The endocrine system is a network of glands and organs located throughout the body. Along with the nervous system, it makes the neuroendocrine system, which controls and regulates many of the body's functions. Endocrine glands are ductless glands of the endocrine system that secrete their products, hormones, directly into the blood. The major glands of the endocrine system include the pineal gland, pituitary gland, pancreas, ovaries, testicles, thyroid gland, parathyroid gland, hypothalamus and adrenal glands. The hypothalamus and pituitary glands are neuroendocrine organs."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Endocrine glands are glands that secrete their product (hormones) directly into the blood. This group contains the glands of the endocrine system."
+          },
+          {
+            "type": "p",
+            "text": "The main endocrine glands are the pituitary gland, the pancreas, the gonads, the thyroid gland and the adrenal glands. Other organs which are not so well known for their endocrine activity include the stomach, which produces such hormones as ghrelin."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Endocrine glands derive from all three germ layers."
+          },
+          {
+            "type": "p",
+            "text": "The natural decrease in function of the female's ovaries during late middle age results in menopause. The efficiency of all endocrine glands seems to decrease gradually as ageing occurs. This leads to a generalized increase in the incidence of diabetes mellitus and a lower metabolic rate."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Functions",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Hormones"
+          },
+          {
+            "type": "p",
+            "text": "Local chemical messengers, not generally considered part of the endocrine system, include autocrines, which act on the cells that secrete them, and paracrines, which act on a different cell type nearby."
+          },
+          {
+            "type": "p",
+            "text": "The ability of a target cell to respond to a hormone depends on the presence of receptors, within the cell or on its plasma membrane, to which the hormone can bind."
+          },
+          {
+            "type": "p",
+            "text": "Hormone receptors are dynamic structures. Changes in the number and sensitivity of hormone receptors may occur in response to high or low levels of stimulating hormones."
+          },
+          {
+            "type": "p",
+            "text": "Blood levels of hormones reflect a balance between secretion and degradation/excretion. The liver and kidneys are the major organs that degrade hormones; breakdown products are excreted in urine and faeces."
+          },
+          {
+            "type": "p",
+            "text": "Hormone half-life and duration of activity are limited and vary from hormone to hormone."
+          },
+          {
+            "type": "p",
+            "text": "Interaction of hormones at target cells Permissiveness is the situation in which a hormone cannot exert its full effects without the presence of another hormone."
+          },
+          {
+            "type": "p",
+            "text": "Synergism occurs when two or more hormones produce the same effects in a target cell and their results are amplified."
+          },
+          {
+            "type": "p",
+            "text": "Antagonism occurs when a hormone opposes or reverses the effect of another hormone."
+          },
+          {
+            "type": "h",
+            "text": "Control"
+          },
+          {
+            "type": "p",
+            "text": "The endocrine glands belong to the body's control system. The hormones which they produce help to regulate the functions of cells and tissues throughout the body. Endocrine organs are activated to release their hormones by humoral, neural, or hormonal stimuli. Negative feedback is important in regulating hormone levels in the blood."
+          },
+          {
+            "type": "p",
+            "text": "The nervous system, acting through hypothalamic controls, can in certain cases override or modulate hormonal effects."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Disease"
+          },
+          {
+            "type": "p",
+            "text": "Diseases of the endocrine glands are common, including conditions such as diabetes mellitus, thyroid disease, and obesity."
+          },
+          {
+            "type": "p",
+            "text": "Endocrine disease is characterized by irregulated hormone release (a productive pituitary adenoma), inappropriate response to signalling (hypothyroidism), lack of a gland (diabetes mellitus type 1, diminished erythropoiesis in chronic kidney failure), or structural enlargement in a critical site such as the thyroid (toxic multinodular goitre). Hypofunction of endocrine glands can occur as a result of the loss of reserve, hyposecretion, agenesis, atrophy, or active destruction. Hyperfunction can occur as a result of hypersecretion, loss of suppression, hyperplastic, or neoplastic change, or hyperstimulation."
+          },
+          {
+            "type": "p",
+            "text": "Endocrinopathies are classified as primary, secondary, or tertiary. Primary endocrine disease inhibits the action of downstream glands. Secondary endocrine disease is indicative of a problem with the pituitary gland. Tertiary endocrine disease is associated with dysfunction of the hypothalamus and its releasing hormones."
+          },
+          {
+            "type": "p",
+            "text": "As the thyroid, and hormones have been implicated in signaling distant tissues to proliferate, for example, the estrogen receptor has been shown to be involved in certain breast cancers. Endocrine, paracrine, and autocrine signaling have all been implicated in proliferation, one of the required steps of oncogenesis."
+          },
+          {
+            "type": "p",
+            "text": "Other common diseases that result from endocrine dysfunction include Addison's disease, Cushing's disease and Grave's disease. Cushing's disease and Addison's disease are pathologies involving the dysfunction of the adrenal gland. Dysfunction in the adrenal gland could be due to primary or secondary factors and can result in hypercortisolism or hypocortisolism. Cushing's disease is characterized by the hypersecretion of the adrenocorticotropic hormone due to a pituitary adenoma that ultimately causes endogenous hypercortisolism by stimulating the adrenal glands. Some clinical signs of Cushing's disease include obesity, moon face, and hirsutism. Addison's disease is an endocrine disease that results from hypocortisolism caused by adrenal gland insufficiency. Adrenal insufficiency is significant because it is correlated with decreased ability to maintain blood pressure and blood sugar, a defect that can prove to be fatal."
+          },
+          {
+            "type": "p",
+            "text": "Graves' disease involves the hyperactivity of the thyroid gland which produces the T3 and T4 hormones. Graves' disease effects range from excess sweating, fatigue, heat intolerance and high blood pressure to swelling of the eyes that causes redness, puffiness and in rare cases reduced or double vision."
+          },
+          {
+            "type": "p",
+            "text": "Graves' disease is the most common cause of hyperthyroidism; hyposecretion causes cretinism in infants and myxoedema in adults."
+          },
+          {
+            "type": "p",
+            "text": "Hyperparathyroidism results in hypercalcemia and its effects and in extreme bone wasting. Hypoparathyroidism leads to hypocalcemia, evidenced by tetany seizure and respiratory paralysis. Hyposecretion of insulin results in diabetes mellitus; cardinal signs are polyuria, polydipsia, and polyphagia."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

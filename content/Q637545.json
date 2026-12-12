@@ -1,0 +1,292 @@
+{
+  "version": 1,
+  "id": "Q637545",
+  "name": "Gluteus maximus muscle",
+  "structures": [
+    "gluteus-maximus-muscle-left",
+    "gluteus-maximus-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Gluteus maximus",
+      "url": "https://en.wikipedia.org/w/index.php?title=Gluteus_maximus&oldid=1359877966",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Gluteus_maximus&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1359877966,
+      "revisionDate": "2026-06-17T20:08:39Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Gluteus maximus",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Gluteus_maximus&oldid=10951939",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Gluteus_maximus&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10951939,
+      "revisionDate": "2026-08-05T02:26:23Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q637545",
+      "url": "https://www.wikidata.org/w/index.php?title=Q637545&oldid=2579196472",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2579196472,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The gluteus maximus is the main extensor muscle of the hip in humans. It is the largest and outermost of the three gluteal muscles and makes up a large part of the shape and appearance of each side of the hips. It is the single largest muscle in the human body. Its thick fleshy mass, in a quadrilateral shape, forms the prominence of the buttocks. The other gluteal muscles are the medius and minimus, and sometimes informally these are collectively referred to as the glutes."
+          },
+          {
+            "type": "p",
+            "text": "Its large size is one of the most characteristic features of the muscular system in humans, connected as it is with the power of maintaining the trunk in the erect posture. Other primates have much flatter hips and cannot sustain standing erectly."
+          },
+          {
+            "type": "p",
+            "text": "The muscle is made up of muscle fascicles lying parallel with one another, and are collected together into larger bundles separated by fibrous septa."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The gluteus maximus, also called the glutes, is one of the three gluteal muscles in the hip. It is the largest muscle in the human body."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The gluteus maximus (or buttock) is the outermost muscle of the buttocks. It arises from connections to nearby structures in this area. It arises from the posterior gluteal line of the outer upper ilium, a bone of the pelvis, as well as above it to the iliac crest and slightly below it; from the lower part of the sacrum and the side of the coccyx, the tailbone; from the aponeurosis of the erector spinae (lumbodorsal fascia), the sacrotuberous ligament, and the fascia covering the gluteus medius (gluteal aponeurosis)."
+          },
+          {
+            "type": "p",
+            "text": "The fibers are directed obliquely inferiorly and laterally;"
+          },
+          {
+            "type": "p",
+            "text": "The gluteus maximus ends in two main areas:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "those forming the upper and larger portion of the muscle, together with the superficial fibers of the lower portion, end in a thick tendinous lamina, which passes across the greater trochanter, and inserts into the iliotibial band of the fascia lata;",
+              "the deeper fibers of the lower portion are inserted into the gluteal tuberosity of the linea aspera, between the vastus lateralis and adductor magnus. If present, the third trochanter also serves as an attachment."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Bursae"
+          },
+          {
+            "type": "p",
+            "text": "Three bursae are usually found in relation with the deep surface of this muscle:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "One of these, of large size, separates it from the greater trochanter (Bursa trochanterica m. glutaei maximi),",
+              "a second (often missing) is situated on the tuberosity of the ischium (Bursae glutaeofemorales),",
+              "a third is found between the skin and the tendon of the muscle, which sometimes extends to the vastus lateralis (Bursa trochanterica subcutanea."
+            ]
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The gluteus maximus is the most superficial of the gluteal muscles, making up most of the buttock area."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The gluteus maximus straightens the leg at the hip; when the leg is flexed at the hip, the gluteus maximus extends it to bring the leg into a straight line with the body. The anus also aligns when the leg is flexed at the hip, making the muscle tighten and the pelvis tilt forward. Taking its fixed point from below, it acts upon the pelvis, supporting it and the trunk upon the head of the femur; this is particularly obvious in standing on one leg. Its most powerful action is to cause the body to regain the erect position after stooping, by drawing the pelvis backward, being assisted in this action by the biceps femoris (long head), semitendinosus, semimembranosus, and adductor magnus."
+          },
+          {
+            "type": "p",
+            "text": "The lower part of the muscle also acts as an adductor and external rotator of the limb. The upper fibers act as abductors of the hip joints."
+          },
+          {
+            "type": "p",
+            "text": "The gluteus maximus is a tensor of the fascia lata, and by its connection with the iliotibial band steadies the femur on the articular surfaces of the tibia during standing, when the extensor muscles are relaxed. Therefore, the muscle carries out an extension, a valgisation and an external rotation of the knee."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Functional assessment can be useful in assessing injuries to the gluteus maximus and surrounding muscles."
+          },
+          {
+            "type": "p",
+            "text": "The 30-second chair-to-stand test measures a participant's ability to stand up from a seated position as many times as possible in a thirty-second period of time. Testing the number of times a person can stand up in a thirty-second period helps assess strength, flexibility, pain, and endurance, which can help determine how far along a person is in rehabilitation, or how much work is still to be done."
+          },
+          {
+            "type": "p",
+            "text": "The piriformis test measures flexibility of the gluteus maximus. This requires a trained professional and is based on the angle of external and internal rotation in relation to normal range of motion without injury or impingement."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q193176",
+          "name": "Coccyx",
+          "ids": [
+            "coccyx"
+          ]
+        },
+        {
+          "wikidata": "Q66572503",
+          "name": "gluteal surface of ilium"
+        },
+        {
+          "wikidata": "Q3774464",
+          "name": "iliac crest"
+        },
+        {
+          "wikidata": "Q7234246",
+          "name": "iliac crest"
+        },
+        {
+          "wikidata": "Q869755",
+          "name": "Lateral sacral crest"
+        },
+        {
+          "wikidata": "Q2750165",
+          "name": "Sacrospinous ligament",
+          "ids": [
+            "sacrospinous-ligament-left",
+            "sacrospinous-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q1575134",
+          "name": "Sacrotuberous ligament",
+          "ids": [
+            "sacrotuberous-ligament-left",
+            "sacrotuberous-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q233316",
+          "name": "Sacrum",
+          "ids": [
+            "sacrum"
+          ]
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q5572479",
+          "name": "gluteal tuberosity"
+        },
+        {
+          "wikidata": "Q2447635",
+          "name": "Iliotibial tract",
+          "ids": [
+            "iliotibial-tract-left",
+            "iliotibial-tract-right"
+          ]
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792773",
+          "name": "abducting of the hip joint"
+        },
+        {
+          "wikidata": "Q28792740",
+          "name": "extension of the hip joint"
+        },
+        {
+          "wikidata": "Q28792799",
+          "name": "laterally rotation of the hip joint"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1978150",
+          "name": "inferior gluteal nerve"
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q2447635",
+          "name": "Iliotibial tract",
+          "ids": [
+            "iliotibial-tract-left",
+            "iliotibial-tract-right"
+          ]
+        },
+        {
+          "wikidata": "Q66535517",
+          "name": "Sciatic bursa of gluteus maximus muscle",
+          "ids": [
+            "sciatic-bursa-of-gluteus-maximus-muscle-left",
+            "sciatic-bursa-of-gluteus-maximus-muscle-right"
+          ]
+        },
+        {
+          "wikidata": "Q29072888",
+          "name": "Trochanteric bursa of gluteus maximus muscle",
+          "ids": [
+            "trochanteric-bursa-of-gluteus-maximus-muscle-left",
+            "trochanteric-bursa-of-gluteus-maximus-muscle-right"
+          ]
+        }
+      ]
+    }
+  }
+}

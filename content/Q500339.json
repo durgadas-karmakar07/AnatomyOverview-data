@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "id": "Q500339",
+  "name": "Basilar artery",
+  "structures": [
+    "basilar-artery"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Basilar artery",
+      "url": "https://en.wikipedia.org/w/index.php?title=Basilar_artery&oldid=1380879555",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Basilar_artery&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1380879555,
+      "revisionDate": "2026-10-18T14:21:55Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q500339",
+      "url": "https://www.wikidata.org/w/index.php?title=Q500339&oldid=2575074148",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575074148,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The basilar artery (U.K.:; U.S.:) is one of the arteries that supplies the brain with oxygen-rich blood."
+          },
+          {
+            "type": "p",
+            "text": "The two vertebral arteries and the basilar artery are known as the vertebral basilar system, which supplies blood to the posterior part of the circle of Willis and joins with blood supplied to the anterior part of the circle of Willis from the internal carotid arteries."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The diameter of the basilar artery range from 1.5 to 6.6 mm."
+          },
+          {
+            "type": "h",
+            "text": "Origin"
+          },
+          {
+            "type": "p",
+            "text": "The basilar artery arises from the union of the two vertebral arteries at the junction between the medulla oblongata and the pons between the abducens nerves (CN VI)."
+          },
+          {
+            "type": "h",
+            "text": "Course"
+          },
+          {
+            "type": "p",
+            "text": "It ascends along the basilar sulcus of the ventral pons. It divides at the junction of the midbrain and pons into the posterior cerebral arteries."
+          },
+          {
+            "type": "h",
+            "text": "Branches"
+          },
+          {
+            "type": "p",
+            "text": "Its branches from caudal to rostral include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "anterior inferior cerebellar artery",
+              "labyrinthine artery (<15% of people, usually branches from the anterior inferior cerebellar artery)",
+              "pontine arteries",
+              "superior cerebellar artery"
+            ]
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical relevance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A basilar artery stroke classically leads to locked-in syndrome."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "branchOf": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q490059",
+          "name": "subclavian artery"
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q516546",
+          "name": "Vertebral artery",
+          "ids": [
+            "vertebral-artery-left",
+            "vertebral-artery-right"
+          ]
+        }
+      ]
+    }
+  }
+}

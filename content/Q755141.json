@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "id": "Q755141",
+  "name": "Levator scapulae",
+  "structures": [
+    "levator-scapulae-left",
+    "levator-scapulae-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Levator scapulae muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Levator_scapulae_muscle&oldid=1381764154",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Levator_scapulae_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1381764154,
+      "revisionDate": "2026-10-24T17:22:27Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q755141",
+      "url": "https://www.wikidata.org/w/index.php?title=Q755141&oldid=2574413731",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574413731,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The levator scapulae is a slender skeletal muscle situated at the back and side of the neck. It originates from the transverse processes of the four uppermost cervical vertebrae; it inserts onto the upper portion of the medial border of the scapula. It is innervated by the cervical nerves C3-C4, and frequently also by the dorsal scapular nerve. As the Latin name suggests, its main function is to lift the scapula."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Anatomy",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Attachments"
+          },
+          {
+            "type": "p",
+            "text": "The muscle descends diagonally from its origin to its insertion."
+          },
+          {
+            "type": "h",
+            "text": "Origin"
+          },
+          {
+            "type": "p",
+            "text": "The levator scapulae originates from the posterior tubercles of the transverse processes of cervical vertebrae C1-4. At its origin, it attaches via tendinous slips."
+          },
+          {
+            "type": "h",
+            "text": "Insertion"
+          },
+          {
+            "type": "p",
+            "text": "It inserts onto the medial border of the scapula (with its site of insertion extending between the superior angle of the scapula superiorly, and the junction of spine of scapula and medial border of scapula inferiorly)."
+          },
+          {
+            "type": "h",
+            "text": "Relations"
+          },
+          {
+            "type": "p",
+            "text": "One of the muscles within the floor of the posterior triangle of the neck, the superior part of levator scapulae is covered by sternocleidomastoid and its inferior part by the trapezius."
+          },
+          {
+            "type": "p",
+            "text": "It is bounded in front by the scalenus medius and behind by splenius cervicis."
+          },
+          {
+            "type": "p",
+            "text": "The spinal accessory nerve crosses laterally in the middle part of the muscle and the dorsal scapular nerve may lie deep to or pass through it."
+          },
+          {
+            "type": "p",
+            "text": "The levator scapulae may lie deep to the sternocleidomastoid at its origin, deep or adjacent to the splenius capitis at its origin and mid-portion, and deep to the trapezius in its lower portion."
+          }
+        ]
+      }
+    },
+    "bloodSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Blood supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The levator scapulae is supplied by the dorsal scapular artery. Normally, this artery has a small branch which passes laterally to the supraspinatus fossa of the scapula, and in a third of cases, this branch supplies the muscle. If the dorsal scapular artery comes off the transverse cervical artery, the parent transverse cervical artery splits the dorsal scapular artery passes medially, while the transverse cervical artery passes laterally."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The levator scapulae is innervated by 2–3 branches of the 3rd and 4th cervical nerves, and frequently by a branch from the dorsal scapular nerve."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The number of attachments varies; a slip may extend to the occipital or mastoid, to the trapezius, scalene or serratus anterior, or to the first or second rib. The muscle may be subdivided into several distinct parts from origin to insertion. Levator claviculæ from the transverse processes of one or two upper cervical vertebræ to the outer end of the clavicle corresponds to a muscle of lower animals. More or less union with the serratus anterior muscle."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "When the spine is fixed, levator scapulae elevates the scapula and rotates its inferior angle medially. It often works in combination with other muscles like the rhomboids and pectoralis minor to produce downward rotation of the scapula."
+          },
+          {
+            "type": "p",
+            "text": "Elevating or rotating one shoulder at a time would require muscles to stabilize the cervical spine and keep it immobile so it does not flex or rotate. Elevating both at once with equal amounts of pull on both side of cervical spinal origins would counteract these forces. Downward rotation would be prevented by co-contraction of other muscles that elevate the spine, the upper fibers of the trapezius, which is an upward rotator."
+          },
+          {
+            "type": "p",
+            "text": "When the shoulder is fixed, levator scapulae rotates to the same side and flexes the cervical spine laterally. When both shoulders are fixed, a simultaneous co-contraction of both levator scapulae muscles in equal amounts would not produce lateral flexion or rotation, and may produce straight flexion or extension of the cervical spine."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28793402",
+          "name": "extension of the neck"
+        },
+        {
+          "wikidata": "Q28793264",
+          "name": "lateral flexion of the neck"
+        },
+        {
+          "wikidata": "Q28791984",
+          "name": "medial rotation of the pectoral girdle"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q27050934",
+          "name": "Anterior ramus of fourth cervical nerve"
+        },
+        {
+          "wikidata": "Q27050893",
+          "name": "Anterior ramus of third cervical nerve"
+        },
+        {
+          "wikidata": "Q1740177",
+          "name": "Dorsal scapular nerve",
+          "ids": [
+            "dorsal-scapular-nerve-left",
+            "dorsal-scapular-nerve-right"
+          ]
+        }
+      ]
+    }
+  }
+}

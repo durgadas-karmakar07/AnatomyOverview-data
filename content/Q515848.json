@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "id": "Q515848",
+  "name": "Internal carotid artery",
+  "structures": [
+    "internal-carotid-artery-left",
+    "internal-carotid-artery-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Internal carotid artery",
+      "url": "https://en.wikipedia.org/w/index.php?title=Internal_carotid_artery&oldid=1380880831",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Internal_carotid_artery&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1380880831,
+      "revisionDate": "2026-10-18T14:30:15Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q515848",
+      "url": "https://www.wikidata.org/w/index.php?title=Q515848&oldid=2577033948",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2577033948,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The internal carotid artery is an artery in the neck which supplies the anterior and middle cerebral circulation."
+          },
+          {
+            "type": "p",
+            "text": "In human anatomy, the internal and external carotid arise from the common carotid artery, where it bifurcates at cervical vertebrae C3 or C4. The internal carotid artery supplies the brain, including the eyes, while the external carotid nourishes other portions of the head, such as the face, scalp, skull, and meninges."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Branches",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The following are the branches of the internal carotid artery, listed by segment:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "C1: Branches from the cervical portion - none",
+              "C2: Branches from the petrous portion",
+              "Caroticotympanic arteries",
+              "Artery of pterygoid canal (vidian artery)",
+              "C3: Branches from the lacerum portion - none",
+              "C4: Branches from the cavernous portion",
+              "Branches of the meningohypophyseal trunk:",
+              "Tentorial basal branch",
+              "Tentorial marginal branch",
+              "Meningeal branch - helps supply blood to the meninges of the anterior cranial fossa",
+              "Clivus branches - tiny branches that supply the clivus",
+              "Inferior hypophyseal artery",
+              "Capsular branches - supplies wall of cavernous sinus",
+              "Branches of the inferolateral trunk:",
+              "Branches to trigeminal ganglion - provide blood to trigeminal ganglion",
+              "Artery of the foramen rotundum",
+              "Branches to nerves",
+              "C5: Branches from the clinoid portion - none",
+              "C6: Branches from the ophthalmic portion",
+              "Ophthalmic artery",
+              "Superior hypophyseal artery",
+              "C7: Branches from the communicating portion",
+              "Posterior communicating artery",
+              "Anterior choroidal artery",
+              "Anterior cerebral artery (a terminal branch)",
+              "Middle cerebral artery (a terminal branch)"
+            ]
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Diagnostics",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The state and health of internal carotid arteries is usually evaluated using doppler ultrasound, CT angiogram or phase contrast magnetic resonance imaging (PC-MRI)."
+          },
+          {
+            "type": "p",
+            "text": "Typically internal carotid artery blood flow velocities are measured in peak systolic velocity (PSV) and end diastolic velocity (EDV) and according to Society of Radiologists in Ultrasound in healthy subjects without stenosis must be below 125 cm/sec at PSV and below 40 cm/sec at EDV."
+          },
+          {
+            "type": "p",
+            "text": "One study found that for normative males in the 20-39 age group, PSV averaged 82 cm/sec and EDV 34 cm/sec. In the male 80+ age group, PSV averaged 76 cm/sec and EDV 18 cm/sec."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q540598",
+          "name": "Internal jugular vein",
+          "ids": [
+            "internal-jugular-vein-left",
+            "internal-jugular-vein-right"
+          ]
+        }
+      ]
+    },
+    "branchOf": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q214275",
+          "name": "common carotid artery"
+        }
+      ]
+    }
+  }
+}

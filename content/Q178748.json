@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "id": "Q178748",
+  "name": "Iris",
+  "structures": [
+    "iris-left",
+    "iris-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Iris (anatomy)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Iris_(anatomy)&oldid=1382299915",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Iris_(anatomy)&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1382299915,
+      "revisionDate": "2026-10-27T22:05:30Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Iris (eye)",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Iris_(eye)&oldid=9156021",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Iris_(eye)&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 9156021,
+      "revisionDate": "2023-10-27T14:46:40Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q178748",
+      "url": "https://www.wikidata.org/w/index.php?title=Q178748&oldid=2577367693",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2577367693,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The iris (pl.: irides or irises) is a thin, ring-shaped structure in the eye in most mammals and birds that is responsible for controlling the diameter and size of the pupil, and thus the amount of light reaching the retina. In optical terms, the pupil is the eye's aperture, while the iris is the diaphragm. Eye color is defined by the iris."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The iris (plural: irides or irises) is a thin, circular structure in the eye. It controls the diameter and size of the pupils."
+          },
+          {
+            "type": "p",
+            "text": "Eye color is the color of the iris. In humans, the iris may look green, blue, brown, hazel (a combination of light brown, green and gold), grey, violet, or even pink. In response to the amount of light exiting the eye, muscles attached to the iris expand or contract the pupil. The larger the pupil, the more light can enter the eye and reach the retina."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The iris consists of two layers: the front pigmented fibrovascular layer known as a stroma and, behind the stroma, pigmented epithelial cells."
+          },
+          {
+            "type": "p",
+            "text": "The stroma is connected to a sphincter muscle (sphincter pupillae), which contracts the pupil in a circular motion, and a set of dilator muscles (dilator pupillae), which pull the iris radially to enlarge the pupil, pulling it in folds."
+          },
+          {
+            "type": "p",
+            "text": "The sphincter pupillae is the opposing muscle of the dilator pupillae. The pupil's diameter, and thus the inner border of the iris, changes size when constricting or dilating. The outer border of the iris does not change size. The constricting muscle is located on the inner border."
+          },
+          {
+            "type": "p",
+            "text": "The back surface is covered by a heavily pigmented epithelial layer that is two cells thick (the iris pigment epithelium), but the front surface has no epithelium. This anterior surface projects as the dilator muscles. The high pigment content blocks light from passing through the iris to the retina, restricting it to the pupil. The outer edge of the iris, known as the root, is attached to the sclera and the anterior ciliary body. The iris and ciliary body together are known as the anterior uvea. Just in front of the root of the iris is the region referred to as the trabecular meshwork, through which the aqueous humour constantly drains out of the eye, with the result that diseases of the iris often have important effects on intraocular pressure and indirectly on vision. The iris along with the anterior ciliary body provide a secondary pathway for aqueous humour to drain from the eye."
+          },
+          {
+            "type": "p",
+            "text": "The iris is divided into two major regions:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The pupillary zone is the inner region whose edge forms the boundary of the pupil.",
+              "The ciliary zone is the rest of the iris that extends to its origin at the ciliary body."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The collarette is the thickest region of the iris, separating the pupillary portion from the ciliary portion. The collarette is a vestige of the coating of the embryonic pupil. It is typically defined as the region where the sphincter muscle and dilator muscle overlap. Radial ridges extend from the periphery to the pupillary zone, to supply the iris with blood vessels. The root of the iris is the thinnest and most peripheral."
+          },
+          {
+            "type": "p",
+            "text": "The muscle cells of the iris are smooth muscle in mammals and amphibians, but are striated muscle in reptiles (including birds). Many fish have neither, and, as a result, their irises are unable to dilate and contract, so that the pupil always remains of a fixed size."
+          },
+          {
+            "type": "h",
+            "text": "Front"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The crypts of Fuchs are a series of openings located on either side of the collarette that allow the stroma and deeper iris tissues to be bathed in aqueous humor. Collagen trabeculae that surround the border of the crypts can be seen in blue irises.",
+              "The midway between the collarette and the origin of the iris: These folds result from changes in the surface of the iris as it dilates.",
+              "Crypts on the base of the iris are additional openings that can be observed close to the outermost part of the ciliary portion of the iris."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Back"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The radial contraction folds of Schwalbe are a series of very fine radial folds in the pupillary portion of the iris extending from the pupillary margin to the collarette. They are associated with the scalloped appearance of the pupillary ruff.",
+              "The structural folds of Schwalbe are radial folds extending from the border of the ciliary and pupillary zones that are much broader and more widely spaced, continuous with the \"valleys\" between the ciliary processes.",
+              "Some of the circular contraction folds are a fine series of ridges that run near the pupillary margin and vary in thickness of the iris pigment epithelium; others are in ciliary portion of iris."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Microanatomy"
+          },
+          {
+            "type": "p",
+            "text": "From anterior (front) to posterior (back), the layers of the iris are:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Anterior limiting layer",
+              "Stroma of iris",
+              "Iris sphincter muscle",
+              "Iris dilator muscle (myoepithelium)",
+              "Anterior pigment epithelium",
+              "Posterior pigment epithelium"
+            ]
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The stroma and the anterior border layer of the iris are derived from the neural crest, and behind the stroma of the iris, the sphincter pupillae and dilator pupillae muscles, as well as the iris epithelium, develop from optic cup neuroectoderm."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The iris controls the size of the pupil by means of contracting the iris sphincter muscle and/or the iris dilator muscle. The size of the pupils is dependent on many factors (including light, emotional state, cognitive load, arousal, stimulation), and can range from less than 2 mm in diameter, to as large as 9 mm in diameter. However, there is considerable variation in maximal pupil diameter by individual humans, and decreases with age. The irises also contract the pupils when accommodation is initiated, to increase the depth of field."
+          },
+          {
+            "type": "p",
+            "text": "Very few humans possess the ability to exert direct voluntary control over their iris muscles, which grants them the ability to dilate and constrict their pupils on command. However, there is no clear purpose or advantage to this."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Angle closure glaucoma",
+              "Aniridia",
+              "Anisocoria",
+              "Horner's syndrome",
+              "Iridocyclitis",
+              "Iridoplegia",
+              "Iritis",
+              "Miosis/Mydriasis",
+              "Synechia",
+              "Third nerve palsy"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q4771332",
+          "name": "anterior ciliary arteries"
+        },
+        {
+          "wikidata": "Q741750",
+          "name": "Long posterior ciliary arteries",
+          "ids": [
+            "long-posterior-ciliary-arteries-left",
+            "long-posterior-ciliary-arteries-right"
+          ]
+        }
+      ]
+    }
+  }
+}

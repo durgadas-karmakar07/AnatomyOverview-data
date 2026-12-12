@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "id": "Q503643",
+  "name": "Brachial artery",
+  "structures": [
+    "brachial-artery-left",
+    "brachial-artery-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Brachial artery",
+      "url": "https://en.wikipedia.org/w/index.php?title=Brachial_artery&oldid=1338263780",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Brachial_artery&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1338263780,
+      "revisionDate": "2026-02-14T02:51:05Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Brachial artery",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Brachial_artery&oldid=11092714",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Brachial_artery&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 11092714,
+      "revisionDate": "2026-12-01T21:22:19Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q503643",
+      "url": "https://www.wikidata.org/w/index.php?title=Q503643&oldid=2575072194",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575072194,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The brachial artery is the major blood vessel of the (upper) arm. It is the continuation of the axillary artery beyond the lower margin of teres major muscle. It continues down the ventral surface of the arm until it reaches the cubital fossa at the elbow. It then divides into the radial and ulnar arteries which run down the forearm. In some individuals, the bifurcation occurs much earlier and the ulnar and radial arteries extend through the upper arm. The pulse of the brachial artery is palpable on the anterior aspect of the elbow, medial to the tendon of the biceps, and, with the use of a stethoscope and sphygmomanometer (blood pressure cuff), often used to measure the blood pressure."
+          },
+          {
+            "type": "p",
+            "text": "The brachial artery is closely related to the median nerve; in proximal regions, the median nerve is immediately lateral to the brachial artery. Distally, the median nerve crosses the medial side of the brachial artery and lies anterior to the elbow joint."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The brachial artery is the major blood vessel of the upper arm. It continues on from the axillary artery and runs down the arm. At the front of the elbow, it splits into two arteries, the radial artery and the ulnar artery."
+          },
+          {
+            "type": "p",
+            "text": "To measure blood pressure, a cuff around the upper arm presses on this artery. The person measuring then listens to the artery with a stethoscope at the front of the elbow."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The brachial artery gives rise to the following branches:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Profunda brachii artery (deep brachial artery)",
+              "Superior ulnar collateral artery",
+              "Inferior ulnar collateral artery",
+              "Radial artery (used to palpate radial pulse)(a terminal branch)",
+              "Ulnar artery (a terminal branch)",
+              "Nutrient branches to the humerus"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "It also gives rise to important anastomotic networks of the elbow and (as the axillary artery) the shoulder."
+          },
+          {
+            "type": "p",
+            "text": "The biceps head is lateral to the brachial artery. The median nerve is medial to the brachial artery for most of its course. Fracture of lower end of humerus may cause rupture of bracheal artery."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "branchOf": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q502164",
+          "name": "Axillary artery",
+          "ids": [
+            "axillary-artery-left",
+            "axillary-artery-right"
+          ]
+        }
+      ]
+    }
+  }
+}

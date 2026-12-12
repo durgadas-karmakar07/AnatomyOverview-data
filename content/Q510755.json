@@ -1,0 +1,176 @@
+{
+  "version": 1,
+  "id": "Q510755",
+  "name": "Lateral femoral cutaneous nerve",
+  "structures": [
+    "lateral-femoral-cutaneous-nerve-left",
+    "lateral-femoral-cutaneous-nerve-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Lateral cutaneous nerve of thigh",
+      "url": "https://en.wikipedia.org/w/index.php?title=Lateral_cutaneous_nerve_of_thigh&oldid=1385241710",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Lateral_cutaneous_nerve_of_thigh&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1385241710,
+      "revisionDate": "2026-11-12T13:17:07Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q510755",
+      "url": "https://www.wikidata.org/w/index.php?title=Q510755&oldid=2302985414",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2302985414,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The lateral cutaneous nerve of the thigh (also called the lateral femoral cutaneous nerve) is a cutaneous nerve of the thigh. It originates from the dorsal divisions of the second and third lumbar nerves from the lumbar plexus. It passes under the inguinal ligament to reach the thigh. It supplies sensation to the skin on the lateral part of the thigh by an anterior branch and a posterior branch."
+          },
+          {
+            "type": "p",
+            "text": "The lateral cutaneous nerve of the thigh can be investigated using ultrasound. Local anaesthetic can be injected around the nerve for skin grafts and surgery around the outer thigh. Nerve compression (usually around the inguinal ligament) can cause meralgia paraesthetica."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The nerve is usually 1–2 mm thick."
+          },
+          {
+            "type": "h",
+            "text": "Origin"
+          },
+          {
+            "type": "p",
+            "text": "The lateral cutaneous nerve of the thigh is a nerve of the lumbar plexus. It arises from the anterior rami of the second and third lumbar nerves (L2–L3)."
+          },
+          {
+            "type": "h",
+            "text": "Course and relations"
+          },
+          {
+            "type": "p",
+            "text": "It passes through psoas major muscle, and emerges from its lateral border. It crosses the iliacus muscle obliquely, toward the anterior superior iliac spine (ASIS). It is crossed by the deep circumflex iliac artery and the deep circumflex iliac vein. It enters the thigh by passing beneath (the lateral part of) the inguinal ligament in the muscular lacuna, or through (the lateral part of) the inguinal ligament itself. It then passes over the sartorius muscle, travelling from medial to lateral."
+          },
+          {
+            "type": "h",
+            "text": "Branches"
+          },
+          {
+            "type": "p",
+            "text": "The lateral cutaneous nerve of the thigh usually divides into an anterior (or anterolateral) branch and a posterior branch."
+          },
+          {
+            "type": "h",
+            "text": "Anterior branch"
+          },
+          {
+            "type": "p",
+            "text": "The anterior branch becomes superficial about 10 cm below the inguinal ligament. It divides into branches which are distributed to the skin of the anterior and lateral parts of the thigh, as far down as the knee. The terminal filaments of this nerve frequently communicate with the anterior cutaneous branches of the femoral nerve, and with the infrapatellar branch of the saphenous nerve, forming with them the peripatellar plexus."
+          },
+          {
+            "type": "h",
+            "text": "Posterior branch"
+          },
+          {
+            "type": "p",
+            "text": "The posterior branch pierces the fascia lata. It subdivides into filaments, which pass backward across the lateral and posterior surfaces of the thigh. It supplies the skin around the greater trochanter."
+          },
+          {
+            "type": "h",
+            "text": "Distribution"
+          },
+          {
+            "type": "p",
+            "text": "It provides sensory innervation to the lateral aspect of the thigh (as far as the knee), as well as the iliac fascia and perineum of the iliac fascia."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The lateral cutaneous nerve of the thigh may have multiple branches. Its position with relation to the ASIS can be very variable. It may partially pass through sartorius muscle rather than over its surface. It may be absent, and the sensory supply replaced by branches of the femoral nerve and the ilioinguinal nerve."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The lateral cutaneous nerve of the thigh is a sensory nerve. It supplies the skin on the lateral (outer) part of the thigh."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Ultrasound"
+          },
+          {
+            "type": "p",
+            "text": "The lateral cutaneous nerve of the thigh can be studied using ultrasound. A patient lies on a bed facing upwards (supine). The ultrasound probe is moved along the length of the nerve, often starting from near the ASIS. The nerve is easier to see over the sartorius muscle than in other subcutaneous tissue, as there is greater contrast. It can sometimes be difficult to see due to surrounding soft tissue."
+          },
+          {
+            "type": "h",
+            "text": "Nerve block"
+          },
+          {
+            "type": "p",
+            "text": "The lateral cutaneous nerve of the thigh can be blocked with local anaesthetic. Ultrasound is used to guide needle insertion. This is used for procedures in the supplied area of skin, such as surgical incisions over the outer thigh, and skin grafts."
+          },
+          {
+            "type": "h",
+            "text": "Meralgia paraesthetica"
+          },
+          {
+            "type": "p",
+            "text": "Entrapment of the lateral cutaneous nerve of the thigh is caused by compression of the nerve near the anterior superior iliac spine and the inguinal ligament. This causes meralgia paraesthetica (Bernhardt-Roth syndrome). This may be diagnosed with ultrasound, which changes the morphology of the nerve. Changes can include general enlargement, and a hypoechoic appearance. In patients who only have meralgia paraesthetica on one side, ultrasound scans are performed on both thighs to compare the appearance of the nerve."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "branchOf": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q115863437",
+          "name": "posterior part of lumbar plexus"
+        }
+      ]
+    }
+  }
+}

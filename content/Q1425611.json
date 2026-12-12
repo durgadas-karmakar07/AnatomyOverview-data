@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "id": "Q1425611",
+  "name": "Nasolabial sulcus",
+  "structures": [
+    "nasolabial-sulcus-left",
+    "nasolabial-sulcus-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Nasolabial fold",
+      "url": "https://en.wikipedia.org/w/index.php?title=Nasolabial_fold&oldid=1390108009",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Nasolabial_fold&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1390108009,
+      "revisionDate": "2026-12-07T15:12:28Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The nasolabial folds, commonly known as \"smile lines\" or \"laugh lines\", are facial features. They are the two skin folds that run from each side of the nose to the corners of the mouth. They are defined by facial structures that support the buccal fat pad. They separate the cheeks from the upper lip. The term derives from Latin nasus for \"nose\" and labium for \"lip\". Other people suggest the term melolabial fold, or the lip-cheek fold or groove. It is also known as the nasolabial sulcus."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

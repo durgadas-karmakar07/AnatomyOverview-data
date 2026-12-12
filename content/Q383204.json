@@ -1,0 +1,182 @@
+{
+  "version": 1,
+  "id": "Q383204",
+  "name": "Plantar aponeurosis",
+  "structures": [
+    "plantar-aponeurosis-left",
+    "plantar-aponeurosis-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Plantar fascia",
+      "url": "https://en.wikipedia.org/w/index.php?title=Plantar_fascia&oldid=1352697791",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Plantar_fascia&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1352697791,
+      "revisionDate": "2026-05-05T19:06:59Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q383204",
+      "url": "https://www.wikidata.org/w/index.php?title=Q383204&oldid=2500081848",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2500081848,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The plantar fascia or plantar aponeurosis is the thick connective tissue aponeurosis which supports the arch on the bottom (plantar side) of the foot. Recent studies suggest that the plantar fascia is actually an aponeurosis rather than true fascia.‍ It runs from the tuberosity of the calcaneus (heel bone) forward to the heads of the metatarsal bones (the bone between each toe and the bones of the mid-foot)."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Anatomy",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The plantar fascia is the thick central portion of the fascia investing the plantar muscles. It extends between the medial process of the tuber calcanei and the proximal phalanges of the toes. It provides some attachment to the flexor muscles of the toes.‍"
+          },
+          {
+            "type": "p",
+            "text": "Distally, the plantar fascia becomes continuous with the fibrous sheaths enveloping the flexor tendons passing to the toes. At the anterior extremity of the sole – inferior to the heads of the metatarsal bones – the plantar aponeurosis forms the superficial transverse metatarsal ligament.‍"
+          },
+          {
+            "type": "h",
+            "text": "Structure"
+          },
+          {
+            "type": "p",
+            "text": "The plantar fascia is made up of predominantly longitudinally oriented collagen fibers. There are three distinct structural components: the medial component, the central component (plantar aponeurosis), and the lateral component (see diagram at right). The central component is the largest and most prominent."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In younger people the plantar fascia is also intimately related to the Achilles tendon, with a continuous fascial connection between the two from the distal aspect of the Achilles to the origin of the plantar fascia at the calcaneal tubercle. However, the continuity of this connection decreases with age to a point that in the elderly there are few, if any, connecting fibers. There are also distinct attachments of the plantar fascia and the Achilles tendon to the calcaneus so the two do not directly contact each other. Nevertheless, there is an indirect relationship whereby if the toes are dorsiflexed, the plantar fascia tightens via the windlass mechanism. If a tensile force is then generated in the Achilles tendon it will increase tensile strain in the plantar fascia. Clinically, this relationship has been used as a basis for treatment for plantar fasciitis, with stretches and night stretch splinting being applied to the gastrocnemius/soleus muscle unit."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The plantar fascia contributes to support of the arch of the foot by acting as a tie-rod, where it undergoes tension when the foot bears weight. One biomechanical model estimated it carries as much as 14% of the total load of the foot. In an experiment using cadavers, it was found that failure of the plantar fascia averaged at loads of 118±244 newtons (12 ± 25 kilograms-force; 27 ± 55 pounds-force). Failure most often occurred at the proximal attachment to the calcaneus, which is consistent with the usual location of symptoms (i.e., in plantar fasciitis). Complete rupture or surgical release of the plantar fascia leads to a decrease in arch stiffness and a significant collapse of the longitudinal arch of the foot. By modeling it was predicted such conditions would result in a 17% increase in vertical displacement and a 15% increase in horizontal elongation of the foot when it was loaded at 683 newtons (70 kgf; 154 lbf).‍ Surgical release also significantly increases both stress in the plantar ligaments and plantar pressures under the metatarsal heads. Although most of the figures mentioned above are from either cadaver studies or investigations using models, they highlight the relatively large load the plantar fascia is subjected to while contributing to the structural integrity of the foot."
+          },
+          {
+            "type": "h",
+            "text": "Gait"
+          },
+          {
+            "type": "p",
+            "text": "The plantar fascia also has an important role in dynamic function during gait. It was found the plantar fascia continuously elongated during the contact phase of gait. It went through rapid elongation before and immediately after mid-stance, reaching a maximum of 9% to 12% elongation between mid-stance and toe-off.‍ During this phase the plantar fascia behaves like a spring, which may assist in conserving energy. In addition, the plantar fascia has a critical role in normal mechanical function of the foot, contributing to the \"windlass mechanism\". When the toes are dorsiflexed in the propulsive phase of gait, the plantar fascia becomes tense, resulting in elevation of the longitudinal arch and shortening of the foot (see 3A). One can liken this mechanism to a cable being wound around the drum of a windlass (see 3B); the plantar fascia being the cable, the metatarsal head the drum, and the handle, the proximal phalanx."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Plantar fasciitis"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Plantar fasciitis is an often painful degenerative process of the plantar fascia.",
+              "Calcaneal spur (heel spur) is a small calcified bone extension (osteophyte) located on the inferior aspect of the calcaneus or on the back of the heel at the insertion of the Achilles tendon. The condition is typically a response to plantar fasciitis over a period of time. Visualized on x-ray. It is mistaken for a sharp piece or horn of bone sticking out of the heel and instead is actually calcification of the plantar fascia, mistakenly thought to be a bone spur. It may also be related to ankylosing spondylitis, typically in children."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Other"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Plantar fibromatosis is a relatively uncommon non-malignant thickening of the plantar fascia.",
+              "Psoriatic arthritis is a type of inflammatory arthritis that may affect the plantar fascia.",
+              "Plantar fascial rupture/tear is a relatively uncommon painful tearing of the plantar fascia. The tear can be full or partial."
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q13075",
+          "name": "Calcaneus",
+          "ids": [
+            "calcaneus-left",
+            "calcaneus-right"
+          ]
+        },
+        {
+          "wikidata": "Q66555310",
+          "name": "dorsal fascia of foot"
+        },
+        {
+          "wikidata": "Q5459037",
+          "name": "Flexor retinaculum of ankle",
+          "ids": [
+            "flexor-retinaculum-of-ankle-left",
+            "flexor-retinaculum-of-ankle-right"
+          ]
+        },
+        {
+          "wikidata": "Q6029317",
+          "name": "Inferior extensor retinaculum of ankle",
+          "ids": [
+            "inferior-extensor-retinaculum-of-ankle-left",
+            "inferior-extensor-retinaculum-of-ankle-right"
+          ]
+        },
+        {
+          "wikidata": "Q66524692",
+          "name": "lateral process of calcanean tuberosity"
+        },
+        {
+          "wikidata": "Q66524691",
+          "name": "medial process of calcanean tuberosity"
+        },
+        {
+          "wikidata": "Q184490",
+          "name": "Metatarsophalangeal joints",
+          "ids": [
+            "metatarsophalangeal-joints"
+          ]
+        }
+      ]
+    }
+  }
+}

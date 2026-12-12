@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "id": "Q3829591",
+  "name": "Anterior talofibular ligament",
+  "structures": [
+    "anterior-talofibular-ligament-left",
+    "anterior-talofibular-ligament-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Anterior talofibular ligament",
+      "url": "https://en.wikipedia.org/w/index.php?title=Anterior_talofibular_ligament&oldid=1387370779",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Anterior_talofibular_ligament&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387370779,
+      "revisionDate": "2026-11-23T17:37:11Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q3829591",
+      "url": "https://www.wikidata.org/w/index.php?title=Q3829591&oldid=2575114318",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575114318,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The anterior talofibular ligament is a ligament in the ankle. It passes from the anterior margin of the fibular malleolus, passing anteromedially to insert at the lateral aspect of the talus at the talar neck, in front of its lateral articular facet. It is one of the lateral ligaments of the ankle and prevents the foot from sliding forward in relation to the shin. It is the most commonly injured ligament in a sprained ankle—from an inversion injury—and will allow a positive anterior drawer test of the ankle if completely torn."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q6578319",
+          "name": "Lateral malleolus",
+          "ids": [
+            "lateral-malleolus-left",
+            "lateral-malleolus-right"
+          ]
+        },
+        {
+          "wikidata": "Q13100",
+          "name": "Talus",
+          "ids": [
+            "talus-left",
+            "talus-right"
+          ]
+        }
+      ]
+    }
+  }
+}

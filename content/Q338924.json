@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "id": "Q338924",
+  "name": "Amygdaloid body",
+  "structures": [
+    "amygdaloid-body-left",
+    "amygdaloid-body-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Amygdala",
+      "url": "https://en.wikipedia.org/w/index.php?title=Amygdala&oldid=1388760033",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Amygdala&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1388760033,
+      "revisionDate": "2026-11-29T23:49:26Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Amygdala",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Amygdala&oldid=10377155",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Amygdala&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10377155,
+      "revisionDate": "2025-07-07T03:23:16Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The amygdala (pl.: amygdalae or amygdalas; also corpus amygdaloideum) is a paired nuclear complex present in the cerebral hemispheres of vertebrates. It is considered part of the limbic system. In primates, it is located medially within the temporal lobes. It consists of many nuclei, each made up of further subnuclei. The subdivision most commonly made is into the basolateral, central, cortical, and medial nuclei together with the intercalated cell clusters. The amygdala has a primary role in the processing of memory, decision-making, and emotional responses (including fear, anxiety, and aggression). The amygdala was first identified and named by Karl Friedrich Burdach in 1822."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The amygdala is an almond-shaped group of neurons. These groups of neurons in the brain are called \"nuclei\"."
+          },
+          {
+            "type": "p",
+            "text": "The word amygdala comes from the Greek word for almond. The group of neurons is positioned in the temporal lobe of the brain. The amygdala is divided into three different groups: the basolateral nuclei, the corticomedial nuclei, and the central nucleus. The amygdala is related to the processing of emotions, especially fear. It is connected to many other parts of the brain, including the hippocampus and cingulate gyrus. Information from the sensory systems is also fed into the amygdala. This information is fed mostly to the basolateral nuclei of the amygdala."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Thirteen nuclei have been identified as part of the amygdala, each with its own subdivisions and distinct connections to the rest of the brain. The chief nuclei are the basolateral complex, the central nucleus, the cortical nucleus, the medial nucleus, and the intercalated cell clusters. The cortical and medial nuclei connect with the olfactory system and hypothalamus. The central nucleus has extensive projections to the brainstem."
+          },
+          {
+            "type": "p",
+            "text": "The basolateral complex can be further subdivided into the lateral, the basal, and the accessory basal nuclei. It has extensive connections with higher-order cortical areas in the prefrontal, temporal, insular cortices, and the hippocampus. The basolateral complex is surrounded by the intercalated cell net that is inhibitory and projects to a broad variety of areas in the basal forebrain, hypothalamus, and the amygdala."
+          },
+          {
+            "type": "p",
+            "text": "The primate amygdala contains about 32 different types of neuron."
+          },
+          {
+            "type": "h",
+            "text": "Hemispheric specializations"
+          },
+          {
+            "type": "p",
+            "text": "The right and left portions of the amygdala have independent memory systems, but work together to store, encode, and interpret emotion."
+          },
+          {
+            "type": "p",
+            "text": "The right hemisphere of the amygdala is associated with negative emotion. It plays a role in the expression of fear and in the processing of fear-inducing stimuli. Fear conditioning, which occurs when a neutral stimulus acquires aversive properties, occurs within the right hemisphere. When an individual is presented with a conditioned, aversive stimulus, it is processed within the right amygdala, producing an unpleasant or fearful response. This emotional response conditions the individual to avoid fear-inducing stimuli and more importantly, to assess threats in the environment."
+          },
+          {
+            "type": "p",
+            "text": "The right hemisphere is also linked to declarative memory, which consists of facts and information from previously experienced events and must be consciously recalled. It also plays a significant role in the retention of episodic memory. Episodic memory consists of the autobiographical aspects of memory, permitting recall of emotional and sensory experience of an event. This type of memory does not require conscious recall. The right amygdala plays a role in the association of time and places with emotional properties."
+          },
+          {
+            "type": "p",
+            "text": "In one study, electrical stimulations of the right amygdala induced negative emotions, especially fear and sadness. In contrast, stimulation of the left amygdala was able to induce either pleasant (happiness) or unpleasant (fear, anxiety, sadness) emotions. Other evidence suggests that the left amygdala plays a role in the brain's reward system."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development and sex distinction",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "When controlling for total brain volume or intracranial volume, there is no significant difference in the average size of the amygdala between men and women. Raw amygdala volumes are, on average, 10.6% larger in men, but men also have larger bodies and brains on average."
+          },
+          {
+            "type": "p",
+            "text": "There is considerable growth within the first few years of structural development in both male and female amygdalae. Within this early period, female limbic structures grow at a more rapid pace than the male ones. Amongst female subjects, the amygdala reaches its full growth potential approximately 1.5 years before the peak of male development. The structural development of the male amygdala occurs over a longer period than in women."
+          },
+          {
+            "type": "p",
+            "text": "There are observable developmental differences between the right and left amygdala. The left amygdala reaches its developmental peak approximately 1.5–2 years prior to the right amygdala. Despite the early growth of the left amygdala, the right increases in volume for a longer period of time. The right amygdala is associated with response to fearful stimuli as well as face recognition. For the left amygdala, it is inferred that the early development of it functions to provide infants the ability to detect danger due to its reported responds predominantly to fearful events and faces. In childhood, the amygdala is found to react differently to same-sex versus opposite-sex individuals. This reactivity decreases until a person enters adolescence, where it increases dramatically at puberty."
+          },
+          {
+            "type": "p",
+            "text": "Functional and structural differences have been discovered between male and female amygdalae. The results of PET scans showed a different lateralization of the amygdala in men and women after watching an emotional film. Enhanced memory for the film was related to enhanced activity of the left, but not the right, amygdala in women, whereas it was related to enhanced activity of the right, but not the left, amygdala in men. Studies involving patients with amygdala damage came to a similar conclusion. In patients with unilateral amygdala damage, men with right (but not left) amygdala damage were more likely to be impaired in decision-making ability, while women with left (but not right) amygdala damage were more likely to be impaired in decision-making ability. One study found evidence that, on average, women tend to retain stronger memories for emotional events than men."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Connections"
+          },
+          {
+            "type": "p",
+            "text": "Variability in amygdala connectivity has been related to a variety of behaviors and outcomes such as fear recognition and social network size. A simple view of the information processing through the amygdala follows as: the amygdala sends projections to the hypothalamus, septal nuclei and BNST (via the amygdalofugal tract), the dorsomedial thalamus (via the amygdalothalamic tract), the nuclei of the trigeminal nerve and the facial nerve, the ventral tegmental area, the locus coeruleus, and the laterodorsal tegmental nucleus."
+          },
+          {
+            "type": "p",
+            "text": "The basolateral amygdala projects to the nucleus accumbens, including the medial shell. Glutamatergic neurons in the basolateral amygdala send projections to the nucleus accumbens shell and core. Activation of these projections drive motivational salience. The ability of these projections to drive incentive salience is dependent upon dopamine receptor D1. The endocannabinoid system that produces lipoid neuromodulators has its specific receptors (CB1) found in amygdalae."
+          },
+          {
+            "type": "p",
+            "text": "The medial nucleus is involved in the sense of smell and pheromone-processing. It receives input from the olfactory bulb and olfactory cortex.The lateral amygdalae, which send impulses to the rest of the basolateral complexes and to the centromedial nuclei, receive input from the sensory systems. The centromedial nuclei are the main outputs for the basolateral complexes, and are involved in emotional arousal in rats and cats."
+          },
+          {
+            "type": "h",
+            "text": "Emotional learning"
+          },
+          {
+            "type": "p",
+            "text": "In complex vertebrates, including humans, the amygdalae perform primary roles in the formation and storage of memories associated with emotional events. Research indicates that, during fear conditioning, sensory stimuli reach the basolateral complexes of the amygdalae, particularly the lateral nuclei, where they form associations with memories of the stimuli. The association between stimuli and the aversive events they predict may be mediated by long-term potentiation, a sustained enhancement of signaling between affected neurons. There have been studies that show that damage to the amygdala can interfere with memory that is strengthened by emotion. One study examined a patient with bilateral degeneration of the amygdala. He was told a violent story accompanied by matching pictures and was observed based on how much he could recall from the story. The patient had less recollection of the story than patients with functional amygdala, showing that the amygdala has a strong connection with emotional learning."
+          },
+          {
+            "type": "p",
+            "text": "Emotional memories are thought to be stored in synapses throughout the brain. Fear memories, for example, are considered to be stored in the neuronal connections from the lateral nuclei to the central nucleus of the amygdalae and the bed nuclei of the stria terminalis (part of the extended amygdala). These connections are not the sole site of fear memories given that the nuclei of the amygdala receive and send information to other brain regions that are important for memory such as the hippocampus. Some sensory neurons project their axon terminals to the central nucleus. The central nuclei are involved in the genesis of many fear responses such as defensive behavior (freezing or escape responses), autonomic nervous system responses (changes in blood pressure and heart rate/tachycardia), neuroendocrine responses (stress-hormone release), etc. Damage to the amygdalae impairs both the acquisition and expression of Pavlovian fear conditioning, a form of classical conditioning of emotional responses. Accumulating evidence has suggested that multiple neuromodulators acting in the amygdala regulates the formation of emotional memories."
+          },
+          {
+            "type": "p",
+            "text": "The amygdalae are also involved in appetitive (positive) conditioning. It seems that distinct neurons respond to positive and negative stimuli, but there is no clustering of these distinct neurons into clear anatomical nuclei. However, lesions of the central nucleus in the amygdala have been shown to reduce appetitive learning in rats. Lesions of the basolateral regions do not exhibit the same effect. Research like this indicates that different nuclei within the amygdala have different functions in appetitive conditioning. Nevertheless, researchers found an example of appetitive emotional learning showing an important role for the basolateral amygdala: The naïve female mice are innately attracted to non-volatile pheromones contained in male-soiled bedding, but not by the male-derived volatiles, become attractive if associated with non-volatile attractive pheromones, which act as unconditioned stimulus in a case of Pavlovian associative learning. In the vomeronasal, olfactory, and emotional systems, Fos (gene family) proteins show that non-volatile pheromones stimulate the vomeronasal system, whereas air-borne volatiles activate only the olfactory system. Thus, the acquired preference for male-derived volatiles reveals an olfactory-vomeronasal associative learning. Moreover, the reward system is differentially activated by the primary pheromones and secondarily attractive odorants. Exploring the primary attractive pheromone activates the basolateral amygdala and the shell of nucleus accumbens but neither the ventral tegmental area nor the orbitofrontal cortex. In contrast, exploring the secondarily attractive male-derived odorants involves activation of a circuit that includes the basolateral amygdala, prefrontal cortex, and ventral tegmental area. Therefore, the basolateral amygdala stands out as the key center for vomeronasal-olfactory associative learning."
+          },
+          {
+            "type": "h",
+            "text": "Memory modulation"
+          },
+          {
+            "type": "p",
+            "text": "The amygdala is also involved in the modulation of memory consolidation. Following any learning event, the long-term memory for the event is not formed instantaneously. Rather, information regarding the event is slowly assimilated into long-term (potentially lifelong) storage over time, possibly via long-term potentiation. Recent studies suggest that the amygdala regulates memory consolidation in other brain regions. Also, fear conditioning, a type of memory that is impaired following amygdala damage, is mediated in part by long-term potentiation. During the consolidation period, the memory can be modulated. In particular, it appears that emotional arousal following the learning event influences the strength of the subsequent memory for that event. Greater emotional arousal following a learning event enhances a person's retention of that event. Experiments have shown that administration of stress hormones to mice immediately after they learn something enhances their retention when they are tested two days later."
+          },
+          {
+            "type": "p",
+            "text": "The amygdala, especially the basolateral nuclei, are involved in mediating the effects of emotional arousal on the strength of the memory for the event, as shown by many laboratories including that of James McGaugh. These laboratories have trained animals on a variety of learning tasks and found that drugs injected into the amygdala after training affect the animals' subsequent retention of the task. These tasks include basic classical conditioning tasks such as inhibitory avoidance, where a rat learns to associate a mild footshock with a particular compartment of an apparatus, and more complex tasks such as spatial or cued water maze, where a rat learns to swim to a platform to escape the water. If a drug that activates the amygdalae is injected into the amygdalae, the animals had better memory for the training in the task."
+          },
+          {
+            "type": "p",
+            "text": "Amygdala activity at the time of encoding information correlates with retention for that information. However, this correlation depends on the relative \"emotionalness\" of the information. More emotionally arousing information increases amygdalar activity, and that activity correlates with retention. Amygdala neurons show various types of oscillation during emotional arousal, such as theta activity and gamma activity. These synchronized neuronal events could promote synaptic plasticity (which is involved in memory retention) by increasing interactions between neocortical storage sites and temporal lobe structures involved in declarative memory."
+          },
+          {
+            "type": "p",
+            "text": "In rats, DNA damage was found to increase in the amygdala immediately after exposure to stress. Stress was induced by 30 minutes of restraint or by forced swimming. By seven days after exposure to these stresses, increased DNA damage was no longer detectable in the amygdala, probably because of DNA repair."
+          },
+          {
+            "type": "p",
+            "text": "Buddhist monks who do compassion meditation have been shown to modulate their amygdala, along with their temporoparietal junction and insula, during their practice. In an fMRI study, more intensive insula activity was found in expert meditators than in novices."
+          },
+          {
+            "type": "p",
+            "text": "Research using Rorschach test blot 03 finds that the number of unique responses to this random figure links to larger sized amygdalae. The researchers note, \"Since previous reports have indicated that unique responses were observed at higher frequency in the artistic population than in the nonartistic normal population, this positive correlation suggests that amygdalar enlargement in the normal population might be related to creative mental activity.\""
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

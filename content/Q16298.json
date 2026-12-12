@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "id": "Q16298",
+  "name": "Parietal bone",
+  "structures": [
+    "parietal-bone-left",
+    "parietal-bone-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Parietal bone",
+      "url": "https://en.wikipedia.org/w/index.php?title=Parietal_bone&oldid=1389966599",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Parietal_bone&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1389966599,
+      "revisionDate": "2026-12-06T19:54:39Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Parietal bone",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Parietal_bone&oldid=10229283",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Parietal_bone&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10229283,
+      "revisionDate": "2025-05-01T17:06:06Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q16298",
+      "url": "https://www.wikidata.org/w/index.php?title=Q16298&oldid=2575068648",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575068648,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The parietal bones (pə-RY-ə-təl) are two bones in the skull which, when joined at a fibrous joint known as a cranial suture, form the sides and roof of the neurocranium. In humans, each bone is roughly quadrilateral in form, and has two surfaces, four borders, and four angles. It is named from the Latin paries (-ietis), wall."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The parietal bones are bones that are part of the human skull. They form the sides and the roof of the cranium. The Latin name for one such bone is os parietale. The musculus temporalis, which is used for chewing, is attached to the parietal bone."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Borders",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "The sagittal border, the longest and thickest, is dentated (has toothlike projections) and articulates with its fellow of the opposite side, forming the sagittal suture.",
+              "The frontal border is deeply serrated, and bevelled at the expense of the outer surface above and of the inner below; it articulates with the frontal bone, forming half of the coronal suture. The point where the coronal suture intersects with the sagittal suture forms a T-shape and is called the bregma.",
+              "The squamous border is divided into three parts: of these:",
+              "the anterior is thin and pointed, bevelled at the expense of the outer surface, and overlapped by the tip of the great wing of the sphenoid;",
+              "the middle portion is arched, bevelled at the expense of the outer surface, and overlapped by the squama of the temporal;",
+              "the posterior part is thick and serrated for articulation with the mastoid portion of the temporal.",
+              "The occipital border, deeply denticulated (finely toothed), articulates with the occipital bone, forming half of the lambdoid suture. That point where the sagittal suture intersects the lambdoid suture is called the lambda, because of its resemblance to the Greek letter."
+            ]
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Ossification",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The parietal bone is ossified in membrane from a single center, which appears at the parietal eminence about the eighth week of fetal development."
+          },
+          {
+            "type": "p",
+            "text": "Ossification gradually extends in a radial manner from the center toward the margins of the bone; the angles are consequently the parts last formed, and it is here that the fontanelles exist."
+          },
+          {
+            "type": "p",
+            "text": "Occasionally the parietal bone is divided into two parts, upper and lower, by an antero-posterior suture."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q16295",
+          "name": "Frontal bone",
+          "ids": [
+            "frontal-bone"
+          ]
+        },
+        {
+          "wikidata": "Q16317",
+          "name": "Occipital bone",
+          "ids": [
+            "occipital-bone"
+          ]
+        },
+        {
+          "wikidata": "Q16321",
+          "name": "Sphenoid bone",
+          "ids": [
+            "sphenoid-bone"
+          ]
+        },
+        {
+          "wikidata": "Q16313",
+          "name": "Temporal bone",
+          "ids": [
+            "temporal-bone-left",
+            "temporal-bone-right"
+          ]
+        }
+      ]
+    }
+  }
+}

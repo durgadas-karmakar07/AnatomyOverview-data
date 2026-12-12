@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "id": "Q1394389",
+  "name": "Dura",
+  "structures": [
+    "dura"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Dura mater",
+      "url": "https://en.wikipedia.org/w/index.php?title=Dura_mater&oldid=1364169006",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Dura_mater&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1364169006,
+      "revisionDate": "2026-07-14T23:12:31Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1394389",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1394389&oldid=2577558022",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2577558022,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The dura mater (or just dura) is the outermost of the three meningeal membranes. The dura mater has two layers, an outer periosteal layer closely adhered to the neurocranium, and an inner meningeal layer known as the dural border cell layer. The two dural layers are for the most part fused together forming a thick fibrous tissue membrane that covers the brain and the vertebrae of the spinal column. But the layers are separated at the dural venous sinuses to allow blood to drain from the brain. The dura covers the arachnoid mater and the pia mater, the other two meninges, in protecting the central nervous system."
+          },
+          {
+            "type": "p",
+            "text": "At major boundaries of brain regions such as the longitudinal fissure between the hemispheres, and the tentorium cerebelli between the posterior brain and the cerebellum the dura separates, folds and invaginates to make the divisions. These folds are known as dural folds, or reflections."
+          },
+          {
+            "type": "p",
+            "text": "The dura mater is primarily derived from neural crest cells, with postnatal contributions from the paraxial mesoderm."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The dura mater has several functions and layers. The dura mater is a membrane that envelops the arachnoid mater. It surrounds and supports the dural venous sinuses that reabsorbs cerebrospinal fluid and carries the cerebral venous return, back toward the heart."
+          },
+          {
+            "type": "p",
+            "text": "Cranial dura mater has two layers which include a superficial periosteal layer that is actually the inner periosteum of the neurocranium (the calvaria and endocranium); and a deep meningeal layer, which is the true dura mater. The dura mater covering the spinal cord is known as the dural sac or thecal sac, and only has one layer (the meningeal layer) unlike cranial dura mater. The potential space between these two layers is known as the epidural space, which can accumulate blood in the case of traumatic laceration to the meningeal arteries."
+          },
+          {
+            "type": "h",
+            "text": "Folds and reflections"
+          },
+          {
+            "type": "p",
+            "text": "The dura separates into two layers at dural reflections (also known as dural folds), places where the inner dural layer is reflected as sheet-like protrusions into the cranial cavity. There are two main dural reflections:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The tentorium cerebelli exists between and separates the cerebellum and brainstem from the occipital lobes of the cerebrum.",
+              "The falx cerebri, which separates the two hemispheres of the brain, is located in the longitudinal cerebral fissure between the hemispheres."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Two other dural infoldings are the cerebellar falx and the sellar diaphragm:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The cerebellar falx (falx cerebelli) is a vertical dural infolding that lies inferior to the cerebellar tentorium in the posterior part of the posterior cranial fossa. It partially separates the cerebellar hemispheres.",
+              "The sellar diaphragm is the smallest dural infolding and is a circular sheet of dura that is suspended between the clinoid processes, forming a partial roof over the hypophysial fossa. The sellar diaphragm covers the pituitary gland in this fossa and has an aperture for passage of the infundibulum (pituitary stalk) and hypophysial veins."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Drainage"
+          },
+          {
+            "type": "p",
+            "text": "The two layers of dura mater run together throughout most of the skull. Where they separate, the gap between them is called a dural venous sinus. These sinuses drain blood and cerebrospinal fluid (CSF) from the brain and empty into the internal jugular vein."
+          },
+          {
+            "type": "p",
+            "text": "Arachnoid villi, which are outgrowths of the arachnoid mater (the middle meningeal layer), extend into the dural venous sinuses to drain CSF. These villi act as one-way valves. Meningeal veins, which course through the dura mater, and bridging veins, which drain the underlying neural tissue and puncture the dura mater, empty into these dural sinuses. A rupture of a bridging vein causes a subdural hematoma."
+          }
+        ]
+      }
+    },
+    "bloodSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Blood supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "This depends upon the area of the cranial cavity:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "In the anterior cranial fossa, the anterior meningeal artery (branching from the anterior ethmoidal artery) is responsible for blood supply",
+              "In the middle cranial fossa, the middle meningeal artery and some accessory arteries are responsible for blood supply. The middle meningeal artery is a direct branch from the maxillary artery and enters the cranial cavity through the foramen spinosum. It then divides into anterior (which runs usually in vertical direction across the pterion) and posterior (which runs posterosuperiorly) branches. The accessory meningeal arteries (which are branches from the maxillary artery) enter the skull through foramen ovale and supply the area between the two foramina",
+              "In the posterior cranial fossa, four different arteries are responsible for the blood supply to the dura mater:"
+            ]
+          },
+          {
+            "type": "list",
+            "items": [
+              "posterior meningeal artery (from the ascending pharyngeal artery through the jugular foramen)",
+              "meningeal arteries (from the ascending pharyngeal artery through hypoglossal canal)",
+              "meningeal arteries (from the occipital artery through jugular or mastoid foramen)",
+              "meningeal arteries (from the vertebral artery through foramen magnum)"
+            ]
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The supratentorial dura mater membrane is supplied by small meningeal branches of the trigeminal nerve (V1, V2 and V3). The innervation for the infratentorial dura mater are via upper cervical nerves and the meningeal branch of the vagus nerve."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Many medical conditions involve the dura mater. A subdural hematoma occurs when there is an abnormal collection of blood between the dura and the arachnoid, usually as a result of torn bridging veins secondary to head trauma. An epidural hematoma is a collection of blood between the dura and the inner surface of the skull, and is usually due to arterial bleeding. Intradural procedures, such as removal of a brain tumour or treatment of trigeminal neuralgia via a microvascular decompression, require that an incision is made to the dura mater. To achieve a watertight repair and avoid potential post-operative complications, the dura is typically closed with sutures. If there is a dural deficiency, then a dural substitute may be used to replace this membrane. Small gaps in the dura can be covered with a surgical sealant film."
+          },
+          {
+            "type": "p",
+            "text": "In 2011, researchers discovered a connective tissue bridge from the rectus capitis posterior major to the cervical dura mater. Various clinical manifestations may be linked to this anatomical relationship such as headaches, trigeminal neuralgia and other symptoms that involved the cervical dura. The rectus capitis posterior minor has a similar attachment."
+          },
+          {
+            "type": "p",
+            "text": "The dura-muscular, dura-ligamentous connections in the upper cervical spine and occipital areas may provide anatomic and physiologic answers to the cause of the cervicogenic headache. This proposal would further explain manipulation's efficacy in the treatment of cervicogenic headache."
+          },
+          {
+            "type": "p",
+            "text": "The American Red Cross and some other agencies accepting blood donations consider dura mater transplants, along with receipt of pituitary-derived growth hormone, a risk factor due to concerns about Creutzfeldt–Jakob disease."
+          },
+          {
+            "type": "p",
+            "text": "Cerebellar tonsillar ectopia, or Chiari malformation, is a condition that was previously thought to be congenital but can be induced by trauma, particularly whiplash trauma. Dural strain may be pulling the cerebellum inferiorly, or skull distortions may be pushing the brain inferiorly."
+          },
+          {
+            "type": "p",
+            "text": "Dural ectasia is the enlargement of the dura and is common in connective tissue disorders, such as Marfan syndrome and Ehlers–Danlos syndrome. These conditions are sometimes found in conjunction with Arnold–Chiari malformation."
+          },
+          {
+            "type": "p",
+            "text": "Spontaneous cerebrospinal fluid leak is the fluid and pressure loss of spinal fluid due to holes in the dura mater."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q268930",
+          "name": "Meninges",
+          "ids": [
+            "meninges"
+          ]
+        }
+      ]
+    }
+  }
+}

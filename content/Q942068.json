@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "Q942068",
+  "name": "Linea alba",
+  "structures": [
+    "linea-alba"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Linea alba (abdomen)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Linea_alba_(abdomen)&oldid=1380879078",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Linea_alba_(abdomen)&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1380879078,
+      "revisionDate": "2026-10-18T14:18:35Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q942068",
+      "url": "https://www.wikidata.org/w/index.php?title=Q942068&oldid=2555882925",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2555882925,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The linea alba (Latin for: white line) is a fibrous midline structure of the anterior abdominal wall situated between the two recti abdominis muscles (one on either side). The umbilicus (navel) is present on the linea alba through which foetal umbilical vessels pass before birth. The linea alba is formed by the union of aponeuroses (of the muscles of the anterior abdominal wall) that collectively make up the rectus sheath. The linea alba attaches to the xiphoid process superiorly, and to the pubic symphysis inferiorly. It is narrow inferiorly where the two recti abdominis muscles are in contact with each other posterior to it, and broadens superior-ward from just inferior to the umbilicus."
+          },
+          {
+            "type": "p",
+            "text": "The name means white line as it is composed mostly of collagen connective tissue, which has a white appearance."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The linea alba stabilizes the anterior abdominal wall, as it balances contractile forces from the muscles attached to it."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "An abnormal widening of the linea alba and the abdomanal wall generally is known as diastasis recti."
+          },
+          {
+            "type": "p",
+            "text": "A median incision through the linea alba is a common surgical approach for abdominal surgery. This is because it consists of mostly connective tissue, and does not contain any primary nerves or blood vessels. The linea alba is narrower below the belly button and is hard to close (sew together), so it a common site of hernias following surgery."
+          },
+          {
+            "type": "p",
+            "text": "In C-sections, the two rectus abdominis muscles must be separated in order to access the uterus underneath; in most C/S techniques, these are typically manually pulled apart, and thus \"blunt dissection\" (tearing) through the linea alba occurs. In Pfannenstiel-Kerr method sharp dissection (cutting with a scalpel) is used."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q9597",
+          "name": "abdomen"
+        }
+      ]
+    }
+  }
+}

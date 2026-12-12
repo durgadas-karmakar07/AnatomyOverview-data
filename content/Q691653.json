@@ -1,0 +1,450 @@
+{
+  "version": 1,
+  "id": "Q691653",
+  "name": "Parotid gland",
+  "structures": [
+    "parotid-gland-left",
+    "parotid-gland-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Parotid gland",
+      "url": "https://en.wikipedia.org/w/index.php?title=Parotid_gland&oldid=1350643404",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Parotid_gland&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1350643404,
+      "revisionDate": "2026-04-23T03:22:15Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q691653",
+      "url": "https://www.wikidata.org/w/index.php?title=Q691653&oldid=2575075362",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575075362,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The parotid gland is a major salivary gland in many animals. In humans, the two parotid glands are present on either side of the mouth and in front of both ears. They are the largest of the salivary glands. Each parotid is wrapped around the mandibular ramus, and secretes serous saliva through the parotid duct into the mouth, to facilitate mastication and swallowing and to begin the digestion of starches. There are also two other types of salivary glands; they are submandibular and sublingual glands. Sometimes accessory parotid glands are found close to the main parotid glands."
+          },
+          {
+            "type": "p",
+            "text": "The venom glands of snakes are a modification of the parotid salivary glands."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The parotid glands are a pair of mainly serous salivary glands located below and in front of each ear canal, draining their secretions into the vestibule of the mouth through the parotid duct. Each gland lies behind the mandibular ramus and in front of the mastoid process of the temporal bone. The gland can be felt on either side, by feeling in front of each ear, along the cheek, and below the angle of the mandible."
+          },
+          {
+            "type": "p",
+            "text": "The parotid duct, a long excretory duct, emerges from the front of each gland, superficial to the masseter muscle. The duct pierces the buccinator muscle, then opens into the mouth on the inner surface of the cheek, usually opposite the maxillary second molar. The parotid papilla is a small elevation of tissue that marks the opening of the parotid duct on the inner surface of the cheek."
+          },
+          {
+            "type": "p",
+            "text": "The gland has four surfaces – superficial or lateral, superior, anteromedial, and posteromedial. The gland has three borders – anterior, medial, and posterior. The parotid gland has two ends – a superior end in the form of a small superior surface and an inferior end (apex)."
+          },
+          {
+            "type": "p",
+            "text": "A number of different structures pass through the gland. From lateral to medial, these are:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Facial nerve",
+              "Retromandibular vein",
+              "External carotid artery",
+              "Superficial temporal artery",
+              "Branches of the great auricular nerve",
+              "Maxillary artery"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Sometimes accessory parotid glands are found as an anatomic variation. These are close to the main glands and consist of ectopic salivary gland tissue."
+          },
+          {
+            "type": "p",
+            "text": "Capsule of parotid gland"
+          },
+          {
+            "type": "p",
+            "text": "A capsule of the parotid gland is formed from the investing layer of the deep cervical fascia. It is supplied by the great auricular nerve. The fascia splits to enclose the gland. This splitting occurs between the angle of the mandible and the mastoid process. The superficial lamina (parotidomassetric fascia) is thick and is attached to the zygomatic arch. The deep lamina is thin and is attached to the styloid process, tympanic plate, and the ramus of the mandible. The part of the deep lamina extending between the styloid process and the mandible is thickened to form a stylomastoid ligament. The stylomandibular ligament separates the parotid gland from the superficial lobe of the submandibular gland."
+          },
+          {
+            "type": "h",
+            "text": "Relations"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Superficial or lateral relations: The gland is situated deep to the skin, superficial fascia, superficial lamina of investing layer of deep cervical fascia, and great auricular nerve (anterior ramus of C2 and C3).",
+              "Anteromedial relations: The gland is situated posterolaterally to the mandibular ramus, masseter, and medial pterygoid muscles. A part of the gland may extend between the ramus and medial pterygoid, as the pterygoid process. Branches of the facial nerve and parotid duct emerge through this surface.",
+              "Posteromedial relations: The gland is situated anterolaterally to mastoid process of temporal bone with its attached sternocleidomastoid and digastric muscles, styloid process of temporal bone with its three attached muscles (stylohyoid, stylopharyngeus, and styloglossus) and carotid sheath with its contained neurovasculature (internal carotid artery, internal jugular vein, and 9th, 10th, 11th, and 12th cranial nerves).",
+              "Medial relations: The parotid gland comes into contact with the superior pharyngeal constrictor muscle at the medial border, where the anteromedial and posteromedial surfaces meet. Hence, a need exists to examine the fauces in parotitis."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The facial nerve (CN VII) splits into its branches within the parotid gland, thus forming its parotid plexus. Nerves of this plexus then pass through the parotid gland without innervating the gland itself."
+          },
+          {
+            "type": "h",
+            "text": "Histology"
+          },
+          {
+            "type": "p",
+            "text": "The gland has a capsule of its own of dense connective tissue but is also provided with a false capsule by the investing layer of the deep cervical fascia. The fascia at the imaginary line between the angle of the mandible and the mastoid process splits into a superficial and a deep lamina to enclose the gland. The risorius is a small muscle embedded with this capsule substance."
+          },
+          {
+            "type": "p",
+            "text": "The gland has short, striated ducts and long, intercalated ducts. The intercalated ducts also numerous and lined with cuboidal epithelial cells and have lumina larger than those of the acini, and several of these ducts they join to form striated ducts. These are also numerous and consist of simple columnar epithelium, having striations that represent the infolded basal cell membranes and mitochondria, and multiple striated ducts converge and drain into larger interlobular excretory ducts, which finally join to form the parotid duct."
+          },
+          {
+            "type": "p",
+            "text": "Though the parotid gland is the largest, it provides only 25% of the total salivary volume. The serous cell predominates in the parotid, making the gland secrete a mainly serous secretory product."
+          },
+          {
+            "type": "p",
+            "text": "The parotid gland also secretes salivary alpha-amylase (sAA), which is the first step in the decomposition of starches during mastication. It is the main exocrine gland to secrete this. It breaks down amylose (straight chain starch) and amylopectin (branched starch) by hydrolyzing alpha 1,4 bonds. Additionally, the alpha amylase has been suggested to prevent bacterial attachment to oral surfaces and to enable bacterial clearance from the mouth."
+          }
+        ]
+      }
+    },
+    "bloodSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Vasculature",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Arterial supply"
+          },
+          {
+            "type": "p",
+            "text": "The external carotid artery and its terminal branches within the gland, namely, the superficial temporal and the maxillary artery, also the posterior auricular artery supply the parotid gland."
+          },
+          {
+            "type": "p",
+            "text": "Venous drainage"
+          },
+          {
+            "type": "p",
+            "text": "Venous return is to the retromandibular veins."
+          },
+          {
+            "type": "p",
+            "text": "Lymphatic drainage"
+          },
+          {
+            "type": "p",
+            "text": "The gland is mainly drained into the preauricular or parotid lymph nodes which ultimately drain to the deep cervical chain."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The parotid gland receives both sensory and autonomic innervation."
+          },
+          {
+            "type": "p",
+            "text": "Sympathetic"
+          },
+          {
+            "type": "p",
+            "text": "The cell bodies of the preganglionic sympathetic fibres that supply the gland usually lie in the lateral horns of upper thoracic spinal segments (T1-T3). Postganglionic sympathetic fibers from superior cervical ganglion reach the gland by passing along the external carotid artery and middle meningeal artery. They act to cause vasoconstriction."
+          },
+          {
+            "type": "p",
+            "text": "Parasympathetic"
+          },
+          {
+            "type": "p",
+            "text": "Preganglionic parasympathetic fibers for the parotid gland arise in the brainstem in the inferior salivatory nucleus, and leave the brain in the glossopharyngeal nerve (CN IX), then pass in the tympanic nerve to the tympanic plexus, then from the tympanic plexus in the lesser petrosal nerve to the otic ganglion where they synapse. Postganglionic (post-synaptic) fibers from the ganglion then \"hitch-hike\" along the auriculotemporal nerve to reach the parotid gland."
+          },
+          {
+            "type": "p",
+            "text": "Sensory"
+          },
+          {
+            "type": "p",
+            "text": "General sensory innervation to the parotid gland and its capsule is provided by the auriculotemporal nerve."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The parotid salivary glands appear early in the sixth week of the prenatal development and are the first major salivary glands formed. The epithelial buds of these glands are located on the inner part of the cheek, near the labial commissures of the primitive mouth (from ectodermal lining near angles of the stomodeum in the 1st/2nd pharyngeal arches; the stomodeum itself is created from the rupturing of the oropharyngeal membrane at about 26 days.) These buds grow up posteriorly toward the otic placodes of the ears and branch to form solid cords with rounded terminal ends near the developing facial nerve. Later, at around 10 weeks of prenatal development, these cords are canalized and form ducts, with the largest becoming the parotid duct for the parotid gland. The rounded terminal ends of the cords form the acini of the glands. Secretion by the parotid glands via the parotid duct begins at about 18 weeks of gestation. Again, the supporting connective tissue of the gland develops from the surrounding mesenchyme."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Parotitis"
+          },
+          {
+            "type": "p",
+            "text": "Inflammation of one or both parotid glands is known as parotitis. The most common cause of parotitis is mumps. Widespread vaccination against mumps has markedly reduced the incidence of mumps parotitis. The pain of mumps is due to the swelling of the gland within its fibrous capsule."
+          },
+          {
+            "type": "p",
+            "text": "Apart from viral infection, other infections, such as bacterial, can cause parotitis (acute suppurative parotitis or chronic parotitis). These infections may cause blockage of the duct by salivary duct calculi or external compression. Parotid gland swellings can also be due to benign lymphoepithelial lesions caused by Mikulicz disease and Sjögren's disease. Swelling of the parotid gland may also indicate the eating disorder bulimia nervosa, creating the look of a heavy jaw line. With the inflammation of mumps or obstruction of the ducts, increased levels of the salivary alpha amylase secreted by the parotid gland can be detected in the blood stream."
+          },
+          {
+            "type": "h",
+            "text": "Mumps"
+          },
+          {
+            "type": "p",
+            "text": "Mumps is seen to be a common cause of parotid gland swelling – 85% of cases occur in children younger than 15 years. The disease is highly contagious and spreads by airborne droplets from salivary, nasal, and urinary secretions. Symptoms include oedema in the area, trismus as well as otalgia. The lesion tends to begin on one side of the face and eventually becomes bilateral. The transmission of the paramyxovirus is by contact with the infected persons saliva. Initial symptoms tend to be a headache and fever. Mumps is not fatal, however further complications can include swelling of the ovaries or the testes. Diagnosis of mumps is confirmed through viral serology, management of the condition includes hydration and good oral hygiene of the patient requiring excellent motivation. However, since the development of the mumps vaccine, given at the age of between 4–6 years, the incidence of this viral infection has greatly reduced. This vaccine has reduced the incidence by 99%."
+          },
+          {
+            "type": "h",
+            "text": "Fibrous reactions"
+          },
+          {
+            "type": "p",
+            "text": "Tuberculosis and syphilis can cause granuloma formation in the parotid glands."
+          },
+          {
+            "type": "h",
+            "text": "Salivary stones"
+          },
+          {
+            "type": "p",
+            "text": "Salivary stones mainly occur within the main confluence of the ducts and within the main parotid duct. The patient usually complains of intense pain when salivating and tends to avoid foods which produce this symptom. In addition, the parotid gland may become enlarged upon trying to eat. The pain can be reproduced in clinic by squirting lemon juice into the mouth. Surgery depends upon the site of the stone: if within the anterior aspect of the duct, a simple incision into the buccal mucosa with sphinterotomy may allow removal; however, if situated more posteriorly within the main duct, complete gland excision may be necessary."
+          },
+          {
+            "type": "h",
+            "text": "Injury"
+          },
+          {
+            "type": "p",
+            "text": "The parotid salivary gland can also be pierced and the facial nerve temporarily traumatized when an inferior alveolar local anesthesia nerve block is incorrectly administered, causing transient facial paralysis."
+          },
+          {
+            "type": "h",
+            "text": "Cancer and tumours"
+          },
+          {
+            "type": "p",
+            "text": "About 80% of tumors of the parotid gland are benign. The most common of these include pleomorphic adenoma (70% of tumors, of which 60% occur in females) and Warthin tumor (i.e. adenolymphoma, which is more common in males than in females). Their importance is in relation to their anatomical position and tendency to grow over time. The tumorous growth can also change the consistency of the gland and cause facial pain on the involved side."
+          },
+          {
+            "type": "p",
+            "text": "Around 20% of parotid tumors are malignant, with the most common tumors being mucoepidermoid carcinoma and adenoid cystic carcinoma. Other malignant tumors of the parotid gland include acinic cell carcinoma, carcinoma expleomorphic adenoma, adenocarcinoma (arising from ductal epithelium of parotid gland), squamous cell carcinoma (arising from parenchyma of parotid gland), and undifferentiated carcinoma. Metastasis from other sites like phyllodes tumour of breast presenting as parotid swelling have also been described. Critically, the relationship of the tumor to the branches of the facial nerve (CN VII) must be defined because resection may damage the nerves, resulting in paralysis of the muscles of facial expression."
+          },
+          {
+            "type": "h",
+            "text": "Benign"
+          },
+          {
+            "type": "p",
+            "text": "Neoplastic lesions of the parotid salivary gland can either be benign or malignant. Within the parotid gland, nearly 80% of tumours are benign. Benign lesions tend to be painless, asymptomatic and slow-growing. The most common salivary gland neoplasms in children are hemangiomas, lymphatic malformations, and pleomorphic adenomas. Diagnosis of benign lesions require a fine-needle-like aspiration biopsy. With various benign lesions, most commonly the pleomorphic adenoma, there is a risk of developing malignancy over time. As a result, these lesions are typically resected."
+          },
+          {
+            "type": "p",
+            "text": "Benign lesions of the parotid gland have a significantly higher incidence than malignant lesions."
+          },
+          {
+            "type": "h",
+            "text": "Malignant"
+          },
+          {
+            "type": "p",
+            "text": "Malignant salivary gland lesions are rare. However, when a tumour extends to the submandibular, sublingual and the minor salivary glands, they tend to be malignant. Distinguishing a malignant lesion from a benign one may be difficult as they both present as painless lesions. A biopsy is crucial in aiding diagnosis. There are common signs that can highlight the presence of a malignant lesion. These include facial nerve weakness, rapid increase of the size of the lump as well as ulceration of the mucosa of the skin."
+          },
+          {
+            "type": "p",
+            "text": "Mucoepidermoid carcinoma is a common malignant tumour of the salivary glands and has a low incidence of 4–13%. Adenoid cystic carcinoma is also a common malignant salivary gland lesion and has an incidence of 4–8%. This carcinoma tends to invade nerves and can reoccur post-treatment."
+          },
+          {
+            "type": "h",
+            "text": "Polycystic parotid disease"
+          },
+          {
+            "type": "p",
+            "text": "A developmental polycystic disease of the salivary gland is seen to be extremely rare and is seen to be independent of recurrent parotitis. The cause is thought to be a defect in the interactions between activin, follistatin and TGF-β, leading to a developmental disorder of glandular tissue."
+          },
+          {
+            "type": "h",
+            "text": "Surgery"
+          },
+          {
+            "type": "p",
+            "text": "Surgical treatment of parotid gland tumors is sometimes difficult because of the anatomical relations of the facial nerve parotid lodge, as well as the increased potential for postoperative relapse. Thus, detection of early stages of a parotid tumor is extremely important in terms of postoperative prognosis. Operative technique is laborious, because of relapses and incomplete previous treatment made in other border specialties. Surgical techniques in parotid surgery have evolved in the last years with the use of neuromonitoring of the facial nerve and have become safer and less invasive."
+          },
+          {
+            "type": "p",
+            "text": "After surgical removal of the parotid gland (parotidectomy), the auriculotemporal nerve is liable to damage and upon recovery it fuses with sweat glands. This can cause sweating on the cheek on the side of the face of the affected gland. This condition is known as Frey's syndrome."
+          },
+          {
+            "type": "h",
+            "text": "Infections"
+          },
+          {
+            "type": "h",
+            "text": "Bacterial infections"
+          },
+          {
+            "type": "h",
+            "text": "Acute bacterial parotitis"
+          },
+          {
+            "type": "p",
+            "text": "Commonly caused by a retrograde bacterial infection as a result of illness, sepsis, trauma, surgery, reduced salivary flow due to medications, diabetes, malnutrition and dehydration. Classically symptoms of painful swelling in the parotid region when eating seen. Management is based upon antibacterials, rehydration combined with gentle massage to encourage salivary flow."
+          },
+          {
+            "type": "h",
+            "text": "Chronic bacterial parotitis"
+          },
+          {
+            "type": "p",
+            "text": "A latent infection despite clinical resolution of the disease resulting in impaired function. Histologically glandular duct dilation, abscess formation and atrophy may be seen. Parotid secretions are viscous. Disease course shows pain and swelling, waxing and waning. Radiographic screening should be undertaken to rule out sialolith. Management with palliative care with parotidectomy as a last resort."
+          },
+          {
+            "type": "h",
+            "text": "Viral infections"
+          },
+          {
+            "type": "h",
+            "text": "Mumps"
+          },
+          {
+            "type": "p",
+            "text": "Acute non-suppurative disease that often occurs in epidemics. Prevented by MMR vaccine. Caused by paramyxovirus that is transmitted by infected saliva and urine. A prodromal period of 24–28 hours is experienced, followed by rapid and painful swelling of the parotid gland. Treatment is supportive (bedrest, hydration) as spontaneous resolution occurs within 5–10 days."
+          },
+          {
+            "type": "h",
+            "text": "HIV / AIDS"
+          },
+          {
+            "type": "p",
+            "text": "Diffuse gland enlargement is seen, and may affect patients throughout all stages of the infection. Lymphoepithelial cysts seen via imaging help aid diagnosis. Pathogenic process occurs due to circulating CD8 lymphocytes within the salivary gland. Medical management via use of antiretrovirals, excellent oral hygiene measures and sialogogues."
+          },
+          {
+            "type": "h",
+            "text": "Autoimmune related"
+          },
+          {
+            "type": "h",
+            "text": "Systemic lupus erythematosus"
+          },
+          {
+            "type": "p",
+            "text": "Most commonly seen in fourth and fifth decades in females, and can affect any salivary gland. Presentation is a slowly enlarging gland, with diagnosis made by identification of the underlying systemic disorder and measurements of salivary chemical levels. Sodium and chloride ion levels will be elevated two or three times normal levels. Treatment is by addressing the underlying systemic condition."
+          },
+          {
+            "type": "h",
+            "text": "Sarcoidosis"
+          },
+          {
+            "type": "p",
+            "text": "Sarcoidosis is a chronic systemic disease characterised by the production of non-caseating granulomas of unknown aetiology. It can affect any organ of the body, depressing cellular immunity and enhancing humoral immunity."
+          },
+          {
+            "type": "p",
+            "text": "Salivary gland involvement primarily involves both parotid glands, causing enlargement and swelling. Salivary gland biopsy with histopathologic examination is needed to make the distinction between whether Sjoren's syndrome or sarcoidosis is the cause of this."
+          },
+          {
+            "type": "h",
+            "text": "Sjogren's syndrome"
+          },
+          {
+            "type": "p",
+            "text": "Salivary gland enlargement occurs in up to 30% of patients with Sjogren's syndrome, with the parotid gland being most often enlarged, and bilateral parotid gland enlargement seen in 25–60% of patients. However, the parotid glands have a longer-lasting secretory capacity in Sjogren's syndrome patient and therefore are the last glands to manifest hyposalivation in the disease. Histopathology shows clustering of lymphocytic infiltrates and epimyoepithelial islands."
+          },
+          {
+            "type": "h",
+            "text": "Mycobacterial infection"
+          },
+          {
+            "type": "p",
+            "text": "The most common head and neck manifestation of tuberculosis mycobacterial disease is infection of cervical lymph nodes. The infection is thought to originate in the tonsils or gingiva, ascending to the parotid gland. Two clinical forms; acute and chronic lesions. Acute lesions have diffuse glandular edema, easily confused with acute sialdentitis or abscess. The chronic lesions occur as slow growing masses mimicking tumors."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q486752",
+          "name": "Transverse facial artery",
+          "ids": [
+            "transverse-facial-artery-left",
+            "transverse-facial-artery-right"
+          ]
+        }
+      ]
+    },
+    "lymphaticDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q7239349",
+          "name": "preauricular deep parotid lymph nodes"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q334143",
+          "name": "Glossopharyngeal nerve (IX)",
+          "ids": [
+            "glossopharyngeal-nerve-ix-left",
+            "glossopharyngeal-nerve-ix-right"
+          ]
+        },
+        {
+          "wikidata": "Q189763",
+          "name": "Trigeminal nerve (V)",
+          "ids": [
+            "trigeminal-nerve-v-left",
+            "trigeminal-nerve-v-right"
+          ]
+        }
+      ]
+    }
+  }
+}

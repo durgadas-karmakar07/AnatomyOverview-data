@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "id": "Q182895",
+  "name": "Maxilla",
+  "structures": [
+    "maxilla-left",
+    "maxilla-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Maxilla",
+      "url": "https://en.wikipedia.org/w/index.php?title=Maxilla&oldid=1390139931",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Maxilla&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1390139931,
+      "revisionDate": "2026-12-07T19:19:32Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Maxilla",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Maxilla&oldid=7217724",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Maxilla&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 7217724,
+      "revisionDate": "2020-12-18T00:56:11Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q182895",
+      "url": "https://www.wikidata.org/w/index.php?title=Q182895&oldid=2575081172",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575081172,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In vertebrates, the maxilla (pl.: maxillae) is the upper fixed (not fixed in Neopterygii) bone of the jaw formed from the fusion of two maxillary bones. In humans, the upper jaw includes the hard palate in the front of the mouth. The two maxillary bones are fused at the intermaxillary suture, forming the anterior nasal spine. This is similar to the mandible (lower jaw), which is also a fusion of two mandibular bones at the mandibular symphysis. The mandible is the movable part of the jaw."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The maxilla is the upper jaw. In mammals it is tightly fused to the skull, but in fish and reptiles it is usually not. In snakes, for example, the maxilla is able to move relative to the rest of the skull, and the jaws can separate entirely to swallow prey."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Anatomy",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Structure"
+          },
+          {
+            "type": "p",
+            "text": "The maxilla is a paired bone - the two maxillae unite with each other at the intermaxillary suture. The maxilla consists of:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The body of the maxilla: pyramid-shaped; has an orbital, a nasal, an infratemporal, and a facial surface; contains the maxillary sinus.",
+              "Four processes:",
+              "The zygomatic process",
+              "The frontal process",
+              "The alveolar process",
+              "The palatine process"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "It has three surfaces:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "the anterior, posterior, medial"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Features of the maxilla include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The infraorbital sulcus, canal, and foramen",
+              "The maxillary sinus",
+              "The incisive foramen"
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Articulations"
+          },
+          {
+            "type": "p",
+            "text": "Each maxilla articulates with nine bones: frontal, ethmoid, nasal, zygomatic, lacrimal, and palatine bones, the vomer, the inferior nasal concha, as well as the maxilla of the other side."
+          },
+          {
+            "type": "p",
+            "text": "Sometimes it articulates with the orbital surface, and sometimes with the lateral pterygoid plate of the sphenoid."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The maxilla is ossified in the membrane. Mall and Fawcett maintain that it is ossified from two centers only, one for the maxilla proper and one for the premaxilla."
+          },
+          {
+            "type": "p",
+            "text": "These centers appear during the sixth week of prenatal development and unite in the beginning of the third month, but the suture between the two portions persists on the palate until nearly middle life. Mall states that the frontal process is developed from both centers."
+          },
+          {
+            "type": "p",
+            "text": "The maxillary sinus appears as a shallow groove on the nasal surface of the bone about the fourth month of development, but does not reach its full size until after the second dentition."
+          },
+          {
+            "type": "p",
+            "text": "The maxilla was formerly described as ossifying from six centers, viz.:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "One, the orbitonasal, forms that portion of the body of the bone which lies medial to the infraorbital canal, including the medial part of the floor of the orbit and the lateral wall of the nasal cavity.",
+              "A second, the zygomatic, gives origin to the portion which lies lateral to the infraorbital canal, including the zygomatic process.",
+              "From a third, the palatine, is developed the palatine process posterior to the incisive canal together with the adjoining part of the nasal wall.",
+              "A fourth, the premaxillary, forms the incisive bone which carries the incisor teeth and corresponds to the premaxilla of the lower vertebrates.",
+              "A fifth, the nasal, gives rise to the frontal process and the portion above the canine tooth.",
+              "And a sixth, the infravomerine, lies between the palatine and premaxillary centers and beneath the vomer; this center, together with the corresponding center of the opposite bone, separates the incisive canals from each other."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Changes by age"
+          },
+          {
+            "type": "p",
+            "text": "At birth, the transverse and anteroposterior diameters of the bone are each greater than the vertical."
+          },
+          {
+            "type": "p",
+            "text": "The frontal process is well-marked, and the body of the bone consists of little more than the alveolar process, the teeth sockets reaching almost to the floor of the orbit."
+          },
+          {
+            "type": "p",
+            "text": "The maxillary sinus presents the appearance of a furrow on the lateral wall of the nose. In the adult the vertical diameter is the greatest, owing to the development of the alveolar process and the increase in size of the sinus."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The alveolar process of the maxillae holds the upper teeth, and is referred to as the maxillary arch. Each maxilla attaches laterally to the zygomatic bones (cheek bones)."
+          },
+          {
+            "type": "p",
+            "text": "Each maxilla assists in forming the boundaries of three cavities:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The roof of the mouth",
+              "The floor and lateral wall of the nasal cavity",
+              "The wall of the orbit"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Each maxilla also enters into the formation of two fossae: the infratemporal and pterygopalatine, and two fissures, the inferior orbital and pterygomaxillary. -When the tender bones of the upper jaw and lower nostril are severely or repetitively damaged, at any age the surrounding cartilage can begin to deteriorate just as it does after death."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A maxilla fracture is a form of facial fracture. A maxilla fracture is often the result of facial trauma such as violence, falls or automobile accidents. Maxilla fractures are classified according to the Le Fort classification."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q16331",
+          "name": "Ethmoid bone",
+          "ids": [
+            "ethmoid-bone"
+          ]
+        },
+        {
+          "wikidata": "Q16295",
+          "name": "Frontal bone",
+          "ids": [
+            "frontal-bone"
+          ]
+        },
+        {
+          "wikidata": "Q552439",
+          "name": "Inferior nasal concha bone",
+          "ids": [
+            "inferior-nasal-concha-bone-left",
+            "inferior-nasal-concha-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q212721",
+          "name": "Lacrimal bone",
+          "ids": [
+            "lacrimal-bone-left",
+            "lacrimal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q182895",
+          "name": "Maxilla",
+          "ids": [
+            "maxilla-left",
+            "maxilla-right"
+          ]
+        },
+        {
+          "wikidata": "Q38155",
+          "name": "Nasal bone",
+          "ids": [
+            "nasal-bone-left",
+            "nasal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q237632",
+          "name": "Palatine bone",
+          "ids": [
+            "palatine-bone-left",
+            "palatine-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q193527",
+          "name": "Vomer",
+          "ids": [
+            "vomer"
+          ]
+        },
+        {
+          "wikidata": "Q186102",
+          "name": "Zygomatic bone",
+          "ids": [
+            "zygomatic-bone-left",
+            "zygomatic-bone-right"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "id": "Q9382",
+  "name": "Urinary bladder",
+  "structures": [
+    "urinary-bladder"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Bladder",
+      "url": "https://en.wikipedia.org/w/index.php?title=Bladder&oldid=1386503265",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Bladder&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1386503265,
+      "revisionDate": "2026-11-18T22:26:05Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Bladder",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Bladder&oldid=10570755",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Bladder&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10570755,
+      "revisionDate": "2025-10-14T19:21:43Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q9382",
+      "url": "https://www.wikidata.org/w/index.php?title=Q9382&oldid=2574336080",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574336080,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The bladder (from Old English blædre 'bladder, blister, pimple') is a hollow organ that stores urine from the kidneys of vertebrates. In humans and other placental mammals, urine enters the bladder via the ureters and exits via the urethra. In humans, the bladder is a distensible organ that sits on the pelvic floor. The typical adult human bladder will hold between 300 and 500 ml (10 and 17 fl oz) before the urge to urinate occurs, but it can hold considerably more."
+          },
+          {
+            "type": "p",
+            "text": "The Latin phrase for \"urinary bladder\" is vesica urinaria, and the term vesical or prefix vesico- appear in connection with associated structures such as vesical veins. The modern Latin word for \"bladder\" – cystis – appears in associated terms such as cystitis (inflammation of the bladder)."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The urinary bladder is an organ. It stores urine. It is part of the urinary system. All the liquids that are drunk go through the bladder. The bladder takes in the liquid in order for the body to work. The bladder works with the kidneys. The kidneys clean the liquid. This goes on until the bladder is too full to hold any more. At this point, it is about the size of a softball. The bladder then tells the brain that it needs to be emptied. When this message is received by the brain, the muscles around the bladder start to squeeze and the bladder starts to contract. At the same time, the bladder sends a message to the sphincters to relax and let the liquid pass through the urethra out of the body."
+          },
+          {
+            "type": "p",
+            "text": "All species of mammal have a urinary bladder."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In humans, the bladder is a hollow muscular organ situated at the base of the pelvis. In gross anatomy, the bladder can be divided into a broad fundus (base), a body, an apex, and a neck. The apex (also called the vertex) is directed forward toward the upper part of the pubic symphysis, and from there the median umbilical ligament continues upward on the back of the anterior abdominal wall to the umbilicus. The peritoneum is carried by it from the apex on to the abdominal wall to form the middle umbilical fold. The neck of the bladder is the area at the base of the trigone that surrounds the internal urethral orifice that leads to the urethra. In males, the neck of the urinary bladder is next to the prostate gland."
+          },
+          {
+            "type": "p",
+            "text": "The bladder has three openings. The two ureters enter the bladder at ureteric orifices, and the urethra enters at the trigone of the bladder. These ureteric openings have mucosal flaps in front of them that act as valves in preventing the backflow of urine into the ureters, known as vesicoureteral reflux. Between the two ureteric openings is a raised area of tissue called the interureteric crest. This makes the upper boundary of the trigone. The trigone is an area of smooth muscle that forms the floor of the bladder above the urethra. It is an area of smooth tissue for the easy flow of urine into and from this part of the bladder – in contrast to the irregular surface formed by the rugae."
+          },
+          {
+            "type": "p",
+            "text": "The walls of the bladder have a series of ridges, thick mucosal folds known as rugae that allow for the expansion of the bladder. The detrusor muscle is the muscular layer of the wall made of smooth muscle fibers arranged in spiral, longitudinal, and circular bundles. The detrusor muscle is able to change its length. It can also contract for a long time whilst voiding, and it stays relaxed whilst the bladder is filling. The wall of the urinary bladder is normally 3–5 mm thick. When well distended, the wall is normally less than 3 mm."
+          },
+          {
+            "type": "h",
+            "text": "Nearby structures"
+          },
+          {
+            "type": "p",
+            "text": "In males, the prostate gland lies outside the opening for the urethra. The middle lobe of the prostate causes an elevation in the mucous membrane behind the internal urethral orifice called the uvula of urinary bladder. The uvula can enlarge when the prostate becomes enlarged."
+          },
+          {
+            "type": "p",
+            "text": "The bladder is located below the peritoneal cavity near the pelvic floor and behind the pubic symphysis. In males, it lies in front of the rectum, separated by the rectovesical pouch, and is supported by fibres of the levator ani and of the prostate gland. In females, it lies in front of the uterus, separated by the vesicouterine pouch, and is supported by the elevator ani and the upper part of the vagina."
+          },
+          {
+            "type": "h",
+            "text": "Blood and lymph supply"
+          },
+          {
+            "type": "p",
+            "text": "The bladder receives blood by the vesical arteries and drained into a network of vesical veins. The superior vesical artery supplies blood to the upper part of the bladder. The lower part of the bladder is supplied by the inferior vesical artery, both of which are branches of the internal iliac arteries. In females, the uterine and vaginal arteries provide additional blood supply. Venous drainage begins in a network of small vessels on the lower lateral surfaces of the bladder, which coalesce and travel with the lateral ligaments of the bladder into the internal iliac veins."
+          },
+          {
+            "type": "p",
+            "text": "The lymph drained from the bladder begins in a series of networks throughout the mucosal, muscular and serosal layers. These then form three sets of vessels: one set near the trigone draining the bottom of the bladder; one set draining the top of the bladder; and another set draining the outer undersurface of the bladder. The majority of these vessels drain into the external iliac lymph nodes."
+          },
+          {
+            "type": "h",
+            "text": "Microanatomy"
+          },
+          {
+            "type": "p",
+            "text": "When viewed under a microscope, the bladder can be seen to have an inner lining (called epithelium), three layers of muscle fibres, and an outer adventitia."
+          },
+          {
+            "type": "p",
+            "text": "The inner wall of the bladder is called urothelium, a type of transitional epithelium formed by three to six layers of cells; the cells may become more cuboidal or flatter depending on whether the bladder is empty or full. Additionally, these are lined with a mucous membrane consisting of a surface glycocalyx that protects the cells beneath it from urine. The epithelium lies on a thin basement membrane, and a lamina propria. The mucosal lining also offers a urothelial barrier against the passing of infections."
+          },
+          {
+            "type": "p",
+            "text": "These layers are surrounded by three layers of muscle fibres arranged as an inner layer of fibres orientated longitudinally, a middle layer of circular fibres, and an outermost layer of longitudinal fibres; these form the detrusor muscle, which can be seen with the naked eye."
+          },
+          {
+            "type": "p",
+            "text": "The outside of the bladder is protected by a serous membrane called adventitia."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The bladder receives both sensory and motor supply from sympathetic and the parasympathetic nervous systems. The motor supply from both sympathetic fibers, most of which arise from the superior and inferior hypogastric plexuses and nerves, and from parasympathetic fibers, which come from the pelvic splanchnic nerves."
+          },
+          {
+            "type": "p",
+            "text": "Sensation from the bladder, relating to distension or to irritation (such as by infection or a stone) is transmitted primarily through the parasympathetic nervous system. These travel via sacral nerves to S2-4. From here, sensation travels to the brain via the dorsal columns in the spinal cord."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In the developing embryo, at the hind end lies a cloaca. This, over the fourth to the seventh week, divides into a urogenital sinus and the beginnings of the anal canal, with a wall forming between these two inpouchings called the urorectal septum. The urogenital sinus divides into three parts, with the upper and largest part becoming the bladder; the middle part becoming the urethra, and the lower part changes depending on the sex of the embryo."
+          },
+          {
+            "type": "p",
+            "text": "The human bladder derives from the urogenital sinus, and it is initially continuous with the allantois. The upper and lower parts of the bladder develop separately and join around the middle part of development. At this time the ureters move from the mesonephric ducts to the trigone. In males, the base of the bladder lies between the rectum and the pubic symphysis. It is superior to the prostate, and separated from the rectum by the recto-vesical pouch. In females, the bladder sits inferior to the uterus and anterior to the vagina; thus its maximum capacity is lower than in males. It is separated from the uterus by the vesico-uterine pouch. In infants and young children the urinary bladder is in the abdomen even when empty."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Urine is excreted by the kidneys and flows into the bladder through the ureters, where it is stored until urination (micturition). Urination involves coordinated muscle changes involving a reflex based in the spine, with higher inputs from the brain. During urination, the detrusor muscle contracts, the urethral sphincters and muscles of the perineum relax, and urine flows through the urethra and exits the penis or vulva through the urinary meatus."
+          },
+          {
+            "type": "p",
+            "text": "The urge to pass urine stems from stretch receptors that activate when between 300 and 400 mL urine is held within the bladder. As urine accumulates, the rugae flatten and the wall of the bladder thins as it stretches, allowing the bladder to store larger amounts of urine without a significant rise in internal pressure. Urination is controlled by the pontine micturition center in the brainstem."
+          },
+          {
+            "type": "p",
+            "text": "Stretch receptors in the bladder signal the parasympathetic nervous system to stimulate the muscarinic receptors in the detrusor to contract the muscle when the bladder is distended. This encourages the bladder to expel urine through the urethra. The main receptor activated is the M3 receptor, although M2 receptors are also involved and whilst outnumbering the M3 receptors they are not so responsive."
+          },
+          {
+            "type": "p",
+            "text": "The main relaxant pathway is via the adenylyl cyclase cAMP pathway, activated via the β3 adrenergic receptors. The β2 adrenergic receptors are also present in the detrusor and even outnumber β3 receptors, but they do not have as important an effect in relaxing the detrusor smooth muscle."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Inflammation and infection"
+          },
+          {
+            "type": "p",
+            "text": "Cystitis refers to infection or inflammation of the bladder. It commonly occurs as part of a urinary tract infection. In adults, it is more common in women than men, owing to a shorter urethra. It is common in males during early childhood, and in older men where an enlarged prostate may cause urinary retention. Other risk factors include other causes of blockage or narrowing, such as prostate cancer or the presence of vesico-ureteric reflux; the presence of outside structures in the urinary tract, such as urinary catheters; and neurologic problems that make passing urine difficult. Infections that involve the bladder can cause pain in the lower abdomen (above the pubic symphysis, so called \"suprapubic\" pain), particularly before and after passing urine, and a desire to pass urine frequently and with little warning (urinary urgency). Infections are usually due to bacteria, of which the most common is E coli."
+          },
+          {
+            "type": "p",
+            "text": "When a urinary tract infection or cystitis is suspected, a medical practitioner may request a urine sample. A dipstick placed in the urine may be used to see if the urine has white blood cells, or the presence of nitrates which may indicate an infection. The urine specimen may be also sent for microbial culture and sensitivity to assess if a particular bacteria grows in the urine, and identify its antibiotic sensitivities. Sometimes, additional investigations may be requested. These might include testing the function of the kidneys by assessing electrolytes and creatinine; investigating for blockages or narrowing of the renal tract with an ultrasound, and testing for an enlarged prostate with a digital rectal examination."
+          },
+          {
+            "type": "p",
+            "text": "Urinary tract infections or cystitis are treated with antibiotics, many of which are consumed by mouth. Serious infections may require treatment with intravenous antibiotics."
+          },
+          {
+            "type": "p",
+            "text": "Interstitial cystitis refers to a condition in which the bladder is infected due to a cause that is not bacteria."
+          },
+          {
+            "type": "h",
+            "text": "Incontinence and retention"
+          },
+          {
+            "type": "p",
+            "text": "Frequent urination can be due to excessive urine production, small bladder capacity, irritability or incomplete emptying. Males with an enlarged prostate urinate more frequently. One definition of an overactive bladder is when a person urinates more than eight times per day. An overactive bladder can often cause urinary incontinence. Though both urinary frequency and volumes have been shown to have a circadian rhythm, meaning day and night cycles, it is not entirely clear how these are disturbed in the overactive bladder. Urodynamic testing can help to explain the symptoms. An underactive bladder is the condition where there is a difficulty in passing urine and is the main symptom of a neurogenic bladder. Frequent urination at night may indicate the presence of bladder stones."
+          },
+          {
+            "type": "p",
+            "text": "Disorders of or related to the bladder include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "bladder exstrophy",
+              "bladder sphincter dyssynergia, a condition in which the sufferer cannot coordinate relaxation of the urethra sphincter with the contraction of the bladder muscles",
+              "paruresis",
+              "trigonitis",
+              "underactive bladder, a condition with its main symptom being urinary retention."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Disorders of bladder function may be dealt with surgically, by redirecting the flow of urine or by replacement with an artificial urinary bladder. The volume of the bladder may be increased by bladder augmentation. An obstruction of the bladder neck may be severe enough to warrant surgery. Ultrasound can be used to estimate bladder volumes."
+          },
+          {
+            "type": "h",
+            "text": "Cancer"
+          },
+          {
+            "type": "p",
+            "text": "Cancer of the bladder is known as bladder cancer. It is usually due to cancer of the urothelium, the cells that line the surface of the bladder. Bladder cancer is more common after the age of 40, and more common in men than women; other risk factors include smoking and exposure to dyes such as aromatic amines and aldehydes. When cancer is present, the most common symptom in an affected person is blood in the urine; a physical medical examination may be otherwise normal, except in late disease. Bladder cancer is most often due to cancer of the cells lining the ureter, called transitional cell carcinoma, although it can more rarely occur as a squamous cell carcinoma if the type of cells lining the urethra have changed due to chronic inflammation, such as due to stones or schistosomiasis."
+          },
+          {
+            "type": "p",
+            "text": "Investigations performed usually include collecting a sample of urine for an inspection for malignant cells under a microscope, called cytology, as well as medical imaging by a CT urogram or ultrasound. If a concerning lesion is seen, a flexible camera may be inserted into the bladder, called cystoscopy, in order to view the lesion and take a biopsy, and a CT scan will be performed of other body parts (a CT scan of the chest, abdomen and pelvis) to look for additional metastatic lesions."
+          },
+          {
+            "type": "p",
+            "text": "Treatment depends on the cancer's stage. Cancer present only in the bladder may be removed surgically via cystoscopy; an injection of the chemotherapeutic mitomycin C may be performed at the same time. Cancers that are high grade may be treated with an injection of the BCG vaccine into the bladder wall, and may require surgical removal if it does not resolve. Cancer that is invading through the bladder wall may be managed by complete surgical removal of the bladder (radical cystectomy), with the ureters diverted into a segment of part of ileum connected to a stoma bag on the skin. Prognosis can vary markedly depending on the cancer's stage and grade, with a better prognosis associated with tumours found only in the bladder, that are low grade, that do not invade through the bladder wall, and that is papillary in visual appearance."
+          },
+          {
+            "type": "h",
+            "text": "Transplantation"
+          },
+          {
+            "type": "p",
+            "text": "In May 2025, surgeons from the University of Southern California and UCLA Health performed the world's first human bladder transplant. The team was led by Dr. Inderbir Gill and Dr. Nima Nassiri. The recipient was a patient whose bladder function had been lost due to cancer treatment. This procedure is being explored as a potential alternative to the current standard of care, which involves reconstructing a bladder from a portion of the patient's own intestine, a method that can lead to significant complications. The initial transplant was part of a clinical trial to assess the safety and efficacy of the procedure."
+          },
+          {
+            "type": "h",
+            "text": "Investigation"
+          },
+          {
+            "type": "p",
+            "text": "A number of investigations are used to examine the bladder. The investigations that are ordered will depend on the taking of a medical history and an examination. The examination may involve a medical practitioner feeling in the suprapubic area for tenderness or fullness that might indicate an inflamed or full bladder. Blood tests may be ordered that may indicate inflammation; for example a full blood count may demonstrate elevated white blood cells, or a C-reactive protein may be elevated in an infection."
+          },
+          {
+            "type": "p",
+            "text": "Some forms of medical imaging exist to visualise the bladder. A bladder ultrasound may be conducted to view how much urine is within the bladder, indicating urinary retention. A urinary tract ultrasound, conducted by a more trained operator, may be conducted to view whether there are stones, tumours or sites of obstruction within the bladder and urinary tract. A CT scan may also be ordered."
+          },
+          {
+            "type": "p",
+            "text": "A flexible internal camera, called a cystoscope, can be inserted to view the internal appearance of the bladder and take a biopsy if required."
+          },
+          {
+            "type": "p",
+            "text": "Urodynamic testing can help to explain the symptoms."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1547362",
+          "name": "pelvic cavity"
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q707692",
+          "name": "superior vesical artery"
+        }
+      ]
+    },
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q4117095",
+          "name": "vesical venous plexus"
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q9385",
+          "name": "Ureter",
+          "ids": [
+            "ureter-left",
+            "ureter-right"
+          ]
+        },
+        {
+          "wikidata": "Q9386",
+          "name": "Urethra",
+          "ids": [
+            "urethra"
+          ]
+        }
+      ]
+    }
+  }
+}

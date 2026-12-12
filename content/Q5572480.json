@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "id": "Q5572480",
+  "name": "Gluteal fold",
+  "structures": [
+    "gluteal-fold-left",
+    "gluteal-fold-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Gluteal sulcus",
+      "url": "https://en.wikipedia.org/w/index.php?title=Gluteal_sulcus&oldid=1344558497",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Gluteal_sulcus&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1344558497,
+      "revisionDate": "2026-03-21T04:44:27Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The gluteal sulcus (also known as the gluteal fold, tuck, fold of the buttock, horizontal gluteal crease, or gluteal furrow) is an area of the body of humans and anthropoid apes, described by a horizontal crease formed by the inferior aspect of the buttocks and the posterior upper thigh. The gluteal sulcus is formed by the posterior horizontal skin crease of the hip joint and overlying fat and is not formed by the lower border of the gluteus maximus muscle, which crosses the fold obliquely. It is one of the major defining features of the buttocks. Children with developmental dysplasia of the hips are born with uneven gluteal folds and can be diagnosed with a physical examination and sonogram."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical relevance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The superolateral region, which is free of nerves and vessels, is used for intramuscular injections. The Trendelenburg gait, consisting of gluteus medius and minimus muscles, is essential to maintaining the balance of the pelvis during the gait cycle. The piriformis syndrome, which is also called deep gluteal syndrome or gluteal pain syndrome, is the pain or numbness in the posterior thigh, the buttock, and the hip, with radiation or radicular pain in the sciatic nerve distribution. This condition may be caused by trauma, hematoma, excessive sitting, and anatomic variations of the muscle and nerve. Superior gluteal nerve palsy causes injury to the superior gluteal nerve, which results in motor loss that manifests as a disabling gluteus medius limp. The most common cause is an iatrogenic injury during hip surgery or an intramuscular injection. Lesions of the inferior gluteal nerve occur through iatrogenic injuries like surgery, trauma, hernias, or pelvic tumors. This condition may result in a functional deficiency of the gluteus maximus muscle, leading to difficulties climbing the stairs or standing up from a chair, also known as the gluteus maximus lurch."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

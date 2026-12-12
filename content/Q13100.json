@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "id": "Q13100",
+  "name": "Talus",
+  "structures": [
+    "talus-left",
+    "talus-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Talus bone",
+      "url": "https://en.wikipedia.org/w/index.php?title=Talus_bone&oldid=1369787639",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Talus_bone&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1369787639,
+      "revisionDate": "2026-08-17T04:13:59Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Talus",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Talus&oldid=9396924",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Talus&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 9396924,
+      "revisionDate": "2024-03-05T20:20:51Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q13100",
+      "url": "https://www.wikidata.org/w/index.php?title=Q13100&oldid=2575081154",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575081154,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The talus (Latin for ankle or ankle bone; pl.: tali), talus bone, astragalus, or ankle bone is one of the group of foot bones known as the tarsus. The tarsus forms the lower part of the ankle joint. It transmits the entire weight of the body from the lower legs to the foot."
+          },
+          {
+            "type": "p",
+            "text": "The talus has joints with the two bones of the lower leg, the tibia and thinner fibula. These leg bones have two prominences (the lateral and medial malleoli) that articulate with the talus. At the foot end, within the tarsus, the talus articulates with the calcaneus (heel bone) below, and with the curved navicular bone in front; together, these foot articulations form the ball-and-socket-shaped talocalcaneonavicular joint."
+          },
+          {
+            "type": "p",
+            "text": "The talus is the second largest of the tarsal bones; it is also one of the bones in the human body with the highest percentage of its surface area covered by articular cartilage. It is also unusual in that it has a retrograde blood supply, i.e. arterial blood enters the bone at the distal end."
+          },
+          {
+            "type": "p",
+            "text": "In humans, no muscles attach to the talus, unlike most bones, and its position therefore depends on the position of the neighbouring bones."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The talus is the second largest of the seven tarsal (ankle) bones. It is next to the calcaneus and navicular bones."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q3829591",
+          "name": "Anterior talofibular ligament",
+          "ids": [
+            "anterior-talofibular-ligament-left",
+            "anterior-talofibular-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q13075",
+          "name": "Calcaneus",
+          "ids": [
+            "calcaneus-left",
+            "calcaneus-right"
+          ]
+        },
+        {
+          "wikidata": "Q302896",
+          "name": "Fibula",
+          "ids": [
+            "fibula-left",
+            "fibula-right"
+          ]
+        },
+        {
+          "wikidata": "Q958194",
+          "name": "Navicular bone",
+          "ids": [
+            "navicular-bone-left",
+            "navicular-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q178366",
+          "name": "Tibia",
+          "ids": [
+            "tibia-left",
+            "tibia-right"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "id": "Q193527",
+  "name": "Vomer",
+  "structures": [
+    "vomer"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Vomer",
+      "url": "https://en.wikipedia.org/w/index.php?title=Vomer&oldid=1387367200",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Vomer&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387367200,
+      "revisionDate": "2026-11-23T17:13:13Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Vomer bone",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Vomer_bone&oldid=9183528",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Vomer_bone&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 9183528,
+      "revisionDate": "2023-11-10T22:05:10Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q193527",
+      "url": "https://www.wikidata.org/w/index.php?title=Q193527&oldid=2575081162",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575081162,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The vomer (Latin: vomer, lit. 'ploughshare') is one of the unpaired facial bones of the skull. It is located in the midsagittal line, and articulates with the sphenoid, the ethmoid, the left and right palatine bones, and the left and right maxillary bones. The vomer forms the inferior part of the nasal septum in humans, with the superior part formed by the perpendicular plate of the ethmoid bone. The name is derived from the Latin word for a ploughshare and the shape of the bone."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Located in the center of the nasal cavity, the vomer is a thin, unpaired bone of the face and skull (cranium). This small, trapezoidal bone serves as part of the nasal septum, which is the middle wall of the nasal respiratory cavity."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q16331",
+          "name": "Ethmoid bone",
+          "ids": [
+            "ethmoid-bone"
+          ]
+        },
+        {
+          "wikidata": "Q182895",
+          "name": "Maxilla",
+          "ids": [
+            "maxilla-left",
+            "maxilla-right"
+          ]
+        },
+        {
+          "wikidata": "Q500634",
+          "name": "nasal septum"
+        },
+        {
+          "wikidata": "Q237632",
+          "name": "Palatine bone",
+          "ids": [
+            "palatine-bone-left",
+            "palatine-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q16321",
+          "name": "Sphenoid bone",
+          "ids": [
+            "sphenoid-bone"
+          ]
+        }
+      ]
+    }
+  }
+}

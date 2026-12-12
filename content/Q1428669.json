@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "id": "Q1428669",
+  "name": "Gracilis muscle",
+  "structures": [
+    "gracilis-muscle-left",
+    "gracilis-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Gracilis muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Gracilis_muscle&oldid=1387369457",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Gracilis_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387369457,
+      "revisionDate": "2026-11-23T17:27:49Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1428669",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1428669&oldid=2575069425",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575069425,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The gracilis muscle (Latin for \"slender\") is the most superficial muscle on the medial side of the thigh. It is thin, flattened and broad above (proximal); narrow and tapered below (distal)."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "It arises by a thin aponeurosis from the anterior margins of the lower half of the symphysis pubis and the upper half of the pubic arch."
+          },
+          {
+            "type": "p",
+            "text": "The muscle's fibers run vertically downward, ending in a rounded tendon. This tendon passes behind the medial condyle of the femur, curves around the medial condyle of the tibia where it becomes flattened, and inserts into the upper part of the medial surface of the body of the tibia, below the condyle. For this reason, the muscle is a lower limb adductor. At its insertion the tendon is situated immediately above that of the semitendinosus muscle, and its upper edge is overlapped by the tendon of the sartorius muscle, which it joins to form the pes anserinus. The pes anserinus is separated from the medial collateral ligament of the knee-joint by a bursa."
+          },
+          {
+            "type": "p",
+            "text": "A few of the fibers of the lower part of the tendon are prolonged into the deep fascia of the leg."
+          },
+          {
+            "type": "h",
+            "text": "Relations"
+          },
+          {
+            "type": "p",
+            "text": "By its inner or superficial surface gracilis is in relation with the fascia lata, and below with the sartorius and internal saphenous nerve; the internal saphenous vein crosses it lying superficially to the fascia lata."
+          },
+          {
+            "type": "p",
+            "text": "By its outer or deep surface with the adductor longus, brevis, and magnus, and the internal lateral ligament of the knee-joint, from which it is separated by a synovial bursa common to the tendons of the gracilis and semitendinosus."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The obturator nerve innervates the gracilis muscle via the lumbar spinal vertebrae."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The muscle adducts, medially rotates (with hip flexion), laterally rotates, and flexes the hip as above, and also aids in flexion of the knee."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The gracilis muscle is commonly used as a flap in microsurgery. According to the classification of Mathes and Nahai, it presents a type II blood supply, allowing it to be transferred on its artery derived from the medial circumflex femoral artery. This artery enters the muscle about 10 cm from the pubic symphysis. At this point (or 1 cm proximal) the nerve also enters."
+          },
+          {
+            "type": "p",
+            "text": "Gracilis muscle is widely used in reconstructive surgery (graciloplasty), either as a pedicled flap or as a free microsurgical flap. Both pedicled and free flaps can be muscular or musculocutaneous (the so- called \"composite flaps\"). As a pedicled flap, gracilis muscle can be used in perineal and vaginal reconstruction, after oncological surgery, in the treatment of recurrent anovaginal and rectovaginal fistulas as well in the coverage of the neurovascular bundle after vascular surgery."
+          },
+          {
+            "type": "p",
+            "text": "As a functioning pedicled flap, the gracilis muscle can be transferred for the treatment of anal incontinence. This technique called graciloplasty was described in the 1950s by Pickrell and was revolutionized in the late 1980s by the introduction of chronic muscle electro-stimulation. The gracilis microsurgical free flap is commonly used in the reconstruction of upper and lower limbs, in breast reconstruction and – as a free functioning flap – to restore forearm function or in dynamic reconstruction of facial paralysis."
+          },
+          {
+            "type": "h",
+            "text": "Transplantation sites"
+          },
+          {
+            "type": "p",
+            "text": "The muscle may be split to reduce bulk for facial reanimation, as well as to repair hand muscles. It can be used to fashion an external anal sphincter."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q16972973",
+          "name": "ischiopubic ramus"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q178366",
+          "name": "Tibia",
+          "ids": [
+            "tibia-left",
+            "tibia-right"
+          ]
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792778",
+          "name": "adducting of the hip joint"
+        },
+        {
+          "wikidata": "Q28792851",
+          "name": "flexion of the knee joint"
+        },
+        {
+          "wikidata": "Q28792906",
+          "name": "medial rotation of the tibia at the knee joint"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q4771326",
+          "name": "Anterior branch of obturator nerve",
+          "ids": [
+            "anterior-branch-of-obturator-nerve-left",
+            "anterior-branch-of-obturator-nerve-right"
+          ]
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q21081325",
+          "name": "Anserine bursa",
+          "ids": [
+            "anserine-bursa-left",
+            "anserine-bursa-right"
+          ]
+        },
+        {
+          "wikidata": "Q66535471",
+          "name": "Subtendinous bursa of sartorius muscle",
+          "ids": [
+            "subtendinous-bursa-of-sartorius-muscle-left",
+            "subtendinous-bursa-of-sartorius-muscle-right"
+          ]
+        }
+      ]
+    }
+  }
+}

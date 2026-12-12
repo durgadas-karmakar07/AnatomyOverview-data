@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "id": "Q1633822",
+  "name": "Rectus femoris muscle",
+  "structures": [
+    "rectus-femoris-muscle-left",
+    "rectus-femoris-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Rectus femoris muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Rectus_femoris_muscle&oldid=1378245670",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Rectus_femoris_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1378245670,
+      "revisionDate": "2026-10-03T17:34:55Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1633822",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1633822&oldid=2575071380",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575071380,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The rectus femoris muscle is one of the four quadriceps muscles of the human body. The others are the vastus medialis, the vastus intermedius (deep to the rectus femoris), and the vastus lateralis. All four parts of the quadriceps muscle attach to the patella (knee cap) by the quadriceps tendon."
+          },
+          {
+            "type": "p",
+            "text": "The rectus femoris is situated in the middle of the front of the thigh; it is fusiform in shape, and its superficial fibers are arranged in a bipenniform manner, the deep fibers running straight (Latin: rectus) down to the deep aponeurosis. Its functions are to flex the thigh at the hip joint and to extend the leg at the knee joint."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "It arises by two tendons: one, the anterior or straight, from the anterior inferior iliac spine; the other, the posterior or reflected, from a groove above the rim of the acetabulum."
+          },
+          {
+            "type": "p",
+            "text": "The two unite at an acute angle and spread into an aponeurosis that is prolonged downward on the anterior surface of the muscle, and from this the muscular fibers arise."
+          },
+          {
+            "type": "p",
+            "text": "The muscle ends in a broad and thick aponeurosis that occupies the lower two-thirds of its posterior surface, and, gradually becoming narrowed into a flattened tendon, is inserted into the base of the patella."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The neurons for voluntary thigh contraction originate near the summit of the medial side of the precentral gyrus (the primary motor area of the brain). These neurons send a nerve signal that is carried by the corticospinal tract down the brainstem and spinal cord. The signal starts with the upper motor neurons carrying the signal from the precentral gyrus down through the internal capsule, through the cerebral peduncle, and into the medulla. In the medullary pyramid, the corticospinal tract decussates and becomes the lateral corticospinal tract. The nerve signal will continue down the lateral corticospinal tract until it reaches spinal nerve L4. At this point, the nerve signal will synapse from the upper motor neurons to the lower motor neurons. The signal will travel through the anterior root of L4 and into the anterior rami of the L4 nerve, leaving the spinal cord through the lumbar plexus. The posterior division of the L4 root is the femoral nerve. The femoral nerve innervates the quadriceps femoris, a fourth of which is the rectus femoris. When the rectus femoris receives the signal that has traveled all the way from the medial side of the precentral gyrus, it contracts, extending the knee and flexing the thigh at the hip."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The rectus femoris, sartorius, and iliopsoas are the flexors of the thigh at the hip. The rectus femoris is a weaker hip flexor when the knee is extended because it is already shortened and thus suffers from active insufficiency; the action will recruit more iliacus, psoas major, tensor fasciae latae, and the remaining hip flexors than it will the rectus femoris."
+          },
+          {
+            "type": "p",
+            "text": "Similarly, the rectus femoris is not dominant in knee extension when the hip is flexed since it is already shortened and thus suffers from active insufficiency. In essence: the action of extending the knee from a seated position is primarily driven by the vastus lateralis, vastus medialis, and vastus intermedius, and less by the rectus femoris."
+          },
+          {
+            "type": "p",
+            "text": "In the other extreme, the muscle's ability to flex the hip and extend the knee can be compromised in a position of full hip extension and knee flexion, due to passive insufficiency."
+          },
+          {
+            "type": "p",
+            "text": "The rectus femoris is a direct antagonist to the hamstrings, at the hip and at the knee."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Strain"
+          },
+          {
+            "type": "p",
+            "text": "Rectus femoris strain, referred to as hip flexor strain, is an injury commonly at the tendon that attaches to the patella or in the muscle itself. The injury is usually a partial tear, but could be a full tear. The injury is caused by a forceful movement related to sprinting, jumping, or kicking and is common in sports like football or soccer. The rectus femoris is prone to injury, since it crosses both the knee and the hip. Symptoms include a sudden sharp pain at the front of the hip or in the groin, swelling and bruising, and an inability to contract the rectus femoris with a full tear."
+          },
+          {
+            "type": "h",
+            "text": "Avulsion fracture"
+          },
+          {
+            "type": "p",
+            "text": "The rectus femoris tendon can cause a fragment of anterior inferior iliac spine of the hip to avulse in what is known as an avulsion fracture. This is due to forceful contraction of the muscle that generates a force greater than that which holds the bone together. This is a well recognized, but unusual sports injury that can affect young athletes."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1653896",
+          "name": "anterior inferior iliac spine"
+        },
+        {
+          "wikidata": "Q6057216",
+          "name": "intertrochanteric line"
+        },
+        {
+          "wikidata": "Q66571867",
+          "name": "supra-acetabular groove"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q66533368",
+          "name": "base of patella"
+        },
+        {
+          "wikidata": "Q7850870",
+          "name": "tuberosity of the tibia"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792861",
+          "name": "extension of the knee joint"
+        },
+        {
+          "wikidata": "Q28792786",
+          "name": "flexion of the hip joint"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q66542230",
+          "name": "rectus femoris branch of femoral nerve"
+        }
+      ]
+    }
+  }
+}

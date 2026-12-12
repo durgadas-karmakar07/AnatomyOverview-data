@@ -1,0 +1,235 @@
+{
+  "version": 1,
+  "id": "Q1457751",
+  "name": "Cavernous sinus",
+  "structures": [
+    "cavernous-sinus-left",
+    "cavernous-sinus-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Cavernous sinus",
+      "url": "https://en.wikipedia.org/w/index.php?title=Cavernous_sinus&oldid=1387369576",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Cavernous_sinus&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387369576,
+      "revisionDate": "2026-11-23T17:28:32Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1457751",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1457751&oldid=2575093987",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575093987,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The cavernous sinus within the human head is one of the dural venous sinuses creating a cavity called the lateral sellar compartment bordered by the temporal bone of the skull and the sphenoid bone, lateral to the sella turcica."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The cavernous sinus is one of the dural venous sinuses of the head. It is a network of veins that sit in a cavity. It sits on both sides of the sphenoidal bone and pituitary gland, approximately 1 × 2 cm in size in an adult. The carotid siphon of the internal carotid artery, and cranial nerves III, IV, V (branches V1 and V2) and VI all pass through this blood filled space. Both sides of cavernous sinus are connected to each other via intercavernous sinuses. The cavernous sinus lies in between the inner and outer layers of dura mater."
+          },
+          {
+            "type": "h",
+            "text": "Nearby structures"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Above: optic tract, optic chiasma, internal carotid artery.",
+              "Inferiorly: foramen lacerum, and the junction of the body and greater wing of sphenoid bone.",
+              "Medially: pituitary gland (hypophysis cerebri), and sphenoidal air sinus.",
+              "Laterally: temporal lobe with uncus.",
+              "Anteriorly: superior orbital fissure, and the apex of the orbit.",
+              "Posteriorly: apex of petrous temporal bone."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Venous connections"
+          },
+          {
+            "type": "p",
+            "text": "The cavernous sinus receives blood from:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Superior and inferior ophthalmic veins",
+              "Sphenoparietal sinus",
+              "Superficial middle cerebral veins",
+              "Inferior cerebral veins"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Blood leaves the sinus via superior and inferior petrosal sinuses as well as via the emissary veins through the foramina of the skull (mostly through foramen ovale). There are also connections with the pterygoid plexus of veins via inferior ophthalmic vein, deep facial vein and emissary veins."
+          },
+          {
+            "type": "h",
+            "text": "Contents"
+          },
+          {
+            "type": "p",
+            "text": "Apart from the blood which passes through a venous sinus, several anatomical structures, including some cranial nerves and their branches, also pass through the sinus."
+          },
+          {
+            "type": "p",
+            "text": "Structures within the outer (lateral) wall of the compartment from superior to inferior:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Oculomotor nerve",
+              "Trochlear nerve",
+              "Ophthalmic and maxillary branches of the trigeminal nerve"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Structures passing through the midline (medial) wall:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Abducens nerve",
+              "Internal carotid artery accompanied by the internal carotid plexus"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "These nerves, with the exception of CN V2, pass through the cavernous sinus to enter the orbital apex through the superior orbital fissure. The maxillary nerve, division V2 of the trigeminal nerve travels through the lower portion of the sinus and exits via the foramen rotundum. The maxillary branch passes external to, but immediately adjacent to, the lateral wall of the sinus."
+          },
+          {
+            "type": "p",
+            "text": "The optic nerve lies just above and outside the cavernous sinus, superior and lateral to the pituitary gland on each side, and enters the orbital apex via the optic canal."
+          }
+        ]
+      }
+    },
+    "bloodSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Venous drainage",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "As a venous sinus, the cavernous sinus receives blood from the superior and inferior ophthalmic veins and from superficial cortical veins, and is connected to the basilar plexus of veins posteriorly. The cavernous sinus drains by two larger channels, the superior and inferior petrosal sinuses, ultimately into the internal jugular vein via the sigmoid sinus, also draining with emissary vein to pterygoid plexus."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "It is the only anatomic location in the body in which an artery travels completely through a venous structure. If the internal carotid artery ruptures within the cavernous sinus, an arteriovenous fistula is created (more specifically, a carotid-cavernous fistula). Lesions affecting the cavernous sinus may affect isolated nerves or all the nerves traversing through it."
+          },
+          {
+            "type": "p",
+            "text": "The pituitary gland lies between the two paired cavernous sinuses. An abnormally growing pituitary adenoma, sitting on the bony sella turcica, will expand in the direction of least resistance and eventually invade the cavernous sinus. Cavernous sinus syndrome may result from mass effect of these tumors and cause ophthalmoplegia (from compression of the oculomotor nerve, trochlear nerve, and abducens nerve), ophthalmic sensory loss (from compression of the ophthalmic nerve), and maxillary sensory loss (from compression of the maxillary nerve). A complete lesion of the cavernous sinus disrupts CN III, IV, and VI, causing total ophthalmoplegia, usually accompanied by a fixed, dilated pupil. Involvement of CN V (V1 and variable involvement of V2) causes sensory loss in these divisions of the trigeminal nerve. Horner's syndrome can also occur due to involvement of the carotid ocular sympathetics, but may be difficult to appreciate in the setting of a complete third nerve injury."
+          },
+          {
+            "type": "p",
+            "text": "Because of its connections with the facial vein via the superior ophthalmic vein, it is possible to get infections in the cavernous sinus from an external facial injury within the danger area of the face. In patients with thrombophlebitis of the facial vein, pieces of the clot may break off and enter the cavernous sinus, forming a cavernous sinus thrombosis. From there the infection may spread to the dural venous sinuses. Infections may also be introduced by facial lacerations and by bursting pimples in the areas drained by the facial vein."
+          },
+          {
+            "type": "p",
+            "text": "Potential causes of cavernous sinus syndrome include metastatic tumors, direct extension of nasopharyngeal tumours, meningioma, pituitary tumors or pituitary apoplexy, aneurysms of the intracavernous carotid artery, carotid-cavernous fistula, bacterial infection causing cavernous sinus thrombosis, aseptic cavernous sinus thrombosis, idiopathic granulomatous disease (Tolosa–Hunt syndrome), and fungal infections. Cavernous sinus syndrome is a medical emergency, requiring prompt medical attention, diagnosis, and treatment."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q6029401",
+          "name": "Inferior petrosal sinus",
+          "ids": [
+            "inferior-petrosal-sinus-left",
+            "inferior-petrosal-sinus-right"
+          ]
+        },
+        {
+          "wikidata": "Q7643664",
+          "name": "Superior petrosal sinus",
+          "ids": [
+            "superior-petrosal-sinus-left",
+            "superior-petrosal-sinus-right"
+          ]
+        }
+      ]
+    },
+    "branchOf": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q4867299",
+          "name": "Basilar venous plexus",
+          "ids": [
+            "basilar-venous-plexus"
+          ]
+        },
+        {
+          "wikidata": "Q5062148",
+          "name": "central retinal vein"
+        },
+        {
+          "wikidata": "Q6029380",
+          "name": "Inferior ophthalmic vein",
+          "ids": [
+            "inferior-ophthalmic-vein-left",
+            "inferior-ophthalmic-vein-right"
+          ]
+        },
+        {
+          "wikidata": "Q10369486",
+          "name": "intercavernous sinuses"
+        },
+        {
+          "wikidata": "Q7576658",
+          "name": "sphenoparietal sinus"
+        },
+        {
+          "wikidata": "Q5797584",
+          "name": "superior anastomotic vein"
+        },
+        {
+          "wikidata": "Q4117816",
+          "name": "Superior ophthalmic vein",
+          "ids": [
+            "superior-ophthalmic-vein-left",
+            "superior-ophthalmic-vein-right"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "id": "Q125276",
+  "name": "External carotid artery",
+  "structures": [
+    "external-carotid-artery-left",
+    "external-carotid-artery-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "External carotid artery",
+      "url": "https://en.wikipedia.org/w/index.php?title=External_carotid_artery&oldid=1390359238",
+      "authors": "https://en.wikipedia.org/w/index.php?title=External_carotid_artery&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1390359238,
+      "revisionDate": "2026-12-09T01:37:47Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q125276",
+      "url": "https://www.wikidata.org/w/index.php?title=Q125276&oldid=2577034259",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2577034259,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The external carotid artery is the major artery of the head and upper neck. It arises from the common carotid artery. It terminates by splitting into the superficial temporal and maxillary artery within the parotid gland."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Origin"
+          },
+          {
+            "type": "p",
+            "text": "The external carotid artery arises from the common carotid artery just inferior to the upper border of the thyroid cartilage."
+          },
+          {
+            "type": "p",
+            "text": "At its origin, this artery is closer to the skin and more medial than the internal carotid, and is situated within the carotid triangle."
+          },
+          {
+            "type": "h",
+            "text": "Course and fate"
+          },
+          {
+            "type": "p",
+            "text": "It curves to pass anterosuperiorly before inclining posterior-ward to reach the space posterior the neck of the mandible, where it divides into the superficial temporal and maxillary artery within the parotid gland."
+          },
+          {
+            "type": "p",
+            "text": "It rapidly diminishes in size as it travels up the neck, owing to the number and large size of its branches."
+          },
+          {
+            "type": "h",
+            "text": "Relations"
+          },
+          {
+            "type": "p",
+            "text": "At the origin, external carotid artery is more medial than internal carotid artery. When external carotid artery ascends the neck, it lies more lateral than internal carotid artery."
+          },
+          {
+            "type": "p",
+            "text": "The external carotid artery is covered by the skin, superficial fascia, platysma muscle, deep fascia, and anterior margin of the sternocleidomastoid; it is crossed by the hypoglossal nerve, by the lingual, ranine, common facial, and superior thyroid veins; and by the digastricus and stylohyoideus muscles; higher up it passes deeply into the substance of the parotid gland, where it lies deep to the facial nerve and the junction of the temporal and internal maxillary veins."
+          },
+          {
+            "type": "p",
+            "text": "Medial to it are the hyoid bone, the wall of the pharynx, the superior laryngeal nerve, and a portion of the parotid gland."
+          },
+          {
+            "type": "p",
+            "text": "Posterior to it, near its origin, is the superior laryngeal nerve; and higher up, it is separated from the internal carotid by the styloglossus and stylopharyngeus muscles, the glossopharyngeal nerve, the pharyngeal branch of the vagus, and part of the parotid gland."
+          },
+          {
+            "type": "h",
+            "text": "Branches"
+          },
+          {
+            "type": "p",
+            "text": "As the artery travels upwards, it gives the following branches:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "In the carotid triangle:",
+              "Superior thyroid artery, arising from its anterior aspect",
+              "Ascending pharyngeal artery - arising from medial, or deep, aspect",
+              "Lingual artery - arising from its anterior aspect",
+              "Facial artery - arise from its anterior aspect",
+              "Occipital artery - arising from its posterior aspect",
+              "Posterior auricular artery - arising from posterior aspect"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The external carotid artery terminates as two branches:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Maxillary artery",
+              "Superficial temporal artery"
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Anastomoses"
+          },
+          {
+            "type": "p",
+            "text": "The superior thyroid artery anastomoses with inferior thyroid artery, where the latter arises from thyrocervical trunk of the subclavian artery."
+          },
+          {
+            "type": "p",
+            "text": "Terminal branch of facial artery anastomose with ophthalmic artery of internal carotid artery."
+          },
+          {
+            "type": "p",
+            "text": "Posterior auricular artery anastomose with occipital artery, another branch of external carotid artery."
+          },
+          {
+            "type": "p",
+            "text": "One of the branches of superficial temporal artery anastomose with lacrimal and palpebral branches of ophthalmic artery."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In children, the external carotid artery is smaller than the internal carotid; but in the adult, the two vessels are of nearly equal size."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Diagnostics",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The condition and health of the external carotid arteries is usually evaluated using Doppler ultrasound, CT angiogram or phase contrast magnetic resonance imaging (PC-MRI). Typically, blood flow velocities in the external carotid artery are measured as peak systolic velocity (PSV) and end diastolic velocity (EDV)."
+          },
+          {
+            "type": "p",
+            "text": "PSV values greater than 200 cm/s are considered to be predictive of more than 50% of external carotid artery stenosis."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "branchOf": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q214275",
+          "name": "common carotid artery"
+        }
+      ]
+    }
+  }
+}

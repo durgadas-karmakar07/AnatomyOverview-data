@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "id": "Q1501677",
+  "name": "Pectineus muscle",
+  "structures": [
+    "pectineus-muscle-left",
+    "pectineus-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Pectineus muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Pectineus_muscle&oldid=1387720993",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Pectineus_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387720993,
+      "revisionDate": "2026-11-25T05:52:23Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1501677",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1501677&oldid=2575071539",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575071539,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The pectineus muscle (from the Latin word pecten, meaning comb) is a flat, quadrangular muscle, situated at the anterior (front) part of the upper and medial (inner) aspect of the thigh. The pectineus muscle is the most anterior adductor of the hip. The muscle's primary action is hip flexion; it also produces adduction and external rotation of the hip."
+          },
+          {
+            "type": "p",
+            "text": "It can be classified in the medial compartment of thigh (when the function is emphasized) or the anterior compartment of thigh (when the nerve supply is emphasized)."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The pectineus muscle arises from the pectineal line of the pubis and to a slight extent from the surface of bone in front of it, between the iliopectineal eminence and pubic tubercle, and from the fascia covering the anterior surface of the muscle; the fibers pass downward, backward, and lateral, to be inserted into the pectineal line of the femur which leads from the lesser trochanter to the linea aspera."
+          },
+          {
+            "type": "h",
+            "text": "Relations"
+          },
+          {
+            "type": "p",
+            "text": "The pectineus is in relation by its anterior surface with the pubic portion of the fascia lata, which separates it from the femoral artery and vein and internal saphenous vein, and lower down with the profunda femoris artery."
+          },
+          {
+            "type": "p",
+            "text": "By its posterior surface with the capsule of the hip joint, and with the obturator externus and adductor brevis, the obturator artery and vein being interposed."
+          },
+          {
+            "type": "p",
+            "text": "By its external border with the psoas major, the femoral artery resting upon the line of interval."
+          },
+          {
+            "type": "p",
+            "text": "By its internal border with the outer edge of the adductor longus."
+          },
+          {
+            "type": "p",
+            "text": "Obturator foramen is situated directly behind this muscle, which forms one of its coverings."
+          },
+          {
+            "type": "p",
+            "text": "It forms part of the floor of the femoral triangle."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The lumbar plexus is formed from the anterior rami of nerves L1 to L4 and some fibers from T12. With only five roots and two divisions, it is less complex than the brachial plexus and gives rise to a number of nerves including the femoral nerve and accessory obturator nerve. The pectineus muscle is considered a composite muscle as the innervation is by the femoral nerve (L2 and L3) and occasionally (20% of the population) a branch of the obturator nerve called the accessory obturator nerve. When it is present, the accessory obturator nerve innervates a portion of the pectineus muscle, entering the muscle on its dorsomedial aspect. The greater nerve to the muscle is the femoral nerve. Unlike the obturator accessory nerve, the femoral nerve is always present and provides the sole innervation for the pectineus muscle in over 90% of cases. The muscle is also innervated by the accessory obturator nerve in the 8.7% of cases in which the nerve occurs."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Its primary functions are contributing to hip flexion and hip adduction. Secondarily, it also internally rotates the thigh."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Injury",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In sports medicine the pectineus muscle forms part of the PLAC concept. The pectineus muscle can be injured in isolation, although rarely: more commonly the pectineus muscle is injured in association with adductor longus avulsions or injuries to the PLAC complex."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q7158842",
+          "name": "pubic tubercle"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q7158835",
+          "name": "pectineal line of femur"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792778",
+          "name": "adducting of the hip joint"
+        },
+        {
+          "wikidata": "Q28792786",
+          "name": "flexion of the hip joint"
+        },
+        {
+          "wikidata": "Q2190617",
+          "name": "internal rotation"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q4163340",
+          "name": "accessory obturator nerve"
+        },
+        {
+          "wikidata": "Q66535674",
+          "name": "pectineus branch of femoral nerve"
+        }
+      ]
+    }
+  }
+}

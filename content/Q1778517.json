@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "Q1778517",
+  "name": "Lobule of auricle",
+  "structures": [
+    "lobule-of-auricle-left",
+    "lobule-of-auricle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Earlobe",
+      "url": "https://en.wikipedia.org/w/index.php?title=Earlobe&oldid=1388027274",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Earlobe&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1388027274,
+      "revisionDate": "2026-11-26T10:42:10Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The human earlobe (lobulus auriculae), the lower portion of the outer ear, is composed of tough areolar and adipose connective tissues, lacking the firmness and elasticity of the rest of the auricle (the external structure of the ear). In some cases the lower lobe is connected to the side of the face. Since the earlobe does not contain cartilage it has a large blood supply and may help to warm the ears. However, earlobes are not generally considered to have any major biological function. The earlobe contains many nerve endings, and for some people is an erogenous zone."
+          },
+          {
+            "type": "p",
+            "text": "The zoologist Desmond Morris in his book The Naked Ape (1967) conjectured that the lobes developed as an additional erogenous zone to facilitate the extended sexuality necessary in the evolution of human monogamous pair bonding."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical issues",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Earlobes are normally smooth, but occasionally exhibit creases. Creased earlobes are sometimes associated with genetic disorders in children, including Beckwith-Wiedemann syndrome. In some early studies, earlobe creases were thought to be associated with an increased risk of heart attack and coronary heart disease. But more recent studies have concluded that, since earlobes become more creased with age, and older people are more likely to have heart disease than younger people, age rather than intrinsic factors may account for the findings linking heart attack to earlobe creases. The earlobe crease is also called Frank's Sign."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

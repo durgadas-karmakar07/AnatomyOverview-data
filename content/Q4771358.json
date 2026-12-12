@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "id": "Q4771358",
+  "name": "Anterior interventricular artery",
+  "structures": [
+    "anterior-interventricular-artery"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Left anterior descending artery",
+      "url": "https://en.wikipedia.org/w/index.php?title=Left_anterior_descending_artery&oldid=1387368428",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Left_anterior_descending_artery&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387368428,
+      "revisionDate": "2026-11-23T17:21:39Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q4771358",
+      "url": "https://www.wikidata.org/w/index.php?title=Q4771358&oldid=2544936320",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2544936320,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The left anterior descending artery (LAD), also called the anterior interventricular artery (IVA, or anterior interventricular branch of the left coronary artery) is a branch of the left coronary artery. It supplies the anterior portion of the left ventricle. It provides about half of the arterial supply to the left ventricle and is thus considered the most important vessel supplying the left ventricle. Blockage of the proximal LAD is often dubbed the \"widow-maker\" infarction due to its poor prognosis."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Anatomy",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Course"
+          },
+          {
+            "type": "p",
+            "text": "The LAD arises from the left main coronary artery just beyond the pulmonary artery. It advances to the anterior interventricular sulcus, along which it descends to the notch of cardiac apex. A common variant of the LAD, the \"wraparound LAD\", wraps around the apex and terminates on the posterior wall."
+          },
+          {
+            "type": "p",
+            "text": "Although rare, multiple anomalous courses of the LAD have been described. These include the origin of the artery from the right aortic sinus."
+          },
+          {
+            "type": "h",
+            "text": "Branches"
+          },
+          {
+            "type": "p",
+            "text": "The LAD gives off two types of branches: diagonal branches and septal perforators."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Septal perforators originate from the LAD, normal to the surface of the heart, perforating and supplying the anterior 2/3 of the interventricular septum.",
+              "Diagonals run along the surface of the heart and supply the lateral wall of the left ventricle and the anterolateral papillary muscle."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Segments"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Proximal: from LAD origin to, and including, the origin of the first septal branch (according to some definitions, to the first diagonal, or to whichever comes first).",
+              "Middle: from proximal segment to halfway of remaining distance to apex. A more technical definition is from the proximal segment to the point where the LAD forms an angle, as seen from a right anterior oblique view on angiography, which is often close to the origin of the second diagonal branch.",
+              "Distal: from middle segment to apex, or in some cases beyond."
+            ]
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The artery supplies the anterior region of the left ventricle, including: the anterolateral myocardium, apex, anterior interventricular septum, and anterolateral papillary muscle. The LAD typically supplies 45–55% of the left ventricle and is therefore considered the most critical vessel in terms of myocardial blood supply."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Disease",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pathologies associated with the LAD include atherosclerosis, which can lead to plaque rupture, artery occlusion and subsequent myocardial infarction (MI). The \"widowmaker\" heart attack is an MI in which the proximal LAD becomes occluded. This type of occlusion is severe given the large territory of myocardium supplied by the LAD, especially in patients with anomalous or wraparound LADs."
+          },
+          {
+            "type": "p",
+            "text": "LAD occlusion is best diagnosed by 12-lead electrocardiogram (ECG)."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q4771356",
+          "name": "anterior interventricular sulcus"
+        }
+      ]
+    },
+    "branchOf": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q744391",
+          "name": "Left coronary artery",
+          "ids": [
+            "left-coronary-artery"
+          ]
+        }
+      ]
+    }
+  }
+}

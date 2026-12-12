@@ -1,0 +1,223 @@
+{
+  "version": 1,
+  "id": "Q1126170",
+  "name": "Gluteus medius muscle",
+  "structures": [
+    "gluteus-medius-muscle-left",
+    "gluteus-medius-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Gluteus medius",
+      "url": "https://en.wikipedia.org/w/index.php?title=Gluteus_medius&oldid=1380890721",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Gluteus_medius&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1380890721,
+      "revisionDate": "2026-10-18T15:38:15Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Gluteus medius",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Gluteus_medius&oldid=10429766",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Gluteus_medius&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10429766,
+      "revisionDate": "2025-07-31T18:51:39Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1126170",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1126170&oldid=2575071290",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575071290,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The gluteus medius (or musculus glutaeus medius), one of the three gluteal muscles, is a broad, thick, radiating muscle. It is situated on the outer surface of the pelvis."
+          },
+          {
+            "type": "p",
+            "text": "Its posterior third is covered by the gluteus maximus, its anterior two-thirds by the gluteal aponeurosis, which separates it from the superficial fascia and integument."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The gluteus medius is a broad muscle. It is one of the three gluteal muscles."
+          },
+          {
+            "type": "p",
+            "text": "The gluteus medius muscle begins, or \"originates,\" on the outer surface of the ilium between the anterior gluteal line below and the posterior gluteal line above. It also comes from the gluteal aponeurosis, a fascia covering its outer surface."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The gluteus medius muscle starts, or \"originates\", on the outer surface of the ilium between the iliac crest and the posterior gluteal line above, and the anterior gluteal line below; the gluteus medius also originates from its own fascia, the gluteal aponeurosis, that covers its outer surface."
+          },
+          {
+            "type": "p",
+            "text": "The fibers of the muscle converge into a strong flattened tendon that inserts on the lateral surface of the greater trochanter. More specifically, the muscle's tendon inserts into an oblique ridge that runs downward and forward on the lateral surface of the greater trochanter. Before the insertion the fibers cross from anterior to posterior and vice versa."
+          },
+          {
+            "type": "h",
+            "text": "Relations"
+          },
+          {
+            "type": "p",
+            "text": "A bursa, the Bursa trochanterica m. glutaei medii, separates the tendon of the muscle from the surface of the trochanter over which it glides. The deep surface of the gluteus medius is in relation to the gluteus minimus."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variations",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The posterior border may be more or less closely united to the piriformis, or some of the fibers end on its tendon."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "The anterior part acting alone helps to flex and internally rotate the hip.",
+              "The posterior part acting alone helps to extend and externally rotate the hip.",
+              "The anterior and posterior parts working together abduct the hip and stabilize the pelvis in the coronal plane.",
+              "Most of the muscle inserts behind the centre of rotation of the hip. However, its function changes in different positions of the femur. For example: If the leg is flexed, the whole muscle will flex."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The posterior fibres of gluteus medius contract to produce hip extension, lateral rotation and abduction. During gait, the posterior fibres help to decelerate internal rotation of the femur at the end of swing phase."
+          },
+          {
+            "type": "p",
+            "text": "Together with the gluteus minimus and other short pelvi-trochanteric muscles it centers and stabilises the hip. Thus, its preservation and the accurate anatomical reconstruction of the femoral offset and anteversion is of quintessential importance for the result of surgical hip replacement."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Dysfunction of the gluteus medius or the superior gluteal nerve can potentially be indicated by a positive Trendelenburg's sign."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q4771403",
+          "name": "anterior superior iliac spine"
+        },
+        {
+          "wikidata": "Q66572503",
+          "name": "gluteal surface of ilium"
+        },
+        {
+          "wikidata": "Q3774464",
+          "name": "iliac crest"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q5600920",
+          "name": "greater trochanter"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792773",
+          "name": "abducting of the hip joint"
+        },
+        {
+          "wikidata": "Q2190617",
+          "name": "internal rotation"
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q707218",
+          "name": "Superior gluteal artery",
+          "ids": [
+            "superior-gluteal-artery-left",
+            "superior-gluteal-artery-right"
+          ]
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1761014",
+          "name": "Superior gluteal nerve",
+          "ids": [
+            "superior-gluteal-nerve-left",
+            "superior-gluteal-nerve-right"
+          ]
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q29072956",
+          "name": "trochanteric bursa of gluteus medius"
+        }
+      ]
+    }
+  }
+}

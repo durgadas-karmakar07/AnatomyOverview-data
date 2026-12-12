@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "id": "Q599406",
+  "name": "Temporalis muscle",
+  "structures": [
+    "temporalis-muscle-left",
+    "temporalis-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Temporalis muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Temporalis_muscle&oldid=1380879793",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Temporalis_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1380879793,
+      "revisionDate": "2026-10-18T14:23:25Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q599406",
+      "url": "https://www.wikidata.org/w/index.php?title=Q599406&oldid=2575073813",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575073813,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In anatomy, the temporalis muscle, also known as the temporal muscle, is one of the muscles of mastication (chewing). It is a broad, fan-shaped convergent muscle on each side of the head that fills the temporal fossa, superior to the zygomatic arch so it covers much of the temporal bone. Temporal refers to the head's temples."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In humans, the temporalis muscle arises from the temporal fossa and the deep part of temporal fascia. This is a very broad area of attachment. It passes medial to the zygomatic arch. It forms a tendon which inserts onto the coronoid process of the mandible, with its insertion extending into the retromolar fossa posterior to the most distal mandibular molar. In other mammals, the muscle usually spans the dorsal part of the skull all the way up to the medial line. There, it may be attached to a sagittal crest, as can be seen in early hominins such as Paranthropus aethiopicus."
+          },
+          {
+            "type": "p",
+            "text": "The temporalis muscle is covered by the temporal fascia, also known as the temporal aponeurosis. This fascia is commonly used in tympanoplasty, or surgical reconstruction of the eardrum."
+          },
+          {
+            "type": "p",
+            "text": "The temporalis muscle is accessible on the temples, and can be seen and felt contracting while the jaw is clenching and unclenching."
+          }
+        ]
+      }
+    },
+    "bloodSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Blood supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The muscle receives its blood supply from the deep temporal arteries which anastomose with the middle temporal artery."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "As with the other muscles of mastication, control of the temporal muscle comes from the third (mandibular) branch of the trigeminal nerve. Specifically, the muscle is supplied by the deep temporal nerves. At least 6 smaller branches recruit muscle fibres the most when each has the maximal leverage."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The temporalis muscle is derived from the first pharyngeal arch in development."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The temporalis muscle has a complex structure. Sarcomeres are a consistent length, but larger muscle fibres vary in length in the muscle and between people."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The temporalis muscle is a powerful muscle of the temporomandibular joint. The temporalis muscle can be divided into two functional parts; anterior and posterior. The anterior portion runs vertically and its contraction results in elevation of the mandible (closing the mouth). The posterior portion has fibers which run horizontally and contraction of this portion results in retrusion of the mandible. The middle portion which fibers run in an oblique direction towards inferior and anterior are used for both elevation and retraction of the mandible and in a unilateral contraction provoke lateral movement of the mandible. Motor units are recruited the most when they have the maximal leverage, maximising contractile strength."
+          },
+          {
+            "type": "p",
+            "text": "When lower dentures are fitted, they should not extend into the retromolar fossa to prevent trauma of the mucosa due to the contraction of the temporalis muscle."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The temporalis muscle is likely to be involved in jaw pain and headaches. Bruxism, the habitual grinding of teeth typically while sleeping, and clenching of the jaw while stressed can lead to overwork of the temporalis muscle and results in pain."
+          },
+          {
+            "type": "h",
+            "text": "Seizure"
+          },
+          {
+            "type": "p",
+            "text": "A myotendinous rupture of the temporalis muscle can occur during a seizure due to extreme clenching of the jaw. During a seizure, the contralateral temporalis muscle can enter spastic paralysis, this clenching in extreme cases can lead to a rupture specifically on the myotendinous insertion at the coronoid process of the mandible."
+          },
+          {
+            "type": "h",
+            "text": "Surgery"
+          },
+          {
+            "type": "p",
+            "text": "The temporalis muscle may be used in reconstructive surgery of the mouth."
+          },
+          {
+            "type": "p",
+            "text": "During pterional craniotomy, incisions are often chosen based on the ease of reattaching the temporalis muscle after the bone fragment is replaced."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q264834",
+          "name": "deep temporal arteries"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q189763",
+          "name": "Trigeminal nerve (V)",
+          "ids": [
+            "trigeminal-nerve-v-left",
+            "trigeminal-nerve-v-right"
+          ]
+        }
+      ]
+    }
+  }
+}

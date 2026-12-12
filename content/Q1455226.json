@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "Q1455226",
+  "name": "Corpus cavernosum of penis",
+  "structures": [
+    "corpus-cavernosum-of-penis"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Corpus cavernosum penis",
+      "url": "https://en.wikipedia.org/w/index.php?title=Corpus_cavernosum_penis&oldid=1380890567",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Corpus_cavernosum_penis&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1380890567,
+      "revisionDate": "2026-10-18T15:36:55Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Corpus cavernosum penis",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Corpus_cavernosum_penis&oldid=10399899",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Corpus_cavernosum_penis&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10399899,
+      "revisionDate": "2025-07-17T16:55:59Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A corpus cavernosum penis (singular) (from Latin, characterised by cavities, or hollows, of the penis, pl.: corpora cavernosa penium) is one of a pair of sponge-like regions of erectile tissue, which contain most of the blood in the penis during an erection in several species of mammals."
+          },
+          {
+            "type": "p",
+            "text": "It is homologous to the corpus cavernosum clitoridis in the female."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A corpus cavernosum penis (singular) (from Latin, characterised by \"cavities/ hollows\" of the penis, pl.: corpora cavernosa) is one of two sponge-like sections of tissue in the male penis. They contain most of the blood during an erection in the penis of several animals during an erection. The term literally means \"cave-like body\""
+          },
+          {
+            "type": "p",
+            "text": "It is homologous to the corpus cavernosum clitoridis in the female."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The corpora cavernosa are two expandable erectile tissues along the length of the penis, which fill with blood during penile erection. The two corpora cavernosa lie along the penile shaft, from the pubic bones to the head of the penis, where they join. These formations are made of a sponge-like tissue containing trabeculae, irregular blood-filled spaces lined by endothelium and separated by septum of the penis."
+          },
+          {
+            "type": "p",
+            "text": "The male anatomy has no vestibular bulbs, but instead a corpus spongiosum, a smaller region of erectile tissue along the bottom of the penis, which contains the urethra and forms the glans penis."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Physiology",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In some circumstances, release of nitric oxide precedes relaxation of muscles in the corpora cavernosa (a key passage for the induction of penile erection) and corpus spongiosum, in a process similar to female arousal. The spongy tissue fills with blood, from arteries down the length of the penis. While some blood enters the root; the remainder engorges the corpora cavernosa, which expand to hold 90% of the blood involved in an erection, increasing both in length and in diameter. The function of the corpus spongiosum is to prevent compression of the urethra during erection."
+          },
+          {
+            "type": "p",
+            "text": "Blood can leave the erectile tissue only through a drainage system of veins around the outside wall of the corpus cavernosum. The expanding spongy tissue presses against a surrounding dense tissue (tunica albuginea) constricting these veins, preventing blood from leaving. The penis becomes rigid as a result. The glans penis, the expanded cap of the corpus spongiosum, remains more malleable during erection because its tunica albuginea is much thinner than elsewhere in the penis."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "basic": {
+        "source": "simplewiki",
+        "heading": "Medical procedures",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "To reverse an erection that has gone on too long (such as when using viagra, the corpus cavernosum can be used to lower the penis by drawing blood out from it. This is done with a needle. If it fails to lower the penis, then sterile saline water is sometimes injected into the penis on one side with a needle on the other, which takes the water back out."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "id": "Q6578319",
+  "name": "Lateral malleolus",
+  "structures": [
+    "lateral-malleolus-left",
+    "lateral-malleolus-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Malleolus",
+      "url": "https://en.wikipedia.org/w/index.php?title=Malleolus&oldid=1292276914",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Malleolus&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1292276914,
+      "revisionDate": "2025-05-26T04:02:24Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q6578319",
+      "url": "https://www.wikidata.org/w/index.php?title=Q6578319&oldid=2574512745",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574512745,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A malleolus is the bony prominence on each side of the human ankle."
+          },
+          {
+            "type": "p",
+            "text": "Each leg is supported by two bones, the tibia on the inner side (medial) of the leg and the fibula on the outer side (lateral) of the leg. The medial malleolus is the prominence on the inner side of the ankle, formed by the lower end of the tibia. The lateral malleolus is the prominence on the outer side of the ankle, formed by the lower end of the fibula."
+          },
+          {
+            "type": "p",
+            "text": "The word malleolus, plural malleoli, comes from Latin and means \"small hammer\". (It is cognate with mallet.)"
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Fracture"
+          },
+          {
+            "type": "p",
+            "text": "A bimalleolar fracture is a fracture of the ankle that involves the lateral malleolus and the medial malleolus. Studies have shown that bimalleolar fractures are more common in women, people over 60 years of age, and patients with existing comorbidities."
+          },
+          {
+            "type": "p",
+            "text": "A trimalleolar fracture is a fracture of the ankle that involves the lateral malleolus, the medial malleolus, and the distal posterior aspect of the tibia, which can be termed the posterior malleolus. The trauma is sometimes accompanied by ligament damage and dislocation."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q3829591",
+          "name": "Anterior talofibular ligament",
+          "ids": [
+            "anterior-talofibular-ligament-left",
+            "anterior-talofibular-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q5018678",
+          "name": "Calcaneofibular ligament",
+          "ids": [
+            "calcaneofibular-ligament-left",
+            "calcaneofibular-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q66535483",
+          "name": "Subcutaneous bursa of lateral malleolus",
+          "ids": [
+            "subcutaneous-bursa-of-lateral-malleolus-left",
+            "subcutaneous-bursa-of-lateral-malleolus-right"
+          ]
+        },
+        {
+          "wikidata": "Q66540451",
+          "name": "Superior fibular retinaculum",
+          "ids": [
+            "superior-fibular-retinaculum-left",
+            "superior-fibular-retinaculum-right"
+          ]
+        }
+      ]
+    }
+  }
+}

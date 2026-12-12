@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "id": "Q9377",
+  "name": "Kidney",
+  "structures": [
+    "kidney-left",
+    "kidney-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Kidney (vertebrates)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Kidney_(vertebrates)&oldid=1389288840",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Kidney_(vertebrates)&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1389288840,
+      "revisionDate": "2026-12-02T21:47:56Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Kidney",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Kidney&oldid=10928610",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Kidney&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10928610,
+      "revisionDate": "2026-07-20T19:11:31Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The kidneys are a pair of organs of the excretory system in vertebrates, which maintain the balance of water and electrolytes in the body (osmoregulation), filter the blood, remove metabolic waste products, and, in many vertebrates, also produce hormones (in particular, renin) and maintain blood pressure. In healthy vertebrates, the kidneys maintain homeostasis of extracellular fluid in the body. When the blood is being filtered, the kidneys form urine, which consists of water and excess or unnecessary substances. The urine is then excreted from the body through other organs, which in vertebrates, depending on the species, may include the ureter, urinary bladder, cloaca, and urethra."
+          },
+          {
+            "type": "p",
+            "text": "All vertebrates have kidneys. The kidneys are the main organ that allows species to adapt to different environments, including fresh and salt water, terrestrial life and desert climate. Depending on the environment in which animals have evolved, the functions and structure of the kidneys may differ. Also, between classes of animals, the kidneys differ in shape and anatomical location. In mammals, they are usually bean-shaped. Evolutionarily, the kidneys first appeared in fish as a result of the independent evolution of the renal glomeruli and tubules, which eventually united into a single functional unit. In some invertebrates, the nephridia are analogous to the kidneys but nephridia are not kidneys. The metanephridia, together with the vascular filtration site and coelom, are functionally identical to the ancestral primitive kidneys of vertebrates."
+          },
+          {
+            "type": "p",
+            "text": "The main structural and functional element of the kidney is the nephron. Between animals, the kidneys can differ in the number of nephrons and in their organisation. According to the complexity of the organisation of the nephron, the kidneys are divided into pronephros, mesonephros and metanephros. The nephron by itself is similar to pronephros as a whole organ. The simplest nephrons are found in the pronephros, which is the final functional organ in primitive fish. The nephrons of the mesonephros, the functional organ in most anamniotes called opisthonephros, are slightly more complex than those of the pronephros. The main difference between the pronephros and the mesonephros is that the pronephros consists of non-integrated nephrons with external glomeruli. The most complex nephrons are found in the metanephros of birds and mammals. The kidneys of birds and mammals have nephrons with loop of Henle."
+          },
+          {
+            "type": "p",
+            "text": "All three types of kidneys are developed from the intermediate mesoderm of the embryo. It is believed that the development of embryonic kidneys reflects the evolution of vertebrate kidneys from an early primitive kidney, the archinephros. In some vertebrate species, the pronephros and mesonephros are functional organs, while in others they are only intermediate stages in the development of the final kidney, and each next kidney replaces the previous one. The pronephros is a functioning kidney of the embryo in bony fish and amphibian larvae, but in mammals it is most often considered rudimentary and not functional. In some lungfish and bony fishes, the pronephros can remain functional in adults, including often simultaneously with the mesonephros. The mesonephros is the final kidney in amphibians and most fish."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The kidneys are two bean-shaped organs located in the abdomen of vertebrates such as humans. They regulate (control) the amount of water and salts in the blood. They make urine so that waste can be removed from the body."
+          },
+          {
+            "type": "p",
+            "text": "The adjective which is used for kidneys and latin name is is renal. For example, renal failure is when the kidneys do not work properly."
+          },
+          {
+            "type": "p",
+            "text": "The prefix nephro- is also used in words to mean \"kidneys\". For example, a nephrologist is a specialist who studies kidneys."
+          }
+        ]
+      }
+    },
+    "function": {
+      "basic": {
+        "source": "simplewiki",
+        "heading": "Hormones",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The kidney makes hormones. The two most important ones that it makes are erythropoetin and renin."
+          },
+          {
+            "type": "p",
+            "text": "Erythropoietin is made by the kidneys if there is less oxygen in the kidney. Erythropoietin signals the bone marrow to make more red blood cells. This makes it so more oxygen carried around the body in the blood."
+          },
+          {
+            "type": "p",
+            "text": "Renin is made by the kidney if there is low blood pressure, low blood volume (hypovolemia), low amounts of salts in the blood. Renin makes the blood vessels smaller and tells the adrenal gland to make aldosterone (which tells the kidneys to save salts). It also makes a person feel thirsty. All of this makes the blood pressure go up."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

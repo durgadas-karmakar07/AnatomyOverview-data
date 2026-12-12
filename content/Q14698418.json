@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "id": "Q14698418",
+  "name": "Metacarpophalangeal joints",
+  "structures": [
+    "metacarpophalangeal-joints"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Metacarpophalangeal joint",
+      "url": "https://en.wikipedia.org/w/index.php?title=Metacarpophalangeal_joint&oldid=1368830188",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Metacarpophalangeal_joint&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1368830188,
+      "revisionDate": "2026-08-11T09:43:38Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Metacarpophalangeal joint",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Metacarpophalangeal_joint&oldid=6209916",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Metacarpophalangeal_joint&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 6209916,
+      "revisionDate": "2018-08-01T12:53:23Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q14698418",
+      "url": "https://www.wikidata.org/w/index.php?title=Q14698418&oldid=2575093799",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575093799,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The metacarpophalangeal joints (MCP) are the joints in the knuckles of the hands that are situated between the metacarpal (palm) bones and the proximal phalanges (first bone of each finger). These joints are of the condyloid kind, formed by the reception of the rounded heads of the metacarpal bones into shallow cavities on the proximal ends (nearest the palm) of the proximal phalanges. Because they are condyloid, they allow joint movements of flexion (hand closing), extension (hand opening), abduction (spreading the fingers), adduction (squeezing together of the fingers) and circumduction (see anatomical terms of motion) at the joint."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The metacarpophalangeal joints (MCP) are between the bones in the hand at the palm called metacarpals, and the first finger bones called proximal phalanges."
+          },
+          {
+            "type": "p",
+            "text": "The palm bones have rounded ends, and the finger bone ends are shaped like caves. This helps the two bones fit together like a puzzle."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Ligaments"
+          },
+          {
+            "type": "p",
+            "text": "Each joint has:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "palmar ligaments of metacarpophalangeal articulations",
+              "collateral ligaments of metacarpophalangeal articulations"
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Dorsal surfaces"
+          },
+          {
+            "type": "p",
+            "text": "The dorsal surfaces of these joints are covered by the expansions of the Extensor tendons, together with some loose areolar tissue which connects the deep surfaces of the tendons to the bones."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The movements which occur in these joints are flexion, extension, adduction, abduction, and circumduction; the movements of abduction and adduction are very limited, and cannot be performed while the fingers form a fist."
+          },
+          {
+            "type": "p",
+            "text": "The muscles of flexion and extension are as follows:"
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Arthritis of the MCP is a distinguishing feature of rheumatoid arthritis, as opposed to the distal interphalangeal joint in osteoarthritis."
+          },
+          {
+            "type": "h",
+            "text": "Other animals"
+          },
+          {
+            "type": "p",
+            "text": "In many quadrupeds, particularly horses and other larger animals, the metacarpophalangeal joint is referred to as the \"fetlock\". This term is translated literally as \"foot-lock\". In fact, although the term fetlock does not specifically apply to other species' metacarpophalangeal joints (for instance, humans), the \"second\" or \"mid-finger\" knuckle of the human hand does anatomically correspond to the fetlock on larger quadrupeds. For lack of a better term, the shortened name may seem more practical."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q237229",
+          "name": "metacarpal bones"
+        },
+        {
+          "wikidata": "Q3323810",
+          "name": "proximal phalanx"
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q237229",
+          "name": "metacarpal bones"
+        },
+        {
+          "wikidata": "Q3323810",
+          "name": "proximal phalanx"
+        }
+      ]
+    }
+  }
+}

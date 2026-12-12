@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "id": "Q2941792",
+  "name": "Interphalangeal joints of hand",
+  "structures": [
+    "interphalangeal-joints-of-hand"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Interphalangeal joints of the hand",
+      "url": "https://en.wikipedia.org/w/index.php?title=Interphalangeal_joints_of_the_hand&oldid=1356085936",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Interphalangeal_joints_of_the_hand&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1356085936,
+      "revisionDate": "2026-05-25T17:21:09Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q2941792",
+      "url": "https://www.wikidata.org/w/index.php?title=Q2941792&oldid=2575107024",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575107024,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The interphalangeal joints of the hand are the hinge joints between the phalanges of the fingers that provide flexion towards the palm of the hand."
+          },
+          {
+            "type": "p",
+            "text": "There are two sets in each finger (except in the thumb, which has only one joint):"
+          },
+          {
+            "type": "list",
+            "items": [
+              "\"proximal interphalangeal joints\" (PIJ or PIP), those between the first (also called proximal) and second (intermediate) phalanges",
+              "\"distal interphalangeal joints\" (DIJ or DIP), those between the second (intermediate) and third (distal) phalanges"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Anatomically, the proximal and distal interphalangeal joints are very similar. There are some minor differences in how the palmar plates are attached proximally and in the segmentation of the flexor tendon sheath, but the major differences are the smaller dimension and reduced mobility of the distal joint."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Movements",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The only movements permitted in the interphalangeal joints are flexion and extension."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Flexion is more extensive, about 100°, in the PIP joints and slightly more restricted, about 80°, in the DIP joints.",
+              "Extension is limited by the volar and collateral ligaments."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The muscles generating these movements are:"
+          },
+          {
+            "type": "p",
+            "text": "The relative length of the digit varies during motion of the IP joints. The length of the palmar aspect decreases during flexion while the dorsal aspect increases by about 24 mm. The useful range of motion of the PIP joint is 30–70°, increasing from the index finger to the little finger. During maximum flexion the base of the middle phalanx is firmly pressed into the retrocondylar recess of the proximal phalanx, which provides maximum stability to the joint. The stability of the PIP joint is dependent of the tendons passing around it."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Rheumatoid arthritis generally spares the distal interphalangeal joints. Therefore, arthritis of the distal interphalangeal joints strongly suggests the presence of osteoarthritis or psoriatic arthritis."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q468140",
+          "name": "phalanx of finger"
+        }
+      ]
+    }
+  }
+}

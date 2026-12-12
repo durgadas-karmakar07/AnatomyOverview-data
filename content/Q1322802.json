@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "id": "Q1322802",
+  "name": "Dural venous sinuses",
+  "structures": [
+    "dural-venous-sinuses"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Dural venous sinuses",
+      "url": "https://en.wikipedia.org/w/index.php?title=Dural_venous_sinuses&oldid=1379905919",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Dural_venous_sinuses&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1379905919,
+      "revisionDate": "2026-10-12T15:58:21Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1322802",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1322802&oldid=2478574620",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2478574620,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The dural venous sinuses (also called dural sinuses, cerebral sinuses, or cranial sinuses) are venous sinuses (channels) found between the periosteal and meningeal layers of dura mater in the brain. They receive blood from the cerebral veins, and cerebrospinal fluid (CSF) from the subarachnoid space via arachnoid granulations. They mainly empty into the internal jugular vein. Cranial venous sinuses communicate with veins outside the skull through emissary veins. These communications help to keep the pressure of blood in the sinuses constant."
+          },
+          {
+            "type": "p",
+            "text": "The major dural venous sinuses included the superior sagittal sinus, inferior sagittal sinus, transverse sinus, straight sinus, sigmoid sinus and cavernous sinus. These sinuses play a crucial role in cerebral venous drainage. A dural venous sinus, in human anatomy, is any of the channels of a branching complex sinus network that lies between layers of the dura mater, the outermost covering of the brain, and functions to collect oxygen-depleted blood. Unlike veins, these sinuses possess no muscular coat."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The walls of the dural venous sinuses are composed of dura mater lined with endothelium, a specialized layer of flattened cells found in blood and lymph vessels. They differ from other blood vessels in that they lack a full set of vessel layers (e.g. tunica media) characteristic of arteries and veins. They also lack valves (in veins; with exception of materno-fetal blood circulation i.e. placental artery and pulmonary arteries both of which carry deoxygenated blood)."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical relevance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The sinuses can be injured by trauma in which damage to the dura mater, may result in blood clot formation (thrombosis) within the dural sinuses. Other common causes of dural sinus thrombosis include tracking of infection through the ophthalmic vein in orbital cellulitis. While rare, dural sinus thrombosis may lead to hemorrhagic infarction or cerebral edema with serious consequences including epilepsy, neurological deficits, or death."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q540598",
+          "name": "Internal jugular vein",
+          "ids": [
+            "internal-jugular-vein-left",
+            "internal-jugular-vein-right"
+          ]
+        }
+      ]
+    }
+  }
+}

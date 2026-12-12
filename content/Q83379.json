@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "id": "Q83379",
+  "name": "Triceps brachii muscle",
+  "structures": [
+    "triceps-brachii-muscle"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Triceps",
+      "url": "https://en.wikipedia.org/w/index.php?title=Triceps&oldid=1380879033",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Triceps&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1380879033,
+      "revisionDate": "2026-10-18T14:18:15Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Triceps brachii muscle",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Triceps_brachii_muscle&oldid=10796533",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Triceps_brachii_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10796533,
+      "revisionDate": "2026-03-26T23:35:53Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q83379",
+      "url": "https://www.wikidata.org/w/index.php?title=Q83379&oldid=2575122752",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575122752,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The triceps, or triceps brachii (Latin for \"three-headed muscle of the arm\"), is a large muscle on the back of the upper limb of many vertebrates. It consists of three parts: the medial, lateral, and long head. All three heads cross the elbow joint. However, the long head also crosses the shoulder joint. The triceps muscle contracts when the elbow is straightened and expands when the elbow is bent. The long head gets a further contraction when the arm is behind the torso due to how it crosses the shoulder joint. It is the muscle principally responsible for extension of the elbow joint (straightening of the arm)."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The triceps brachii muscle is a muscle on the back of the upper arm. There are three parts that each come from different places at the top of the arm and join together at the elbow. It straightens the arm. The name is Latin for \"three-headed muscle in the arm\"."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "The long head arises from the infraglenoid tubercle of the scapula. It extends distally anterior to the teres minor and posterior to the teres major."
+            ]
+          },
+          {
+            "type": "list",
+            "items": [
+              "The medial head arises proximally in the humerus, just inferior to the groove of the radial nerve; from the dorsal (back) surface of the humerus; from the medial intermuscular septum; and its distal part also arises from the lateral intermuscular septum. The medial head is mostly covered by the lateral and long heads and is only visible distally on the humerus."
+            ]
+          },
+          {
+            "type": "list",
+            "items": [
+              "The lateral head arises from the dorsal surface of the humerus, lateral and proximal to the groove of the radial nerve, from the greater tubercle down to the region of the lateral intermuscular septum."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Each of the three fascicles has its own motorneuron subnucleus in the motor column in the spinal cord. The medial head is formed predominantly by small type I fibers and motor units, the lateral head of large type IIb fibers and motor units, and the long head of a mixture of fiber types and motor units. It has been suggested that each fascicle \"may be considered an independent muscle with specific functional roles.\""
+          },
+          {
+            "type": "p",
+            "text": "The fibers converge to a single tendon to insert onto the olecranon process of the ulna (though some research indicates that there may be more than one tendon) and to the posterior wall of the capsule of the elbow joint where bursae (cushion sacks) are often found. Parts of the common tendon radiate into the fascia of the forearm and can almost cover the anconeus muscle."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The triceps brachii has three heads. They are: the long head, medial (inside) head, and the lateral (outside) head.The long head comes from the shoulderblade. It goes down the arm between teres minor muscle and teres major muscle."
+          },
+          {
+            "type": "p",
+            "text": "The medial head and lateral heads comes from the humerus (upper arm bone)."
+          },
+          {
+            "type": "p",
+            "text": "The medial head is mostly made of small, slow muscle fibers and motor units. The lateral head is mostly made of large, fast fibers and motor units. The long head is made of a mixture of fiber types and motor units. Some scientists think that each of the three parts can be thought of as separate muscles."
+          },
+          {
+            "type": "p",
+            "text": "The fibers join to a single tendon to attach to the ulna bone. Some research found that there might be more than one tendon."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "All three heads of the triceps brachii are classically believed to be innervated by the radial nerve. However, more recent studies observed that in around 14% of individuals, the long head of the triceps brachii was innervated by the axillary nerve, and in 3% it received dual innervation from both the radial nerve and axillary nerve."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Scientists used to think that all three heads of the triceps brachii got nerve signals from the radial nerve. However, a study found that, in 20 cadaveric (dead) bodies and 15 live people, the long head actually got nerve signals from part of the axillary nerve in every case."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A tendinous arch is frequently the origin of the long head and the tendon of latissimus dorsi. In rare cases, the long head can originate from the lateral margin of the scapula and from the capsule of the shoulder joint."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The triceps is an extensor muscle of the elbow joint and an antagonist of the biceps and brachialis muscles. It can also fixate the elbow joint when the forearm and hand are used for fine movements, e.g., when writing. It has been suggested that the long head fascicle is employed when sustained force generation is demanded, or when there is a need for a synergistic control of the shoulder and elbow or both. The lateral head is used for movements requiring occasional high-intensity force, while the medial fascicle enables more precise, low-force movements."
+          },
+          {
+            "type": "p",
+            "text": "With its origin on the scapula, the long head also acts on the shoulder joint and is also involved in retroversion and adduction of the arm. It helps stabilise the shoulder joint at the top of the humerus."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The triceps straightens the elbow pulls against the biceps and brachialis muscles. It can also hold the elbow in place when the forearm and hand are used for small movements, like writing.The long head might be used when the same force is needed for a long time, or to help control shoulder and elbow movement. The lateral head is used when a lot of force is needed at once, while the medial part is used for more careful movement."
+          },
+          {
+            "type": "p",
+            "text": "The long head also moves shoulder joint, bringing the arm backwards or inwards."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The triceps reflex, elicited by hitting the triceps, is often used to test the function of the nerves of the arm. This tests spinal nerves C6 and C7, predominantly C7. This reflex can be tested by abducting the Elbow and Shoulder to 90 degrees, then tapping the tendon with a Reflex hammer near to the Olecranon."
+          },
+          {
+            "type": "p",
+            "text": "Triceps tendinitis can occur when the muscles are overloaded. It typically takes the form of chronic posterior elbow pain and it worsens with active extension. The condition is normally seen in men between the ages of 30 and 40 who are throwing athletes. It is commonly treated with rest and pain control."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q66572351",
+          "name": "anteromedial surface of humerus"
+        },
+        {
+          "wikidata": "Q928286",
+          "name": "Glenoid labrum",
+          "ids": [
+            "glenoid-labrum-left",
+            "glenoid-labrum-right"
+          ]
+        },
+        {
+          "wikidata": "Q747524",
+          "name": "Infraglenoid tubercle"
+        },
+        {
+          "wikidata": "Q6495623",
+          "name": "Lateral intermuscular septum of arm",
+          "ids": [
+            "lateral-intermuscular-septum-of-arm-left",
+            "lateral-intermuscular-septum-of-arm-right"
+          ]
+        },
+        {
+          "wikidata": "Q6806058",
+          "name": "Medial intermuscular septum of arm",
+          "ids": [
+            "medial-intermuscular-septum-of-arm-left",
+            "medial-intermuscular-septum-of-arm-right"
+          ]
+        },
+        {
+          "wikidata": "Q66572353",
+          "name": "posterior surface of humerus"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q2536335",
+          "name": "olecranon"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792109",
+          "name": "extension of the elbow joint"
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q707473",
+          "name": "Deep brachial artery",
+          "ids": [
+            "deep-brachial-artery-left",
+            "deep-brachial-artery-right"
+          ]
+        },
+        {
+          "wikidata": "Q707104",
+          "name": "Posterior circumflex humeral artery",
+          "ids": [
+            "posterior-circumflex-humeral-artery-left",
+            "posterior-circumflex-humeral-artery-right"
+          ]
+        }
+      ]
+    },
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q939933",
+          "name": "Brachial veins",
+          "ids": [
+            "brachial-veins-left",
+            "brachial-veins-right"
+          ]
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1547173",
+          "name": "Axillary nerve",
+          "ids": [
+            "axillary-nerve-left",
+            "axillary-nerve-right"
+          ]
+        },
+        {
+          "wikidata": "Q66588042",
+          "name": "branch of medial muscular branch of radial nerve to long head of triceps brachii"
+        },
+        {
+          "wikidata": "Q66561628",
+          "name": "branch of posterior muscular branch of radial nerve to lateral head of triceps brachii"
+        },
+        {
+          "wikidata": "Q66561627",
+          "name": "branch of posterior muscular branch of radial nerve to medial head of triceps brachii"
+        }
+      ]
+    }
+  }
+}

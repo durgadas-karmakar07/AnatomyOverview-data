@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "id": "Q464543",
+  "name": "Hepatic portal vein",
+  "structures": [
+    "hepatic-portal-vein",
+    "hepatic-portal-vein-2"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Portal vein",
+      "url": "https://en.wikipedia.org/w/index.php?title=Portal_vein&oldid=1387362177",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Portal_vein&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387362177,
+      "revisionDate": "2026-11-23T16:37:24Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The portal vein or hepatic portal vein (HPV) is a blood vessel that carries blood from the gastrointestinal tract, gallbladder, pancreas and spleen to the liver. This blood contains nutrients and toxins extracted from digested contents. Approximately 75% of total liver blood flow is through the portal vein, with the remainder coming from the hepatic artery proper. The blood leaves the liver to the heart in the hepatic veins."
+          },
+          {
+            "type": "p",
+            "text": "The portal vein is not a true vein, because it conducts blood to capillary beds in the liver and not directly to the heart. It is a major component of the hepatic portal system, one of two portal venous systems in the human body; the other is the hypophyseal portal system. Some reptiles have an additional renal portal system not present in mammals."
+          },
+          {
+            "type": "p",
+            "text": "The portal vein is usually formed by the confluence of the superior mesenteric, splenic veins, inferior mesenteric, left, right gastric veins and the pancreatic vein."
+          },
+          {
+            "type": "p",
+            "text": "Conditions involving the portal vein cause considerable illness and death. An important example of such a condition is elevated blood pressure in the portal vein. This condition, called portal hypertension, is a major complication of cirrhosis. In abdominal obesity, fats, inflammatory cytokines and other toxic substances are transported by the portal vein from visceral fat into the liver, leading to hepatic insulin resistance and metabolic dysfunction–associated steatotic liver disease."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Measuring approximately 8 cm (3 inches) long in adults, the portal vein is located in the right upper quadrant of the abdomen, originating behind the neck of the pancreas."
+          },
+          {
+            "type": "p",
+            "text": "In most individuals, the portal vein is formed by the union of the superior mesenteric vein and the splenic vein. For this reason, the portal vein is occasionally called the splenic-mesenteric confluence. Occasionally, the portal vein also directly communicates with the inferior mesenteric vein, although this is highly variable. Other tributaries of the portal vein include the cystic and the left and right gastric veins, as well as the paraumbilical and prepyloric veins."
+          },
+          {
+            "type": "p",
+            "text": "Immediately before reaching the liver, the portal vein divides into right and left. It ramifies further, forming smaller venous branches and ultimately portal venules. Each portal venule courses alongside a hepatic arteriole and the two vessels form the vascular components of the portal triad. These vessels ultimately empty into the hepatic sinusoids to supply blood to the liver."
+          },
+          {
+            "type": "h",
+            "text": "Portacaval anastomoses"
+          },
+          {
+            "type": "p",
+            "text": "The portal venous system has several anastomoses with the systemic venous system. In cases of portal hypertension these anastomoses may become engorged, dilated, or varicosed and subsequently rupture."
+          },
+          {
+            "type": "h",
+            "text": "Accessory hepatic portal veins"
+          },
+          {
+            "type": "p",
+            "text": "Accessory hepatic portal veins are those veins that drain directly into the liver without joining the hepatic portal vein. These include the paraumbilical veins as well as veins of the lesser omentum, falciform ligament, and those draining the gallbladder wall."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The portal vein and hepatic arteries form the liver's dual blood supply, with 90% of hepatic blood flow and 70% of oxygen supplied by the portal vein, and the remainder by hepatic arteries. Due to its double blood supply, the liver is far less affected by vascular disease compared to other major internal organs."
+          },
+          {
+            "type": "p",
+            "text": "Unlike most veins, the portal vein does not drain into the heart. Rather, it is part of a portal venous system that delivers venous blood into another capillary system, the hepatic sinusoids of the liver. In carrying venous blood from the gastrointestinal tract to the liver, the portal vein accomplishes two tasks: it supplies the liver with metabolic substrates and it ensures that substances ingested are first processed by the liver before reaching the systemic circulation. This accomplishes two things. First, possible toxins that may be ingested can be detoxified by the hepatocytes before they are released into the systemic circulation. Second, the liver is the first organ to absorb nutrients just taken in by the intestines. After draining into the liver sinusoids, blood from the liver is drained by the hepatic vein."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Portal hypertension"
+          },
+          {
+            "type": "p",
+            "text": "Increased blood pressure in the portal vein, called portal hypertension, is a major complication of liver disease, most commonly cirrhosis. A dilated portal vein (diameter of greater than 13 or 15 mm) is a sign of portal hypertension, with a sensitivity estimated at 12.5% or 40%. On Doppler ultrasonography, the main portal vein (MPV) peak systolic velocity normally ranges between 20 cm/s and 40 cm/s. A slow velocity of <16 cm/s in addition to dilatation in the MPV are diagnostic of portal hypertension."
+          },
+          {
+            "type": "p",
+            "text": "Clinical signs of portal hypertension include those of chronic liver disease: ascites, esophageal varices, spider nevi, caput medusae, and palmar erythema."
+          },
+          {
+            "type": "h",
+            "text": "Pulsatility"
+          },
+          {
+            "type": "p",
+            "text": "Portal vein pulsatility can be measured by Doppler ultrasonography. An increased pulsatility may be caused by cirrhosis, as well as increased right atrial pressure (which in turn may be caused by right heart failure or tricuspid regurgitation). Portal vein pulsatility can be quantified by pulsatility indices (PI), where an index above a certain cutoff indicates pathology:"
+          },
+          {
+            "type": "h",
+            "text": "Infection"
+          },
+          {
+            "type": "p",
+            "text": "Pylephlebitis is infection of the portal vein, usually arising from an infectious intra-abdominal process such as diverticulitis."
+          },
+          {
+            "type": "h",
+            "text": "Portal venous gas"
+          },
+          {
+            "type": "p",
+            "text": "Hepatic portal venous gas is a rare finding on radiological exams. Gas is shown to enter the portal venous system. It is most commonly caused by intestinal ischemia but has also been associated with colon cancer."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

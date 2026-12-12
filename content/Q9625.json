@@ -1,0 +1,333 @@
+{
+  "version": 1,
+  "id": "Q9625",
+  "name": "Prostate",
+  "structures": [
+    "prostate"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Prostate",
+      "url": "https://en.wikipedia.org/w/index.php?title=Prostate&oldid=1388705575",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Prostate&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1388705575,
+      "revisionDate": "2026-11-29T16:38:04Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Prostate",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Prostate&oldid=11024151",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Prostate&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 11024151,
+      "revisionDate": "2026-10-08T21:41:16Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q9625",
+      "url": "https://www.wikidata.org/w/index.php?title=Q9625&oldid=2576312433",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2576312433,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The prostate is an accessory gland of the male reproductive system and a muscle-driven mechanical switch between urination and ejaculation. It is found in all male mammals. It differs between species anatomically, chemically, and physiologically. Anatomically, the prostate is found below the bladder, with the urethra passing through it. It is described in gross anatomy as consisting of lobes and in microanatomy by zone. It is surrounded by an elastic, fibromuscular capsule and contains glandular and connective tissue."
+          },
+          {
+            "type": "p",
+            "text": "The prostate produces and contains fluid that forms part of semen, the substance emitted during ejaculation as part of the male sexual response. This prostatic fluid is slightly alkaline, and milky or white in appearance. The alkalinity of semen helps neutralize the acidity of the vaginal tract, prolonging the lifespan of sperm. The prostatic fluid is expelled in the first part of ejaculate, together with most of the sperm, because of the action of smooth muscle tissue within the prostate. In comparison with the few spermatozoa expelled together with mainly seminal vesicular fluid, those in prostatic fluid have better motility, longer survival, and better protection of genetic material."
+          },
+          {
+            "type": "p",
+            "text": "Disorders of the prostate include enlargement, inflammation, infection, and cancer. The word prostate is derived from Ancient Greek prostátēs (προστάτης), meaning \"one who stands before\", \"protector\", \"guardian\", with the term originally used to describe the seminal vesicles."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The prostate is a gland of the male body that adds part of the fluid to semen and acts as the valve between semen and urine. It surrounds the urethra just below the urinary bladder and squeezes the urinary tract shut. The prostate is a valve that is almost always on. It works by squeezing tight around the urinary tract to close the path for urine to escape into the penile urethra, which is a good thing. The penile urethra has no valve to stop fluids from leaking out, so the prostate has to control the flow of urine and semen. A healthy human prostate is slightly larger than a walnut."
+          },
+          {
+            "type": "p",
+            "text": "The prostate leaks semen, prejaculate, ejaculate, and seminal fluid from ducts into the penile urethra for the vagina. Semen consists of sperm and seminal fluid. Prejaculate is not urine, but its own distinct fluid. In the past it probably was called phlegm (one of the four humors)."
+          },
+          {
+            "type": "p",
+            "text": "Females do not have prostates. They have a version of the prostate which does the same thing (the homologous version of a prostate) called the clitoris. The Skene's gland (women reproductive system) also secretes mucus."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The prostate is an exocrine gland of the male reproductive system. In adults, it is about the size of a walnut, and has an average weight of about 11 grams (0.39 oz), usually ranging between 7 and 16 grams (0.25–0.56 oz). The prostate is located in the pelvis. It sits below the urinary bladder and surrounds the urethra. The part of the urethra passing through it is called the prostatic urethra, which joins with the two ejaculatory ducts. The prostate is covered in a surface called the prostatic capsule or prostatic fascia."
+          },
+          {
+            "type": "p",
+            "text": "The internal structure of the prostate has been described using both lobes and zones. Because of the variation in descriptions and definitions of lobes, the zone classification is used more predominantly."
+          },
+          {
+            "type": "p",
+            "text": "The prostate has been described as consisting of three or four zones. Zones are more typically able to be seen on histology, or in medical imaging, such as ultrasound or MRI."
+          },
+          {
+            "type": "p",
+            "text": "The \"lobe\" classification describes lobes that, while originally defined in the fetus, are also visible in gross anatomy, including dissection and when viewed endoscopically. The five lobes are the anterior lobe or isthmus, the posterior lobe, the right and left lateral lobes, and the middle or median lobe."
+          },
+          {
+            "type": "p",
+            "text": "Inside of the prostate, adjacent and parallel to the prostatic urethra, there are two longitudinal muscle systems. On the front side (ventrally) runs the urethral dilator (musculus dilatator urethrae), on the backside (dorsally) runs the muscle switching the urethra into the ejaculatory state (musculus ejaculatorius)."
+          },
+          {
+            "type": "h",
+            "text": "Blood and lymphatic vessels"
+          },
+          {
+            "type": "p",
+            "text": "The prostate receives blood through the inferior vesical artery, internal pudendal artery, and middle rectal arteries. These vessels enter the prostate on its outer posterior surface where it meets the bladder, and travel forward to the apex of the prostate. Both the inferior vesical and the middle rectal arteries often arise together directly from the internal iliac arteries. On entering the bladder, the inferior vesical artery splits into a urethral branch, supplying the urethral prostate; and a capsular branch, which travels around the capsule and has smaller branches, which perforate into the prostate."
+          },
+          {
+            "type": "p",
+            "text": "The veins of the prostate form a network – the prostatic venous plexus, primarily around its front and outer surface. This network also receives blood from the deep dorsal vein of the penis, and is connected via branches to the vesical plexus and internal pudendal veins. Veins drain into the vesical and then internal iliac veins."
+          },
+          {
+            "type": "p",
+            "text": "The lymphatic drainage of the prostate depends on the positioning of the area. Vessels surrounding the vas deferens, some of the vessels in the seminal vesicle, and a vessel from the posterior surface of the prostate drain into the external iliac lymph nodes. Some of the seminal vesicle vessels, prostatic vessels, and vessels from the anterior prostate drain into internal iliac lymph nodes. Vessels of the prostate itself also drain into the obturator and sacral lymph nodes."
+          },
+          {
+            "type": "h",
+            "text": "Microanatomy"
+          },
+          {
+            "type": "p",
+            "text": "The prostate consists of glandular and connective tissue. Tall column-shaped cells form the lining (the epithelium) of the glands. These form one layer or may be pseudostratified. The epithelium is highly variable and areas of low cuboidal or flat cells can also be present, with transitional epithelium in the outer regions of the longer ducts. Basal cells surround the luminal epithelial cells in benign glands. The glands are formed as many follicles, which drain into canals and subsequently 12–20 main ducts. These in turn drain into the urethra as it passes through the prostate. There are also a small amount of flat cells, which sit next to the basement membranes of glands, and act as stem cells."
+          },
+          {
+            "type": "p",
+            "text": "The connective tissue of the prostate is made up of fibrous tissue and smooth muscle. The fibrous tissue separates the gland into lobules. It also sits between the glands and is composed of randomly orientated smooth-muscle bundles that are continuous with the bladder."
+          },
+          {
+            "type": "p",
+            "text": "Over time, thickened secretions called corpora amylacea accumulate in the gland."
+          },
+          {
+            "type": "h",
+            "text": "Gene and protein expression"
+          },
+          {
+            "type": "p",
+            "text": "About 20,000 protein-coding genes are expressed in human cells and almost 75% of these genes are expressed in the normal prostate. About 150 of these genes are more specifically expressed in the prostate, with about 20 genes being highly prostate specific. The corresponding specific proteins are expressed in the glandular and secretory cells of the prostatic gland and have functions that are important for the characteristics of semen, including prostate-specific proteins, such as the prostate specific antigen (PSA), and the prostatic acid phosphatase."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In the developing embryo, at the hind end lies an inpouching called the cloaca. This, over the fourth to the seventh week, divides into a urogenital sinus and the beginnings of the anal canal, with a wall forming between these two inpouchings called the urorectal septum. The urogenital sinus divides into three parts, with the middle part forming the urethra; the upper part is largest and becomes the urinary bladder, and the lower part then changes depending on the biological sex of the embryo."
+          },
+          {
+            "type": "p",
+            "text": "The prostatic part of the urethra develops from the middle, pelvic, part of the urogenital sinus, which is of endodermal origin. Around the end of the third month of embryonic life, outgrowths arise from the prostatic part of the urethra and grow into the surrounding mesenchyme. The cells lining this part of the urethra differentiate into the glandular epithelium of the prostate. The associated mesenchyme differentiates into the dense connective tissue and the smooth muscle of the prostate."
+          },
+          {
+            "type": "p",
+            "text": "Condensation of mesenchyme, urethra, and Wolffian ducts gives rise to the adult prostate gland, a composite organ made up of several tightly fused glandular and non-glandular components. To function properly, the prostate needs male hormones (androgens), which are responsible for male sex characteristics. The main male hormone is testosterone, which is produced mainly by the testicles. It is dihydrotestosterone (DHT), a metabolite of testosterone, that predominantly regulates the prostate. The prostate gland enlarges over time, until the fourth decade of life."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "In ejaculation"
+          },
+          {
+            "type": "p",
+            "text": "The prostate secretes fluid, which becomes part of the semen. Its secretion forms up to 30% of the semen. Semen is the fluid emitted (ejaculated) through the male urethra during the sexual response. Sperm are emitted from the vas deferens into the male urethra via the ejaculatory duct, which lies within the prostate gland. Semen is moved into the urethra following contractions of the smooth muscle of the vas deferens and seminal vesicles, following stimulation, primarily of the glans penis. Stimulation sends nerve signals via the internal pudendal nerves to the upper lumbar spine; the nerve signals causing contraction act via the hypogastric nerves. After traveling into the urethra, the seminal fluid is ejaculated by contraction of the bulbocavernosus muscle. The secretions of the prostate include proteolytic enzymes, prostatic acid phosphatase, fibrinolysin, zinc, and prostate-specific antigen. Together with the secretions from the seminal vesicles, these form the major fluid part of semen. The prostate contains various metals, including zinc, and is known to be the primary source of most metals found in semen, which are released during ejaculation."
+          },
+          {
+            "type": "h",
+            "text": "In urination"
+          },
+          {
+            "type": "p",
+            "text": "The prostate's changes of shape, which facilitate the mechanical switch between urination and ejaculation, are mainly driven by the two longitudinal muscle systems running along the prostatic urethra. These are the urethral dilator (musculus dilatator urethrae) on the urethra's front side, which contracts during urination and thereby shortens and tilts the prostate in its vertical dimension thus widening the prostatic section of the urethral tube, and the muscle switching the urethra into the ejaculatory state (musculus ejaculatorius) on its backside."
+          },
+          {
+            "type": "p",
+            "text": "In case of an operation, e.g. because of benign prostatic hyperplasia (BPH), damaging or sparing of these two muscle systems varies considerably depending on the choice of operation type and details of the procedure of the chosen technique. The effects on postoperational urination and ejaculation vary correspondingly."
+          },
+          {
+            "type": "h",
+            "text": "In stimulation"
+          },
+          {
+            "type": "p",
+            "text": "It is possible for some men to achieve orgasm solely through stimulation of the prostate gland, such as via prostate massage or anal intercourse. This has led to the area of the rectal wall adjacent to the prostate to be popularly referred to as the \"male G-spot\"."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Inflammation"
+          },
+          {
+            "type": "p",
+            "text": "Prostatitis is inflammation of the prostate gland. It can be caused by infection with bacteria, or other noninfective causes. Inflammation of the prostate can cause painful urination or ejaculation, groin pain, difficulty passing urine, or constitutional symptoms such as fever or tiredness. When inflamed, the prostate becomes enlarged and is tender when touched during digital rectal examination. The bacteria responsible for the infection may be detected by a urine culture."
+          },
+          {
+            "type": "p",
+            "text": "Acute prostatitis and chronic bacterial prostatitis are treated with antibiotics. Chronic non-bacterial prostatitis, or male chronic pelvic pain syndrome is treated by a large variety of modalities including the medications alpha blockers, non-steroidal anti-inflammatories and amitriptyline, antihistamines, and other anxiolytics. Other treatments that are not medications may include physical therapy, psychotherapy, nerve modulators, and surgery. More recently, a combination of trigger point and psychological therapy has proved effective for category III prostatitis as well."
+          },
+          {
+            "type": "h",
+            "text": "Prostate enlargement"
+          },
+          {
+            "type": "p",
+            "text": "An enlarged prostate is called prostatomegaly, with benign prostatic hyperplasia (BPH) being the most common cause. BPH refers to an enlargement of the prostate due to an increase in the number of cells that make up the prostate (hyperplasia) from a cause that is not a malignancy. It is very common in older men. It is often diagnosed when the prostate has enlarged to the point where urination becomes difficult. Symptoms include needing to urinate often (urinary frequency) or taking a while to get started (urinary hesitancy). If the prostate grows too large, it may constrict the urethra and impede the flow of urine, making urination painful and difficult, or in extreme cases completely impossible, causing urinary retention. Over time, chronic retention may cause the bladder to become larger and cause a backflow of urine into the kidneys (hydronephrosis)."
+          },
+          {
+            "type": "p",
+            "text": "BPH can be treated with medication, a minimally invasive procedure or, in extreme cases, surgery that removes the prostate. In general, treatment often begins with an alpha-1 adrenergic receptor antagonist medication such as tamsulosin, which reduces the tone of the smooth muscle found in the urethra that passes through the prostate, making it easier for urine to pass through. For people with persistent symptoms, procedures may be considered. The surgery most often used in such cases is transurethral resection of the prostate, in which an instrument is inserted through the urethra to remove prostate tissue that is pressing against the upper part of the urethra and restricting the flow of urine. Minimally invasive procedures include transurethral needle ablation of the prostate and transurethral microwave thermotherapy. These outpatient procedures may be followed by the insertion of a temporary stent, to allow normal voluntary urination, without exacerbating irritative symptoms."
+          },
+          {
+            "type": "h",
+            "text": "Cancer"
+          },
+          {
+            "type": "p",
+            "text": "Prostate cancer is one of the most common cancers affecting older men in the UK, US, Northern Europe and Australia, and a significant cause of death for elderly men worldwide. Often, a person does not have symptoms; when they do occur, symptoms may include urinary frequency, urgency, hesitation and other symptoms associated with BPH. Uncommonly, such cancers may cause weight loss, retention of urine, or symptoms such as back pain due to metastatic lesions that have spread outside of the prostate."
+          },
+          {
+            "type": "p",
+            "text": "A digital rectal examination and the measurement of a prostate-specific antigen (PSA) level are usually the first investigations done to check for prostate cancer. PSA values are difficult to interpret, because a high value might be present in a person without cancer, and a low value can be present in someone with cancer. The next form of testing is often the taking of a prostate biopsy to assess for tumour activity and invasiveness. Because of the significant risk of overdiagnosis with widespread screening in the general population, prostate cancer screening is controversial. If a tumour is confirmed, medical imaging such as an MRI or bone scan may be done to check for the presence of tumour metastases in other parts of the body."
+          },
+          {
+            "type": "p",
+            "text": "Prostate cancer that is only present in the prostate is often treated with either surgical removal of the prostate or with radiotherapy or by the insertion of small radioactive particles of iodine-125 or palladium-103, called brachytherapy. Cancer that has spread to other parts of the body is usually treated also with hormone therapy, to deprive a tumour of sex hormones (androgens) that stimulate proliferation. This is often done through the use of GnRH analogues or agents (such as bicalutamide) that block the receptors that androgens act on; occasionally, surgical removal of the testes may be done instead. Cancer that does not respond to hormonal treatment, or that progresses after treatment, might be treated with chemotherapy such as docetaxel. Radiotherapy may also be used to help with pain associated with bony lesions."
+          },
+          {
+            "type": "p",
+            "text": "Sometimes, the decision may be made not to treat prostate cancer. If a cancer is small and localised, the decision may be made to monitor for cancer activity at intervals (\"active surveillance\") and defer treatment. If a person, because of frailty or other medical conditions or reasons, has a life expectancy less than ten years, then the impacts of treatment may outweigh any perceived benefits."
+          },
+          {
+            "type": "h",
+            "text": "Surgery"
+          },
+          {
+            "type": "p",
+            "text": "Surgery to remove the prostate is called prostatectomy, and is usually done as a treatment for cancer limited to the prostate, or for prostatic enlargement. When it is done, it may be done as open surgery or as laparoscopic (keyhole) surgery. These are done under general anaesthetic. Usually the procedure for cancer is a radical prostatectomy, which means that the seminal vesicles are removed and the vasa deferentia are also tied off. Part of the prostate can also be removed from within the urethra, called transurethral resection of the prostate (TURP). Open surgery may involve a cut that is made in the perineum, or via an approach that involves a cut down the midline from the belly button to the pubic bone. Open surgery may be preferred if there is a suspicion that lymph nodes are involved and they need to be removed or biopsied during a procedure. A perineal approach will not involve lymph node removal and may result in less pain and a faster recovery following an operation. A TURP procedure uses a tube inserted into the urethra via the penis and some form of heat, electricity or laser to remove prostate tissue."
+          },
+          {
+            "type": "p",
+            "text": "The whole prostate can be removed. Complications that might develop because of surgery include urinary incontinence and erectile dysfunction because of damage to nerves during the operation, particularly if a cancer is very close to nerves. Ejaculation of semen will not occur during orgasm if the vasa deferentia are tied off and seminal vesicles removed, such as during a radical prostatectomy. This will mean a man becomes infertile. Sometimes, orgasm may not be able to occur or may be painful. The penis length may shorten slightly if the part of the urethra within the prostate is also removed. General complications due to surgery can also develop, such as infections, bleeding, inadvertent damage to nearby organs or within the abdomen, and the formation of blood clots."
+          },
+          {
+            "type": "h",
+            "text": "Transmasculine individuals"
+          },
+          {
+            "type": "p",
+            "text": "Numerous studies have recorded the proliferation of prostate tissue in transmasculine individuals undergoing testosterone therapy. A 2022 study concluded that \"one hundred percent of vaginal specimens obtained from transmasculine individuals on testosterone therapy (21/21 cases) demonstrated prostatic metaplasia\" and notes, congruously with similar studies, that further research in this area is warranted so as to contribute to higher standards of care for transgender patients, and so that the presence of this tissue does not register to healthcare providers as an abnormality."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": "Conditions",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Prostate issues can cause urinary incontinence and impotence (not being able to ejaculate, or sometimes get an erection, and lower sex drive). It might cause testosterone levels to decrease, which affects the reproductive system. In addition to impotence it may cause apathy."
+          },
+          {
+            "type": "p",
+            "text": "Conditions are sometimes common. Age-related conditions involving the prostate occur with age naturally including smaller prostate size. This includes cancer and it is important for all men to have their prostate checked at a certain age. Conditions caused by having the prostate shrink involve the common urinary problems. Prostate issues can happen with surgery including the positive outcomes. These problems are caused by completely removing the prostate, which is sometimes medically required."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1547362",
+          "name": "pelvic cavity"
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q707489",
+          "name": "Internal pudendal artery",
+          "ids": [
+            "internal-pudendal-artery-left",
+            "internal-pudendal-artery-right"
+          ]
+        }
+      ]
+    },
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q4116887",
+          "name": "prostatic venous plexus"
+        }
+      ]
+    },
+    "lymphaticDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q5422034",
+          "name": "external iliac lymph nodes"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "id": "Q28472",
+  "name": "Hairs",
+  "structures": [
+    "hairs"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Hair",
+      "url": "https://en.wikipedia.org/w/index.php?title=Hair&oldid=1387689862",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Hair&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387689862,
+      "revisionDate": "2026-11-25T03:26:11Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Hair",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Hair&oldid=11011916",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Hair&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 11011916,
+      "revisionDate": "2026-09-29T03:14:20Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q28472",
+      "url": "https://www.wikidata.org/w/index.php?title=Q28472&oldid=2580544069",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2580544069,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Hair is a protein filament that grows from follicles found in the dermis of mammals. Hair is an important biomaterial primarily composed of protein, notably alpha-keratin. Hair is one of the distinguishing characteristics of mammals, being a distinct difference biologically among animals. In humans, with the exception of areas of glabrous skin, the external body is covered in follicles that produce thick terminal and fine vellus hair. Humans commonly show interest in hair that is focused on hair growth, hair types, and hair care. Social attitudes toward different grooming behaviors, such as hairstyles and hair removal, vary widely across different cultures and historical periods and human hair grooming practices may be used to indicate biological status such as age or gender, social status and relationships in a community, or personal beliefs such as religious affiliation."
+          },
+          {
+            "type": "h",
+            "text": "Overview"
+          },
+          {
+            "type": "h",
+            "text": "Meaning"
+          },
+          {
+            "type": "p",
+            "text": "The word \"hair\" usually refers to two distinct structures:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "the part beneath the skin, called the hair follicle, or, when pulled from the skin, the bulb or root. This organ is located in the dermis and maintains stem cells, which not only re-grow the hair after it falls out, but also are recruited to regrow skin after a wound.",
+              "the hair shaft, which is the hard filamentous part that extends above the skin surface. It is made of multi-layered keratinized (dead) flat cells whose rope-like filaments provide structure and strength to it. The protein called keratin makes up most of its volume. A cross section of the hair shaft may be divided roughly into three zones."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Hair fibers have a structure consisting of several layers, starting from the outside:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "the cuticle, which consists of several layers of flat, thin cells laid out overlapping one another as roof shingles",
+              "the cortex, which contains the keratin bundles in cell structures that remain roughly rod-like",
+              "the medulla, a disorganized and open area at the fiber's center"
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Etymology"
+          },
+          {
+            "type": "p",
+            "text": "The word \"hair\" is derived from Middle English: heer and hêr, in turn derived from Old English: hǽr and hér, with influence from Old Norse: hár. Both the Old English and Old Norse words derive from Proto-Germanic: *hēran and are related to terms for hair in other Germanic languages such as Swedish: hår, Dutch and German: haar, and Old Frisian: her. The now broadly obsolete word \"fax\" refers specifically to head hair and is found in compounds such as Fairfax and Halifax. It is derived from Old English: feax and is cognate with terms such as Old Norse and Norwegian: fax."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Hair is something that grows from the skin of mammals. Hair is made of keratins, which are proteins."
+          },
+          {
+            "type": "p",
+            "text": "Animal hair is usually called fur. Sheep and goats have curly hair, called wool. Wool is used to make many products, like clothing and blankets."
+          },
+          {
+            "type": "p",
+            "text": "Humans and some other animals have lost much of their hair through evolution, and some other mammals, such as the elephant and the whale, have almost none at all."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Description",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Each strand of hair is made up of the medulla, cortex, and cuticle. The innermost region, the medulla, is an open and unstructured region that is not always present. The highly structural and organized cortex, or second of three layers of the hair, is the primary source of mechanical strength and water uptake. The cortex contains melanin, which colors the fiber based on the number, distribution and types of melanin granules. The melanin may be evenly spaced or cluster around the edges of the hair. The shape of the follicle determines the shape of the cortex, and the shape of the fiber is related to how straight or curly the hair is. People with straight hair have round hair fibers. Oval and other shaped fibers are generally more wavy or curly. The cuticle is the outer covering. Its complex structure slides as the hair swells and is covered with a single molecular layer of lipid that makes the hair repel water. The diameter of human hair varies from 0.017 to 0.18 millimeters (0.00067 to 0.00709 in). Some of these characteristics in humans' head hair vary by race: people of mostly African ancestry tend to have hair with a diameter of 60–90 μm and a flat cross-section, while people of mostly European or Middle Eastern ancestry tend to have hair with a diameter of 70–100 μm and an oval cross-section, and people of mostly Asian or Native American ancestry tend to have hair with a diameter of 90–120 μm and a round cross-section. There are roughly two million small, tubular glands and sweat glands that produce watery fluids that cool the body by evaporation. The glands at the opening of the hair produce a fatty secretion that lubricates the hair."
+          },
+          {
+            "type": "p",
+            "text": "Hair growth begins inside the hair follicle. The only \"living\" portion of the hair is found in the follicle. The hair that is visible is the hair shaft, which exhibits no biochemical activity and is considered \"dead\". The base of a hair's root (the \"bulb\") contains the cells that produce the hair shaft. Other structures of the hair follicle include the oil producing sebaceous gland which lubricates the hair and the arrector pili muscles, which are responsible for causing hairs to stand up. In humans with little body hair, the effect results in goose bumps."
+          },
+          {
+            "type": "h",
+            "text": "Root of the hair"
+          },
+          {
+            "type": "p",
+            "text": "The root of the hair ends in an enlargement, the hair bulb, which is whiter in color and softer in texture than the shaft and is lodged in a follicular involution of the epidermis called the hair follicle. The bulb of hair consists of fibrous connective tissue, glassy membrane, external root sheath, internal root sheath composed of epithelium stratum (Henle's layer) and granular stratum (Huxley's layer), cuticle, cortex and medulla."
+          },
+          {
+            "type": "h",
+            "text": "Natural color"
+          },
+          {
+            "type": "p",
+            "text": "All natural hair colors are the result of two types of hair pigments. Both of these pigments are melanin types, produced inside the hair follicle and packed into granules found in the fibers. Eumelanin is the dominant pigment in brown hair and black hair, while pheomelanin is dominant in red hair. Blond hair is the result of having little pigmentation in the hair strand. Gray hair occurs when melanin production decreases or stops, while poliosis is white hair (and often the skin to which the hair is attached), typically in spots that never possessed melanin at all, or ceased for natural reasons, generally genetic, in the first years of life."
+          },
+          {
+            "type": "h",
+            "text": "Human hair growth"
+          },
+          {
+            "type": "p",
+            "text": "Hair grows everywhere on the external body except for mucous membranes and glabrous skin, such as that found on the palms of the hands, soles of the feet, and lips. The body has different types of hair, including vellus hair and androgenic hair, each with its own type of cellular construction. The different construction gives the hair unique characteristics, serving specific purposes, mainly, warmth and protection."
+          },
+          {
+            "type": "p",
+            "text": "The three stages of hair growth are the anagen, catagen, and telogen phases. Each strand of hair on the human body is at its own stage of development. Once the cycle is complete, it restarts and a new strand of hair begins to form. The growth rate of hair varies from individual to individual depending on their age, genetic predisposition and a number of environmental factors. It is commonly stated that hair grows about 1 cm per month on average; however reality is more complex, since not all hair grows at once. Scalp hair was reported to grow between 0.6 cm and 3.36 cm per month. The growth rate of scalp hair somewhat depends on age (hair tends to grow more slowly with age), sex, and ethnicity. Thicker hair (>60 μm) grows generally faster (11.4 mm per month) than thinner (20-30 μm) hair (7.6 mm per month)."
+          },
+          {
+            "type": "p",
+            "text": "It was previously thought that Caucasian hair grew more quickly than Asian hair and that the growth rate of women's hair was faster than that of men. However, more recent research has shown that the growth rate of hair in men and women does not significantly differ and that the hair of Chinese people grew more quickly than the hair of French Caucasians and West and Central Africans. The quantity of hair hovers in a certain range depending on hair colour. An average blonde person has 150,000 hairs, a brown-haired person has 110,000, a black-haired person has 100,000, and a redhead has 90,000. Hair growth stops after a human's death. Visible growth of hair on the dead body happens only because of skin drying out due to water loss."
+          },
+          {
+            "type": "p",
+            "text": "The world record for longest hair on a living person stands with Smita Srivastava of Uttar Pradesh, India. At 7 feet and 9 inches long, she broke a Guinness World Record in November 2023, having grown her hair for 32 years."
+          },
+          {
+            "type": "h",
+            "text": "Texture"
+          },
+          {
+            "type": "p",
+            "text": "Hair exists in a variety of textures. Three main aspects of hair texture are the curl pattern, volume, and consistency. All mammalian hair is composed of keratin, so the make-up of hair follicles is not the source of varying hair patterns. There are a range of theories pertaining to the curl patterns of hair. Scientists have come to believe that the shape of the hair shaft has an effect on the curliness of the individual's hair. A very round shaft allows for fewer disulfide bonds to be present in the hair strand. This means the bonds present are directly in line with one another, resulting in straight hair."
+          },
+          {
+            "type": "p",
+            "text": "The flatter the hair shaft becomes, the curlier hair gets, because the shape allows more cysteines to become compacted together resulting in a bent shape that, with every additional disulfide bond, becomes curlier in form. As the hair follicle shape determines curl pattern, the hair follicle size determines thickness. While the circumference of the hair follicle expands, so does the thickness of the hair follicle. An individual's hair volume, as a result, can be thin, normal, or thick. The consistency of hair can almost always be grouped into three categories: fine, medium, and coarse. This trait is determined by the hair follicle volume and the condition of the strand. Fine hair has the smallest circumference, coarse hair has the largest circumference, and medium hair is anywhere between the other two. Coarse hair has a more open cuticle than thin or medium hair, causing it to be the most porous."
+          },
+          {
+            "type": "h",
+            "text": "Classification systems"
+          },
+          {
+            "type": "p",
+            "text": "There are various systems that people use to classify their curl patterns. Being knowledgeable of an individual's hair type is a good start to knowing how to take care of one's hair. There is not just one method to discovering one's hair type. Additionally, it is possible and quite normal to have more than one kind of hair type, for instance having a mixture of both type 3a and 3b curls."
+          },
+          {
+            "type": "h",
+            "text": "Andre Walker system"
+          },
+          {
+            "type": "p",
+            "text": "The Andre Walker Hair Typing System is the most widely used system to classify hair. The system was created by Oprah Winfrey's hairstylist, Andre Walker. According to this system there are four types of hair: straight, wavy, curly, and kinky."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Type 1 is straight hair, which reflects the most sheen and also the most resilient hair of all of the hair types. It is hard to damage and immensely difficult to curl this hair texture. Because the sebum easily spreads from the scalp to the ends without curls or kinks to interrupt its path, it is the most oily hair texture of all.",
+              "Type 2 is wavy hair, whose texture and sheen ranges somewhere between straight and curly hair. Wavy hair is also more likely to become frizzy than straight hair. While type A waves can easily alternate between straight and curly styles, type B and C wavy hair is resistant to styling.",
+              "Type 3 is curly hair known to have an S-shape. The curl pattern may resemble a lowercase \"s\", uppercase \"S\", or sometimes an uppercase \"Z\" or lowercase \"z\". Lack of proper care causes less defined curls.",
+              "Type 4 is kinky hair, which features a tightly coiled curl pattern (or no discernible curl pattern at all) that is often fragile with a very high density. This type of hair shrinks when wet, and because it has fewer cuticle layers than other hair types, it is more susceptible to damage."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "FIA system"
+          },
+          {
+            "type": "p",
+            "text": "This is a method which classifies the hair by curl pattern, hair-strand thickness and overall hair volume."
+          },
+          {
+            "type": "h",
+            "text": "Composition"
+          },
+          {
+            "type": "p",
+            "text": "Hair is mainly composed of keratin proteins and keratin-associated proteins (KRTAPs). The human genome encodes 54 different keratin proteins which are present in various amounts in hair. Similarly, humans encode more than 100 different KRTAPs which crosslink keratins in hair. The content of KRTAPs ranges from less than 3% in human hair to 30–40% in echidna quill."
+          },
+          {
+            "type": "p",
+            "text": "Hair is composed of long (50-100 micrometer) cells full of keratin complexes called intermediate filaments bound together by \"keratin associated proteins\", which are irregular in structure. The whole bound assembly is called a macro-fibril. The long cells containing the macro-fibrils are bound by the \"cell membrane complex\". Located between cells, this consists generally of a 15 nm proteinous \"delta layer\" between two 5 nm lipid \"beta layers\". Much speculation exists as to the exact structure of these layers. The cell membrane complex is different between two cortex cells, between two cuticle cells, and between a cortex and a cuticle cell."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Functions",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Many mammals have fur and other hairs that serve different functions. Hair provides thermal regulation and camouflage for many animals; for others it provides signals to other animals such as warnings, mating, or other communicative displays; and for some animals hair provides defensive functions and, rarely, even offensive protection. Hair also has a sensory function, extending the sense of touch beyond the surface of the skin. Guard hairs give warnings that may trigger a recoiling reaction."
+          },
+          {
+            "type": "h",
+            "text": "Warmth"
+          },
+          {
+            "type": "p",
+            "text": "While humans have developed clothing and other means of keeping warm, the hair found on the head serves primarily as a source of heat insulation and cooling (when sweat evaporates from soaked hair) as well as protection from ultra-violet radiation exposure. The function of hair in other locations is debated. Hats and coats are still required while doing outdoor activities in cold weather to prevent frostbite and hypothermia, but the hair on the human body does help to keep the internal temperature regulated. When the body is too cold, the arrector pili muscles found attached to hair follicles stand up, causing the hair in these follicles to do the same. These hairs then form a heat-trapping layer above the epidermis. This process is formally called piloerection, derived from the Latin words 'pilus' ('hair') and 'erectio' ('rising up'), but is more commonly known as 'having goose bumps' in English. This is more effective in other mammals whose fur fluffs up to create air pockets between hairs that insulate the body from the cold. The opposite actions occur when the body is too warm; the arrector muscles make the hair lie flat on the skin which allows heat to leave."
+          },
+          {
+            "type": "h",
+            "text": "Protection"
+          },
+          {
+            "type": "p",
+            "text": "In some mammals, such as hedgehogs and porcupines, the hairs have been modified into hard spines or quills. These are covered with thick plates of keratin and serve as protection against predators. Thick hair such as that of the lion's mane and grizzly bear's fur do offer some protection from physical damages such as bites and scratches."
+          },
+          {
+            "type": "h",
+            "text": "Touch sense"
+          },
+          {
+            "type": "p",
+            "text": "Displacement and vibration of hair shafts are detected by hair follicle nerve receptors and nerve receptors within the skin. Hairs can sense movements of air as well as touch by physical objects and they provide sensory awareness of the presence of ectoparasites. Some hairs, such as eyelashes, are especially sensitive to the presence of potentially harmful matter."
+          },
+          {
+            "type": "h",
+            "text": "Eyebrows and eyelashes"
+          },
+          {
+            "type": "p",
+            "text": "The eyebrows provide moderate protection to the eyes from dirt, sweat and rain. They also play a key role in non-verbal communication by displaying emotions such as sadness, anger, surprise and excitement. In many other mammals, they contain much longer, whisker-like hairs that act as tactile sensors."
+          },
+          {
+            "type": "p",
+            "text": "The eyelash grows at the edges of the eyelid and protects the eye from dirt. The eyelash is to humans, camels, horses, ostriches etc., what whiskers are to cats; they are used to sense when dirt, dust, or any other potentially harmful object is too close to the eye. The eye reflexively closes as a result of this sensation."
+          },
+          {
+            "type": "p",
+            "text": "Eyebrows and eyelashes do not grow beyond a certain length (eyelashes are rarely more than 10 mm long). However, trichomegaly can cause the lashes to grow remarkably long and prominent (in some cases the upper lashes grow to 15 mm long)."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Disease",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Ringworm is a fungal disease that targets hairy skin."
+          },
+          {
+            "type": "p",
+            "text": "Premature greying of hair is another condition that results in greying before the age of 20 years in Europeans, before 25 years in Asians, and before 30 years in Africans."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q866324",
+          "name": "hair follicle"
+        }
+      ]
+    }
+  }
+}

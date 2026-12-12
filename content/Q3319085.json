@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "id": "Q3319085",
+  "name": "Cubital fossa",
+  "structures": [
+    "cubital-fossa-left",
+    "cubital-fossa-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Cubital fossa",
+      "url": "https://en.wikipedia.org/w/index.php?title=Cubital_fossa&oldid=1363699441",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Cubital_fossa&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1363699441,
+      "revisionDate": "2026-07-11T20:07:39Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The cubital fossa, antecubital fossa, chelidon, inside of elbow, crook of the arm, or, humorously, wagina or cough-into, is the area on the anterior side of the upper part between the arm and forearm of a human or other hominid animals. It lies anteriorly to the elbow (antecubital) (Latin cubitus) when in standard anatomical position. The cubital fossa is a triangular area having three borders."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical aspects",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Like other flexion surfaces of large joints (groin, popliteal fossa, armpit and essentially the anterior part of the neck), it is an area where blood vessels and nerves pass relatively superficially, and with an increased amount of lymph nodes."
+          },
+          {
+            "type": "p",
+            "text": "During blood pressure measurements, the stethoscope is placed over the brachial artery in the cubital fossa. The artery runs medial to the biceps tendon. The brachial pulse may be palpated in the cubital fossa just medial to the tendon."
+          },
+          {
+            "type": "p",
+            "text": "The area just superficial to the cubital fossa is often used for venous access (phlebotomy) in procedures such as injections and obtaining samples for blood tests. A number of superficial veins can cross this region. It may also be used for the insertion of a peripherally inserted central catheter."
+          },
+          {
+            "type": "p",
+            "text": "Historically, during bloodletting, the bicipital aponeurosis (the ceiling of the cubital fossa) was known as the \"grace of God tendon\" because it separated and protected the more important contents of the fossa such as the brachial artery and the median nerve."
+          },
+          {
+            "type": "p",
+            "text": "Statistically, the antecubital fossa is the least tender region for peripheral intravenous access, although it provides a greater risk for venous thrombosis."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

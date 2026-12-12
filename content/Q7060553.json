@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "id": "Q7060553",
+  "name": "Muscular system",
+  "structures": [
+    "muscular-system"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Muscular system",
+      "url": "https://en.wikipedia.org/w/index.php?title=Muscular_system&oldid=1390862948",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Muscular_system&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1390862948,
+      "revisionDate": "2026-12-11T06:55:32Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The muscular system is an organ system consisting of skeletal, smooth, and cardiac muscle. It permits movement of the body, maintains posture, and circulates blood throughout the body. The muscular systems in vertebrates are controlled through the nervous system although some muscles (such as the cardiac muscle) can be completely autonomous. Together with the skeletal system in the human, it forms the musculoskeletal system, which is responsible for the movement of the body."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Physiology",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Contraction"
+          },
+          {
+            "type": "p",
+            "text": "Neuromuscular junctions are the focal point where a motor neuron attaches to a muscle. Acetylcholine, (a neurotransmitter used in skeletal muscle contraction) is released from the axon terminal of the nerve cell when an action potential reaches the microscopic junction called a synapse. A group of chemical messengers across the synapse and stimulate the formation of electrical changes, which are produced in the muscle cell when the acetylcholine binds to receptors on its surface. Calcium is released from its storage area in the cell's sarcoplasmic reticulum. An impulse from a nerve cell causes calcium release and brings about a single, short muscle contraction called a muscle twitch. If there is a problem at the neuromuscular junction, a very prolonged contraction may occur, such as the muscle contractions that result from tetanus. Also, a loss of function at the junction can produce paralysis."
+          },
+          {
+            "type": "p",
+            "text": "Skeletal muscles are organized into hundreds of motor units, each of which involves a motor neuron, attached by a series of thin finger-like structures called axon terminals. These attach to and control discrete bundles of muscle fibers. A coordinated and fine-tuned response to a specific circumstance will involve controlling the precise number of motor units used. While individual muscle units' contract as a unit, the entire muscle can contract on a predetermined basis due to the structure of the motor unit. Motor unit coordination, balance, and control frequently come under the direction of the cerebellum of the brain. This allows for complex muscular coordination with little conscious effort, such as when one drives a car without thinking about the process."
+          },
+          {
+            "type": "h",
+            "text": "Tendon"
+          },
+          {
+            "type": "p",
+            "text": "A tendon is a piece of connective tissue that connects a muscle to a bone. When a muscle intercepts, it pulls against the skeleton to create movement. A tendon connects this muscle to a bone, making this function possible."
+          },
+          {
+            "type": "h",
+            "text": "Aerobic and anaerobic muscle activity"
+          },
+          {
+            "type": "p",
+            "text": "At rest, the body produces the majority of its ATP aerobically in the mitochondria without producing lactic acid or other fatiguing byproducts. During exercise, the method of ATP production varies depending on the fitness of the individual as well as the duration and intensity of exercise. At lower activity levels, when exercise continues for a long duration (several minutes or longer), energy is produced aerobically by combining oxygen with carbohydrates and fats stored in the body."
+          },
+          {
+            "type": "p",
+            "text": "During activity that is higher in intensity, with possible duration decreasing as intensity increases, ATP production can switch to anaerobic pathways, such as the use of the creatine phosphate and the phosphagen system or anaerobic glycolysis. Aerobic ATP production is biochemically much slower and can only be used for long-duration, low-intensity exercise, but produces no fatiguing waste products that cannot be removed immediately from the sarcomere and the body, and it results in a much greater number of ATP molecules per fat or carbohydrate molecule. Aerobic training allows the oxygen delivery system to be more efficient, allowing aerobic metabolism to begin quicker. Anaerobic ATP production produces ATP much faster and allows near-maximal intensity exercise, but also produces significant amounts of lactic acid which render high-intensity exercise unsustainable for more than several minutes. The phosphagen system is also anaerobic. It allows for the highest levels of exercise intensity, but intramuscular stores of phosphocreatine are very limited and can only provide energy for exercises lasting up to ten seconds. Recovery is very quick, with full creatine stores regenerated within five minutes."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Multiple diseases can affect the muscular system."
+          },
+          {
+            "type": "h",
+            "text": "Muscular dystrophy"
+          },
+          {
+            "type": "p",
+            "text": "Muscular dystrophy is a group of disorders associated with progressive muscle weakness and loss of muscle mass. These disorders are caused by genetic mutations. The disease affects between 19.8 and 25.1 per 100,000 person-years globally."
+          },
+          {
+            "type": "p",
+            "text": "There are more than 30 types of muscular dystrophy. Depending on the type, muscular dystrophy can affect a person's heart and lungs, and can affect the ability to move, walk, and perform daily activities. The most common types include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Duchenne muscular dystrophy and Becker muscular dystrophy",
+              "Myotonic dystrophy",
+              "Limb-girdle muscular dystrophy",
+              "Facioscapulohumeral dystrophy",
+              "Congenital dystrophy",
+              "Distal",
+              "Oculopharyngeal muscular dystrophy",
+              "Emery–Dreifuss muscular dystrophy"
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Autoimmune conditions"
+          },
+          {
+            "type": "p",
+            "text": "The two main autoimmune conditions that impact the muscular system are myositis (including polymyositis and dermatomyositis), and myasthenia gravis."
+          },
+          {
+            "type": "p",
+            "text": "Hypotonia"
+          },
+          {
+            "type": "p",
+            "text": "Loss of muscular tone or a diminished resistance to passive stretching."
+          },
+          {
+            "type": "p",
+            "text": "Myositis"
+          },
+          {
+            "type": "p",
+            "text": "Inflammation of muscles"
+          },
+          {
+            "type": "p",
+            "text": "Rhabdomyolysis"
+          },
+          {
+            "type": "p",
+            "text": "Breakdown of skeletal muscle with release of intracellular contents"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Major systems of the human body",
+              "Intramuscular coordination"
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Amyotrophic lateral sclerosis"
+          },
+          {
+            "type": "p",
+            "text": "A terminal neurodegenerative disease that occurs when the motor neurons undergo progressive degeneration and eventually poorly receive signals causing the muscle to waste away,most cases are sporadic, meaning they are generally occur without a cause. Its initial detection is quite rare as it first mimics s muscle strain or fatigue and is only detected in electromyography (EMG) showing widespread lower motor neuron degeneration, or clinical evidence of progressive upper motor neuron dysfunction, and the exclusion of mimicking pathologies. It is also known as Lou Gehrig's disease or Charcot's disease,"
+          },
+          {
+            "type": "p",
+            "text": "Unfortunately,there is no cure for ALS, its progression can only be slowed down and death usually occours by the end of 5 years,generally caused due to respiratory failure"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Disease-modifying medications like Rilozule can aid in temporary relief",
+              "Non-invasive ventilation,and feeding tubes are generally given to support patients"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Lou Gehring and Stephen Hawking are renowned personalities known to be affected"
+          },
+          {
+            "type": "h",
+            "text": "Muscle strain"
+          },
+          {
+            "type": "p",
+            "text": "The stretching and tearing of muscle caused due sudden application of force,classified as Grade I,II or III depending on the intensity"
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

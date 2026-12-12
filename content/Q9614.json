@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "id": "Q9614",
+  "name": "Tongue",
+  "structures": [
+    "tongue"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Tongue",
+      "url": "https://en.wikipedia.org/w/index.php?title=Tongue&oldid=1386382665",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Tongue&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1386382665,
+      "revisionDate": "2026-11-18T05:59:19Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Tongue",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Tongue&oldid=10351617",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Tongue&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10351617,
+      "revisionDate": "2025-06-24T12:31:51Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q9614",
+      "url": "https://www.wikidata.org/w/index.php?title=Q9614&oldid=2576861130",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2576861130,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The tongue is a muscular organ in the mouth of a typical tetrapod. It manipulates food for chewing and swallowing as part of the digestive process and is the primary organ of taste. The tongue's upper surface (dorsum) is covered by taste buds housed in numerous lingual papillae. It is sensitive and kept moist by saliva and is richly supplied with nerves and blood vessels. The tongue also serves as a natural means of cleaning the teeth. A major function of the tongue is to enable speech in humans and vocalization in other animals."
+          },
+          {
+            "type": "p",
+            "text": "The human tongue is divided into two parts, an oral part at the front and a pharyngeal part at the back. The left and right sides are also separated along most of its length by a vertical section of fibrous tissue (the lingual septum) that results in a groove, the median sulcus, on the tongue's surface."
+          },
+          {
+            "type": "p",
+            "text": "There are two groups of glossal muscles. The four intrinsic muscles alter the shape of the tongue and are not attached to bone. The four paired extrinsic muscles change the position of the tongue and are anchored to bone."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The tongue is the fleshy muscle inside the mouth. A tongue lets us taste because the top of the tongue is made mostly of taste buds. It also helps the process of mastication by mixing food with saliva. It is very flexible, so it also helps us eat and talk. The tongue is the strongest muscle in the human body."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q486797",
+          "name": "Ascending pharyngeal artery",
+          "ids": [
+            "ascending-pharyngeal-artery-left",
+            "ascending-pharyngeal-artery-right"
+          ]
+        },
+        {
+          "wikidata": "Q497582",
+          "name": "lingual artery"
+        }
+      ]
+    },
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q5306281",
+          "name": "Lingual vein",
+          "ids": [
+            "lingual-vein-left",
+            "lingual-vein-right"
+          ]
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q334143",
+          "name": "Glossopharyngeal nerve (IX)",
+          "ids": [
+            "glossopharyngeal-nerve-ix-left",
+            "glossopharyngeal-nerve-ix-right"
+          ]
+        },
+        {
+          "wikidata": "Q319577",
+          "name": "Hypoglossal nerve (XII)",
+          "ids": [
+            "hypoglossal-nerve-xii-left",
+            "hypoglossal-nerve-xii-right"
+          ]
+        }
+      ]
+    }
+  }
+}

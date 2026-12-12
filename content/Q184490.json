@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "id": "Q184490",
+  "name": "Metatarsophalangeal joints",
+  "structures": [
+    "metatarsophalangeal-joints"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Metatarsophalangeal joints",
+      "url": "https://en.wikipedia.org/w/index.php?title=Metatarsophalangeal_joints&oldid=1352976954",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Metatarsophalangeal_joints&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1352976954,
+      "revisionDate": "2026-05-07T11:43:47Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q184490",
+      "url": "https://www.wikidata.org/w/index.php?title=Q184490&oldid=2575093847",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575093847,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The metatarsophalangeal joints (MTP joints) are the joints between the metatarsal bones of the foot and the proximal bones (proximal phalanges) of the toes. They are analogous to the knuckles of the hand, and are consequently known as toe knuckles in common speech. They are condyloid joints, meaning that an elliptical or rounded surface (of the metatarsal bones) comes close to a shallow cavity (of the proximal phalanges). The region of skin directly below the joints forms the ball of the foot."
+          },
+          {
+            "type": "p",
+            "text": "The ligaments are the plantar and two collateral."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Movements",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The movements permitted in the metatarsophalangeal joints are flexion, extension, abduction, adduction and circumduction."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q119216715",
+          "name": "metatarsal bone"
+        },
+        {
+          "wikidata": "Q383204",
+          "name": "Plantar aponeurosis",
+          "ids": [
+            "plantar-aponeurosis-left",
+            "plantar-aponeurosis-right"
+          ]
+        },
+        {
+          "wikidata": "Q28843368",
+          "name": "proximal phalanx of foot"
+        }
+      ]
+    }
+  }
+}

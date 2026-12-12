@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "id": "Q975459",
+  "name": "Vastus lateralis muscle",
+  "structures": [
+    "vastus-lateralis-muscle-left",
+    "vastus-lateralis-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Vastus lateralis muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Vastus_lateralis_muscle&oldid=1282030801",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Vastus_lateralis_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1282030801,
+      "revisionDate": "2025-03-23T21:51:47Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q975459",
+      "url": "https://www.wikidata.org/w/index.php?title=Q975459&oldid=2575071437",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575071437,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The vastus lateralis, also called the vastus externus, is the largest and most powerful part of the quadriceps femoris, a muscle in the thigh. Together with other muscles of the quadriceps group, it serves to extend the knee joint, moving the lower leg forward. It arises from a series of flat, broad tendons attached to the femur, and attaches to the outer border of the patella. It ultimately joins with the other muscles that make up the quadriceps in the quadriceps tendon, which travels over the knee to connect to the tibia. The vastus lateralis is the recommended site for intramuscular injection in infants less than 7 months old and those unable to walk, with loss of muscular tone."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The vastus lateralis muscle arises from several areas of the femur, including the upper part of the intertrochanteric line; the lower, anterior borders of the greater trochanter, to the outer border of the gluteal tuberosity, and the upper half of the outer border of the linea aspera. These form an aponeurosis, a broad flat tendon that covers the upper three-quarters of the muscle. From the inner surface of the aponeurosis, many muscle fibers originate. Some additional fibers arise from the tendon of the gluteus maximus muscle, and from the septum between the vastus lateralis and short head of the biceps femoris."
+          },
+          {
+            "type": "p",
+            "text": "The fibers form a large fleshy mass, attached to a second strong aponeurosis, placed on the deep surface of the lower part of the muscle. This lower aponeurosis becomes contracted and thickened into a flat tendon that attaches to the outer border of the patella, and subsequently joins with the quadriceps femoris tendon, expanding the capsule of the knee-joint."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The vastus lateralis muscle is innervated by the muscular branches of the femoral nerve (L2, L3, and L4)."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q5600920",
+          "name": "greater trochanter"
+        },
+        {
+          "wikidata": "Q6495624",
+          "name": "Lateral femoral intermuscular septum",
+          "ids": [
+            "lateral-femoral-intermuscular-septum-left",
+            "lateral-femoral-intermuscular-septum-right"
+          ]
+        },
+        {
+          "wikidata": "Q51880143",
+          "name": "lateral lip of linea aspera of femur"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q229081",
+          "name": "Patella",
+          "ids": [
+            "patella-left",
+            "patella-right"
+          ]
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792861",
+          "name": "extension of the knee joint"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q66542235",
+          "name": "vastus lateralis branch of femoral nerve"
+        }
+      ]
+    }
+  }
+}

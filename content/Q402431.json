@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "id": "Q402431",
+  "name": "Tragus",
+  "structures": [
+    "tragus-left",
+    "tragus-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Tragus (ear)",
+      "url": "https://en.wikipedia.org/w/index.php?title=Tragus_(ear)&oldid=1291584851",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Tragus_(ear)&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1291584851,
+      "revisionDate": "2025-05-22T04:42:22Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The tragus is a small pointed eminence of the external ear, situated in front of the concha, and projecting backward over the meatus. It also is the name of hair growing at the entrance of the ear. Its name comes from the Ancient Greek tragos (τράγος), meaning 'goat', and is descriptive of its general covering on its under surface with a tuft of hair, resembling a goat's beard. The nearby antitragus projects forwards and upwards."
+          },
+          {
+            "type": "p",
+            "text": "Because the tragus faces rearwards, it aids in collecting sounds from behind. These sounds are delayed more than sounds arriving from the front, assisting the brain to sense front vs. rear sound sources."
+          },
+          {
+            "type": "p",
+            "text": "In a positive fistula test (for the presence of a fistula from cholesteatoma to the labyrinth), pressure on the tragus causes vertigo or eye deviation by inducing movement of perilymph."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

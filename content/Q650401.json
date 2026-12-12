@@ -1,0 +1,280 @@
+{
+  "version": 1,
+  "id": "Q650401",
+  "name": "Parathyroid glands",
+  "structures": [
+    "parathyroid-glands"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Parathyroid gland",
+      "url": "https://en.wikipedia.org/w/index.php?title=Parathyroid_gland&oldid=1389443010",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Parathyroid_gland&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1389443010,
+      "revisionDate": "2026-12-03T19:23:13Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Parathyroid glands",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Parathyroid_glands&oldid=9932409",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Parathyroid_glands&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 9932409,
+      "revisionDate": "2024-12-08T14:17:45Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q650401",
+      "url": "https://www.wikidata.org/w/index.php?title=Q650401&oldid=2576324572",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2576324572,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Parathyroid glands are small endocrine glands in the neck of humans and other tetrapods. Humans usually have four parathyroid glands, located on the back of the thyroid gland in variable locations. The parathyroid gland produces and secretes parathyroid hormone in response to low blood calcium, which plays a key role in regulating the amount of calcium in the blood and within the bones."
+          },
+          {
+            "type": "p",
+            "text": "Parathyroid glands share a similar blood supply, venous drainage, and lymphatic drainage to the thyroid glands. Parathyroid glands are derived from the epithelial lining of the third and fourth pharyngeal pouches, with the superior glands arising from the fourth pouch and the inferior glands arising from the higher third pouch. The relative position of the inferior and superior glands, which are named according to their final location, changes because of the migration of embryological tissues."
+          },
+          {
+            "type": "p",
+            "text": "Hyperparathyroidism and hypoparathyroidism, characterized by alterations in the blood calcium levels and bone metabolism, are states of either surplus or deficient parathyroid function."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Parathyroid glands are small endocrine glands in the neck of humans and all tetrapods, embedded in the posterior surface of the thyroid glands."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The parathyroid glands are two pairs of glands usually positioned behind the left and right lobes of the thyroid. Each gland is a yellowish-brown flat ovoid that resembles a lentil seed, usually about 6 mm long and 3 to 4 mm wide, and 1 to 2 mm anteroposteriorly. There are typically four parathyroid glands. The two parathyroid glands on each side which are positioned higher are called the superior parathyroid glands, while the lower two are called the inferior parathyroid glands. Healthy parathyroid glands generally weigh about 30 mg in men and 35 mg in women. These glands are not visible or able to be felt during examination of the neck."
+          },
+          {
+            "type": "p",
+            "text": "Each parathyroid vein drains into the superior, middle and inferior thyroid veins. The superior and middle thyroid veins drain into the internal jugular vein, and the inferior thyroid vein drains into the brachiocephalic vein."
+          },
+          {
+            "type": "h",
+            "text": "Microanatomy"
+          },
+          {
+            "type": "p",
+            "text": "The parathyroid glands are named for their proximity to the thyroid—and serve a completely different role than the thyroid gland. The parathyroid glands are quite easily recognizable from the thyroid as they have densely packed cells, in contrast with the follicular structure of the thyroid. Two unique types of cells are present in the parathyroid gland:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Chief cells, which synthesize and release parathyroid hormone. These cells are small, and appear dark when loaded with parathyroid hormone, and clear when the hormone has been secreted, or in their resting state.",
+              "Oxyphil cells, which are lighter in appearance and increase in number with age, have an unknown function."
+            ]
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "There are two pairs of parathyroid glands, just behind the thyroid glands. Each gland is about 6 mm long and 3–4 mm wide. Parathyroid glands get their blood supply from the inferior thyroid arteries."
+          }
+        ]
+      }
+    },
+    "lymphaticDrainage": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Lymphatic drainage",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Lymphatic vessels from the parathyroid glands drain into deep cervical lymph nodes and paratracheal lymph nodes."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In the early development of the human embryo, a series of five pharyngeal arches and four pharyngeal pouches form that give rise to the face, neck, and surrounding structures. The pouches are numbered such that the first pouch is the closest to the top of the embryo's head and the fourth is the farthest from it. The parathyroid glands originate from the interaction of the endoderm of the third and fourth pouch and neural crest mesenchyme. The position of the glands reverses during embryological development. The pair of glands which is ultimately inferior develops from the third pouch with the thymus, whereas the pair of glands which is ultimately superior develops from the fourth pouch. During embryological development, the thymus migrates downward, dragging the inferior glands with it. The superior pair are not dragged downward by the fourth pouch to the same degree. The glands are named after their final, not embryological, positions. Since the thymus's ultimate destination is in the mediastinum of the chest, it is occasionally possible to have ectopic parathyroids derived from the third pouch within the chest cavity if they fail to detach in the neck."
+          },
+          {
+            "type": "p",
+            "text": "Parathyroid development is regulated by a number of genes, including those coding for several transcription factors."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The parathyroid glands are variable in number: three or more small glands, and can usually be located on the posterior surface of the thyroid gland. Occasionally, some individuals may have six, eight, or even more parathyroid glands. Rarely, the parathyroid glands may be within the thyroid gland itself, the chest, or even the thymus."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The major function of the parathyroid glands is to maintain the body's calcium and phosphate levels within a very narrow range, so that the nervous and muscular systems can function properly. The parathyroid glands do this by secreting parathyroid hormone (PTH)."
+          },
+          {
+            "type": "p",
+            "text": "Parathyroid hormone (also known as parathormone) is a small protein that takes part in the control of calcium and phosphate homeostasis, as well as bone physiology. Parathyroid hormone has effects antagonistic to those of calcitonin."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Calcium. PTH increases blood calcium levels by directly stimulating osteoblasts and thereby indirectly stimulating osteoclasts (through RANK/RANKL mechanism) to break down bone and release calcium. PTH increases gastrointestinal calcium absorption by activating vitamin D, and promotes calcium conservation (reabsorption) by the kidneys.",
+              "Phosphate. PTH is the major regulator of serum phosphate concentrations via actions on the kidney. It is an inhibitor of proximal tubular reabsorption of phosphorus. Through activation of vitamin D intestinal absorption of phosphate is increased."
+            ]
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "These glands produce parathyroid hormones (PTH). This has an important role in controlling the amount of calcium in blood and bones. Calcium is an important element in our body: it is the only element with its own control system (the parathyroid glands)."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Disorders",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Parathyroid disease is conventionally divided into states where the parathyroid is overactive (hyperparathyroidism), and states where the parathyroid is under- or hypoactive (hypoparathyroidism). Both states are characterised by their symptoms, which relate to the excess or deficiency of parathyroid hormone in the blood."
+          },
+          {
+            "type": "h",
+            "text": "Hyperparathyroidism"
+          },
+          {
+            "type": "h",
+            "text": "Primary"
+          },
+          {
+            "type": "p",
+            "text": "Hyperparathyroidism is the state in which there is excess parathyroid hormone circulating in the blood. This may cause bone pain and tenderness, due to increased bone resorption. With increased circulating calcium, there may be other symptoms associated with hypercalcemia, most commonly dehydration. Hyperparathyroidism is most commonly caused by a benign proliferation of chief cells in one parathyroid gland, and rarely in MEN syndrome. This is known as primary hyperparathyroidism, which is generally managed by surgical removal of the abnormal parathyroid gland."
+          },
+          {
+            "type": "h",
+            "text": "Secondary"
+          },
+          {
+            "type": "p",
+            "text": "Renal disease may lead to hyperparathyroidism. When too much calcium is lost from the blood via urination, there is a compensation by the parathyroid, and parathyroid hormone is released. The glands enlarge (hypertrophy) to synthesize more parathyroid hormone. This is known as secondary hyperparathyroidism."
+          },
+          {
+            "type": "h",
+            "text": "Tertiary"
+          },
+          {
+            "type": "p",
+            "text": "If secondary hyperparathyroidism persists over months, the parathyroid tissue may become unresponsive to the blood calcium levels, and begin to autonomously release parathyroid hormone. This is known as tertiary hyperparathyroidism."
+          },
+          {
+            "type": "h",
+            "text": "Hypoparathyroidism"
+          },
+          {
+            "type": "p",
+            "text": "The state of decreased parathyroid activity is known as hypoparathyroidism. This is most commonly associated with damage to the glands or their blood supply during thyroid surgery – it may be associated with rarer genetic syndromes such as DiGeorge syndrome, which is inherited as an autosomal dominant syndrome. Hypoparathyroidism will occur after surgical removal of the parathyroid glands."
+          },
+          {
+            "type": "p",
+            "text": "Occasionally, an individual's tissues are resistant to the effects of parathyroid hormone. This is known as pseudohypoparathyroidism. In this case, the parathyroid glands are fully functional. However, the hormone itself is not able to function, resulting in a decrease in blood calcium levels. Pseudohypoparathyroidism is often associated with the genetic condition Albright's hereditary osteodystrophy. Pseudo-pseudohypoparathyroidism, one of the longest words in the English language, is used to describe an individual with Albright's hereditary osteodystrophy with normal parathyroid hormone and serum calcium levels."
+          },
+          {
+            "type": "p",
+            "text": "Hypoparathyroidism may present with symptoms associated with decreased calcium, and is generally treated with Vitamin D analogues."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q488711",
+          "name": "Inferior thyroid artery",
+          "ids": [
+            "inferior-thyroid-artery-left",
+            "inferior-thyroid-artery-right"
+          ]
+        }
+      ]
+    },
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q7643681",
+          "name": "Superior thyroid vein",
+          "ids": [
+            "superior-thyroid-vein-left",
+            "superior-thyroid-vein-right"
+          ]
+        }
+      ]
+    },
+    "lymphaticDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q7242186",
+          "name": "Pretracheal lymph nodes"
+        }
+      ]
+    }
+  }
+}

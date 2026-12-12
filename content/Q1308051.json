@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "id": "Q1308051",
+  "name": "Popliteus muscle",
+  "structures": [
+    "popliteus-muscle-left",
+    "popliteus-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Popliteus muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Popliteus_muscle&oldid=1380881418",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Popliteus_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1380881418,
+      "revisionDate": "2026-10-18T14:34:35Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1308051",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1308051&oldid=2575071940",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575071940,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The popliteus muscle in the leg is used for unlocking the knees when walking, by laterally rotating the femur on the tibia during the closed chain portion of the gait cycle (one with the foot in contact with the ground). In open chain movements (when the involved limb is not in contact with the ground), the popliteus muscle medially rotates the tibia on the femur. It is also used when sitting down and standing up. It is the only muscle in the posterior (back) compartment of the lower leg that acts just on the knee and not on the ankle. The gastrocnemius muscle acts on both joints."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The popliteus muscle originates from the lateral surface of the lateral condyle of the femur by a rounded tendon. Its fibers pass downward and medially. It inserts onto the posterior surface of tibia, above the soleal line. The popliteus tendon runs beneath the lateral collateral ligament and tendon of biceps femoris. The muscle also runs above the lateral meniscus but has no connection with the meniscus in 45% of the cases, but has strong connection with it in 17.5% of the cases. Therefore, popliteus muscle is extrasynovial, extra-articular, and intracapsular."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The popliteus muscle is supplied by the tibial nerve, from spinal roots L5 and S1."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "There is sometimes an additional head from the sesamoid bone in the lateral (outer) head of the gastrocnemius muscle."
+          },
+          {
+            "type": "p",
+            "text": "Rarely an additional inconstant muscle; the popliteus minor is seen. It originates from the femur on the inner side of the plantaris muscle and inserts into the posterior ligament of the knee-joint."
+          },
+          {
+            "type": "p",
+            "text": "Peroneotibialis, 14% of population. Origin is inner side of the head of the fibula, insertion into the upper end of the oblique line of the tibia, it lies beneath the popliteus."
+          },
+          {
+            "type": "p",
+            "text": "Another variant, the cyamella, is a small sesamoid bone embedded in the tendon of the popliteus muscle. It is rarely seen in humans, with prevalence rates from 0.57–1.8%, but has been described more often in other primates and certain other animals."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The popliteus assists in flexing the leg upon the thigh; when the leg is flexed, it will rotate the tibia inward."
+          },
+          {
+            "type": "p",
+            "text": "It is especially called into action at the beginning of the act of bending the knee, in as much as it produces the slight inward rotation of the tibia, which is essential in the early stage of this movement."
+          },
+          {
+            "type": "p",
+            "text": "When the knee is in full extension, the femur slightly medially rotates on the tibia to lock the knee joint in place. Popliteus is often referred to as the \"Key\" to unlocking the knee since it begins knee flexion by laterally rotating the femur on the tibia."
+          },
+          {
+            "type": "p",
+            "text": "Popliteus is also attached to the lateral meniscus in the knee and draws it posteriorly during knee flexion to prevent crushing the meniscus between the tibia and femur as the knee flexes."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q66572514",
+          "name": "groove for popliteus"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q66526560",
+          "name": "posterior surface of tibia"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792851",
+          "name": "flexion of the knee joint"
+        },
+        {
+          "wikidata": "Q28792906",
+          "name": "medial rotation of the tibia at the knee joint"
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q66535635",
+          "name": "subpopliteal recess"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "id": "Q14413567",
+  "name": "Corpus spongiosum of penis",
+  "structures": [
+    "corpus-spongiosum-of-penis"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Corpus spongiosum",
+      "url": "https://en.wikipedia.org/w/index.php?title=Corpus_spongiosum&oldid=1381059779",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Corpus_spongiosum&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1381059779,
+      "revisionDate": "2026-10-19T19:17:11Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Corpus spongiosum (penis)",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Corpus_spongiosum_(penis)&oldid=10153007",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Corpus_spongiosum_(penis)&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10153007,
+      "revisionDate": "2025-03-25T21:07:08Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The corpus spongiosum is the mass of spongy tissue surrounding the male urethra within the penis. It is also called the corpus cavernosum urethrae in older texts."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The corpus spongiosum is the mass of spongy tissue surrounding the male urethra within the penis. It is also called the corpus cavernosum urethrae in older texts."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The proximal part of the corpus spongiosum is expanded to form the urethral bulb, and lies in apposition with the inferior fascia of the urogenital diaphragm, from which it receives a fibrous investment."
+          },
+          {
+            "type": "p",
+            "text": "The urethra enters the bulb nearer to the superior than to the inferior surface. On the latter there is a median sulcus (groove), from which a thin fibrous septum (wall) projects into the substance of the bulb and divides it imperfectly into two lateral lobes or hemispheres."
+          },
+          {
+            "type": "p",
+            "text": "The portion of the corpus spongiosum in front of the bulb lies in a groove on the under surface of the conjoined corpora cavernosa penis. It is cylindrical in form and tapers slightly from behind forward. Its anterior end is expanded in the form of an obtuse cone, flattened from above downward. This expansion, termed the glans penis, is moulded on the rounded ends of the corpus cavernosum penis, extending further on their upper than on their lower surfaces."
+          },
+          {
+            "type": "p",
+            "text": "At the summit of the glans is the slit-like vertical opening known as the external urethral orifice, or the urinary meatus."
+          },
+          {
+            "type": "p",
+            "text": "The circumference of the base of the glans forms a rounded projecting border, the corona of glans penis, overhanging a deep retroglandular sulcus, behind which is the neck of the penis."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The function of the corpus spongiosum in erection is to prevent the urethra from pinching closed, thereby maintaining the urethra as a viable channel for ejaculation. To do this, the corpus spongiosum remains pliable during erection while the corpora cavernosa penis become engorged with blood."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

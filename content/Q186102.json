@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "id": "Q186102",
+  "name": "Zygomatic bone",
+  "structures": [
+    "zygomatic-bone-left",
+    "zygomatic-bone-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Zygomatic bone",
+      "url": "https://en.wikipedia.org/w/index.php?title=Zygomatic_bone&oldid=1388652055",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Zygomatic_bone&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1388652055,
+      "revisionDate": "2026-11-29T06:04:06Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Zygomatic bone",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Zygomatic_bone&oldid=10604137",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Zygomatic_bone&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10604137,
+      "revisionDate": "2025-10-31T16:56:55Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q186102",
+      "url": "https://www.wikidata.org/w/index.php?title=Q186102&oldid=2575074594",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575074594,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In the human skull, the zygomatic bone (from Ancient Greek: ζῠγόν, romanized: zugón, lit. 'yoke'), also called cheekbone or malar bone, is a paired irregular bone, situated at the upper and lateral part of the face and forming part of the lateral wall and floor of the orbit, of the temporal fossa and the infratemporal fossa. It presents a malar and a temporal surface; four processes (the frontosphenoidal, orbital, maxillary, and temporal), and four borders."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The zygomatic bone (cheekbone or malar bone) is a paired facial bone in the upper side of the face. It shows as the prominence of the cheek. The zygomatic one forms the floor of the eye orbit."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Surfaces"
+          },
+          {
+            "type": "p",
+            "text": "The malar surface is convex and perforated near its center by a small aperture, the zygomaticofacial foramen, for the passage of the zygomaticofacial nerve and vessels; below this foramen is a slight elevation, which gives origin to the zygomaticus muscle."
+          },
+          {
+            "type": "p",
+            "text": "The temporal surface, directed posteriorly and medially, is concave, presenting medially a rough, triangular area, for articulation with the maxilla (articular surface), and laterally a smooth, concave surface, the upper part of which forms the anterior boundary of the temporal fossa, the lower a part of the infratemporal fossa. Near the center of this surface is the zygomaticotemporal foramen for the transmission of the zygomaticotemporal nerve."
+          },
+          {
+            "type": "p",
+            "text": "The orbital surface forms the lateral part and some of the inferior part of the bony orbit. The zygomatic nerve passes through the zygomatic-orbital foramen on this surface. The lateral palpebral ligament attaches to a small protuberance called the orbital tubercle."
+          },
+          {
+            "type": "h",
+            "text": "Processes"
+          },
+          {
+            "type": "p",
+            "text": "Each zygomatic bone is diamond-shaped and composed of three processes with similarly named associated bony articulations: frontal, temporal, and maxillary. Each process of the zygomatic bone forms important structures of the skull."
+          },
+          {
+            "type": "p",
+            "text": "The orbital surface of the frontal process of the zygomatic bone forms the anterior lateral orbital wall, with usually a small paired foramen, the zygomaticofacial foramen opening on its lateral surface. The temporal process of the zygomatic bone forms the zygomatic arch along with the zygomatic process of the temporal bone, with a paired zygomaticotemporal foramen present on the medial deep surface of the bone. The orbital surface of the maxillary process of the zygomatic bone forms a part of the infraorbital rim and a small part of the anterior part of the lateral orbital wall."
+          },
+          {
+            "type": "h",
+            "text": "Orbital process"
+          },
+          {
+            "type": "p",
+            "text": "The orbital process is a thick, strong plate, projecting backward and medialward from the orbital margin. Its antero-medial surface forms, by its junction with the orbital surface of the maxilla and with the great wing of the sphenoid, part of the floor and lateral wall of the orbit. On it are seen the orifices of two canals, the zygomatico-orbital foramina; one of these canals opens into the temporal fossa, the other on the malar surface of the bone; the former transmits the zygomaticotemporal, the latter the zygomaticofacial nerve."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Its postero-lateral surface, smooth and convex, forms parts of the temporal and infratemporal fossae.",
+              "Its anterior margin, smooth and rounded, is part of the circumference of the orbit.",
+              "Its superior margin, rough, and directed horizontally, articulates with the frontal bone behind the zygomatic process.",
+              "Its posterior margin is serrated for articulation, with the great wing of the sphenoid and the orbital surface of the maxilla."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "At the angle of junction of the sphenoidal and maxillary portions, a short, concave, non-articular part is generally seen; this forms the anterior boundary of the inferior orbital fissure: occasionally, this non-articular part is absent, the fissure then being completed by the junction of the maxilla and sphenoid, or by the interposition of a small sutural bone in the angular interval between them."
+          },
+          {
+            "type": "h",
+            "text": "Borders"
+          },
+          {
+            "type": "p",
+            "text": "The antero-superior or orbital border is smooth, concave, and forms a considerable part of the circumference of the orbit."
+          },
+          {
+            "type": "p",
+            "text": "The antero-inferior or maxillary border is rough, and bevelled at the expense of its inner table, to articulate with the maxilla; near the orbital margin it gives origin to the quadratus labii superioris."
+          },
+          {
+            "type": "p",
+            "text": "The postero-superior or temporal border, curved like an italic letter f, is continuous above with the commencement of the temporal line, and below with the upper border of the zygomatic arch; the temporal fascia is attached to it."
+          },
+          {
+            "type": "p",
+            "text": "The postero-inferior or zygomatic border affords attachment by its rough edge to the masseter."
+          },
+          {
+            "type": "h",
+            "text": "Articulations"
+          },
+          {
+            "type": "p",
+            "text": "The zygomatic bone articulates with the frontal bone, sphenoid bone, and paired temporal bones, and maxillary bones."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The zygomatic bone is generally described as ossifying from three centers—one for the malar and two for the orbital portion; these appear about the eighth week and fuse about the fifth month of fetal life."
+          },
+          {
+            "type": "p",
+            "text": "Mall describes it as being ossified from one center which appears just beneath and to the lateral side of the orbit."
+          },
+          {
+            "type": "p",
+            "text": "After birth, the bone is sometimes divided by a horizontal suture into an upper larger, and a lower smaller division."
+          },
+          {
+            "type": "p",
+            "text": "In some hominins the zygomatic bone consisted of two parts, an orbital and a malar."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q16295",
+          "name": "Frontal bone",
+          "ids": [
+            "frontal-bone"
+          ]
+        },
+        {
+          "wikidata": "Q182895",
+          "name": "Maxilla",
+          "ids": [
+            "maxilla-left",
+            "maxilla-right"
+          ]
+        },
+        {
+          "wikidata": "Q16321",
+          "name": "Sphenoid bone",
+          "ids": [
+            "sphenoid-bone"
+          ]
+        },
+        {
+          "wikidata": "Q16313",
+          "name": "Temporal bone",
+          "ids": [
+            "temporal-bone-left",
+            "temporal-bone-right"
+          ]
+        }
+      ]
+    }
+  }
+}

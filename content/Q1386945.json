@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "id": "Q1386945",
+  "name": "Fibularis longus muscle",
+  "structures": [
+    "fibularis-longus-muscle-left",
+    "fibularis-longus-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Fibularis longus",
+      "url": "https://en.wikipedia.org/w/index.php?title=Fibularis_longus&oldid=1360659007",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Fibularis_longus&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1360659007,
+      "revisionDate": "2026-06-22T20:39:34Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1386945",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1386945&oldid=2575071743",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575071743,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In human anatomy, the fibularis longus (also known as peroneus longus) is a superficial muscle in the lateral compartment of the leg. It acts to tilt the sole away from the midline of the body (eversion) and to extend the foot downward away from the body (plantar flexion) at the ankle."
+          },
+          {
+            "type": "p",
+            "text": "The fibularis longus is the longest and most superficial of the three fibularis (peroneus) muscles. At its upper end, it is attached to the head of the fibula, and its \"belly\" runs down along most of this bone. The muscle becomes a tendon that wraps around and behind the lateral malleolus of the ankle, then continues under the foot to attach to the medial cuneiform and first metatarsal. It is supplied by the superficial fibular nerve."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The fibularis longus arises from the head and upper two-thirds of the lateral, or outward, surface of the fibula, from the deep surface of the fascia, and from the connective tissue between it and the muscles on the front and back of the leg. It is occasionally also connected by a few fibers from the lateral condyle of the tibia. Between the muscle's attachments to the head and body of the fibula, there is a gap through which the common fibular nerve passes to the front of the leg."
+          },
+          {
+            "type": "p",
+            "text": "The muscle ends in a long tendon, which runs behind the lateral malleolus of the ankle in a groove that it shares with the tendon of the fibularis brevis; the groove is converted into a canal by the superior fibular retinaculum, and the tendons in it are contained in a common mucous sheath."
+          },
+          {
+            "type": "p",
+            "text": "The tendon then extends forward at an angle across the lateral side of the foot, below the fibular trochlea and the tendon of the fibularis brevis, and under cover of the inferior fibular retinaculum. It crosses the lateral side of the cuboid and then runs underneath the cuboid in a groove that is converted into a canal by the long plantar ligament. The tendon then crosses the sole at an angle and inserts into the lateral side of the base of the first metatarsal and the lateral side of the medial cuneiform. Occasionally, it also sends a slip to the base of the second metatarsal."
+          },
+          {
+            "type": "p",
+            "text": "The tendon changes direction at two points: first, behind the lateral malleolus; second, on the cuboid bone. In both of these locations, the tendon is thickened. At the cuboid, a fibrocartilaginous sesamoid (sometimes a sesamoid bone) usually develops in the substance of the tendon."
+          },
+          {
+            "type": "p",
+            "text": "The fibularis longus muscle is supplied by the superficial fibular nerve, which arises from the fifth lumbar and first sacral roots of the spinal cord."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The fibularis longus, together with the fibularis brevis and the tibialis posterior, extend the foot downward away from the body at the ankle (plantar flexion). It opposes the tibialis anterior and the fibularis tertius, which pull the foot upward toward the body (dorsiflexion)."
+          },
+          {
+            "type": "p",
+            "text": "The fibularis longus also tilts the sole away from the midline of the body (eversion). Because of the angle at which it crosses the sole, it plays an important role in maintaining the transverse arch of the foot."
+          },
+          {
+            "type": "p",
+            "text": "Together, the fibularis muscles help to steady the leg upon the foot, especially in standing on one leg."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q4771369",
+          "name": "Anterior ligament of fibular head",
+          "ids": [
+            "anterior-ligament-of-fibular-head-left",
+            "anterior-ligament-of-fibular-head-right"
+          ]
+        },
+        {
+          "wikidata": "Q5689371",
+          "name": "head of fibula"
+        },
+        {
+          "wikidata": "Q3686401",
+          "name": "lateral condyle of tibia"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1884889",
+          "name": "Medial cuneiform bone",
+          "ids": [
+            "medial-cuneiform-bone-left",
+            "medial-cuneiform-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q7443737",
+          "name": "Second metatarsal bone",
+          "ids": [
+            "second-metatarsal-bone-left",
+            "second-metatarsal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q66574035",
+          "name": "tuberosity of first metatarsal bone"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792947",
+          "name": "plantar flexion the ankle"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q3088602",
+          "name": "Superficial fibular nerve",
+          "ids": [
+            "superficial-fibular-nerve-left",
+            "superficial-fibular-nerve-right"
+          ]
+        }
+      ]
+    }
+  }
+}

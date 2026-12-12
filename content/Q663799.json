@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "id": "Q663799",
+  "name": "Popliteal fossa",
+  "structures": [
+    "popliteal-fossa-left",
+    "popliteal-fossa-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Popliteal fossa",
+      "url": "https://en.wikipedia.org/w/index.php?title=Popliteal_fossa&oldid=1338086809",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Popliteal_fossa&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1338086809,
+      "revisionDate": "2026-02-13T04:09:15Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The popliteal fossa (also referred to as hough or kneepit in analogy to the cubital fossa) is a shallow depression located at the back of the knee joint. The bones of the popliteal fossa are the femur and the tibia. Like other flexion surfaces of large joints (groin, armpit, cubital fossa and essentially the anterior part of the neck), it is an area where blood vessels and nerves pass relatively superficially, and with an increased number of lymph nodes."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Boundaries"
+          },
+          {
+            "type": "p",
+            "text": "The boundaries of the fossa are:"
+          },
+          {
+            "type": "h",
+            "text": "Roof"
+          },
+          {
+            "type": "p",
+            "text": "Moving from superficial to deep structures, the roof is formed by:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "the skin.",
+              "the superficial fascia. This contains the small saphenous vein, the terminal branch of the posterior cutaneous nerve of the thigh, posterior division of the medial cutaneous nerve, lateral sural cutaneous nerve, and medial sural cutaneous nerve.",
+              "the popliteal fascia."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Floor"
+          },
+          {
+            "type": "p",
+            "text": "The floor is formed by:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "the popliteal surface of the femur.",
+              "the capsule of the knee joint and the oblique popliteal ligament.",
+              "strong fascia covering the popliteus muscle."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Contents"
+          },
+          {
+            "type": "p",
+            "text": "Structures within the popliteal fossa include, (from superficial to deep):"
+          },
+          {
+            "type": "list",
+            "items": [
+              "tibial nerve",
+              "common fibular nerve (also known as the common peroneal nerve)",
+              "popliteal vein",
+              "popliteal artery, a continuation of the femoral artery",
+              "small saphenous vein (termination)",
+              "Popliteal lymph nodes and vessels"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "It is of note that the common fibular nerve also begins at the superior angle of the popliteal fossa."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

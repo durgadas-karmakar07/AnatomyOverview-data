@@ -1,0 +1,243 @@
+{
+  "version": 1,
+  "id": "Q54393",
+  "name": "Hamate bone",
+  "structures": [
+    "hamate-bone-left",
+    "hamate-bone-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Hamate bone",
+      "url": "https://en.wikipedia.org/w/index.php?title=Hamate_bone&oldid=1377891059",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Hamate_bone&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1377891059,
+      "revisionDate": "2026-10-01T19:52:57Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q54393",
+      "url": "https://www.wikidata.org/w/index.php?title=Q54393&oldid=2575072570",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575072570,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The hamate bone (from Latin hamatus, 'hooked'), or unciform bone (from Latin uncus, 'hook'), Latin os hamatum and occasionally abbreviated as just hamatum, is a bone in the human wrist readily distinguishable by its wedge shape and a hook-like process (\"hamulus\") projecting from its palmar surface."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The hamate is an irregularly shaped carpal bone found within the hand. The hamate is found within the distal row of carpal bones, and abuts the metacarpals of the little finger and ring finger."
+          },
+          {
+            "type": "p",
+            "text": "Adjacent to the hamate on the ulnar side, and slightly proximal and ulnar to it, is the pisiform bone. Adjacent on the radial side is the capitate, and proximal is the lunate bone."
+          },
+          {
+            "type": "p",
+            "text": "Hamate fractures are common in athletes who handle sticks or clubs, such as baseball players, golfers, and tennis players."
+          },
+          {
+            "type": "h",
+            "text": "Surfaces"
+          },
+          {
+            "type": "p",
+            "text": "The hamate bone has six surfaces:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The superior part, of the apex of the wedge, is narrow, convex, smooth, and articulates with the lunate.",
+              "The inferior articulates with the fourth and fifth metacarpal bones, by concave facets which are separated by a ridge.",
+              "The dorsal is triangular and rough for ligamentous attachment.",
+              "The palmar presents, at its lower and ulnar side, a curved, hook-like process, the hamulus, directed forward and laterally.",
+              "The medial articulates with the triangular bone by an oblong facet, cut obliquely from above, downward and medialward.",
+              "The lateral articulates with the capitate by its upper and posterior part, the remaining portion being rough, for the attachment of ligaments."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Hook"
+          },
+          {
+            "type": "p",
+            "text": "The hook of hamate (Latin: hamulus) is found at the proximal, ulnar side of the hamate bone. The hook is a curved, hook-like process that projects 1–2 mm distally and radially. The ulnar nerve hooks around the hook of hamate as it crosses towards the medial side of hand."
+          },
+          {
+            "type": "p",
+            "text": "The hook forms the ulnar border of the carpal tunnel, and the radial border for Guyon's canal. Numerous structures attach to it, including ligaments from the pisiform, the transverse carpal ligament, and the tendon of flexor carpi ulnaris."
+          },
+          {
+            "type": "p",
+            "text": "Its medial surface gives origin to the flexor digiti minimi brevis and opponens digiti minimi; its lateral side is grooved for the passage of the flexor tendons into the palm of the hand."
+          },
+          {
+            "type": "h",
+            "text": "Other animals"
+          },
+          {
+            "type": "p",
+            "text": "The bone is also found in many other mammals, and is homologous with the \"fourth distal carpal\" of reptiles and amphibians."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The ossification of the hamate starts at the sixth month of life on average. The said bone does not fully ossify until about the 15th year of life."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The carpal bones function as a unit to provide a bony superstructure for the hand. It forms a concave palmar arch that helps create the carpal tunnel and acts as an attachment site for ligaments and muscles involved in grip and muscle control. The flexor retinaculum of the hand and muscles of the hypothenar eminence attach to the hook of the hamate, which helps to stabilize the ulnar border of the carpal tunnel and form Guyon's Canal."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The hamate bone is the bone most commonly fractured when a golfer hits the ground hard with a golf club on the downswing or a hockey player hits the ice with a slap shot. The fracture is usually a hairline fracture, commonly missed on normal X-rays. Symptoms are pain aggravated by gripping, tenderness over the hamate and symptoms of irritation of the ulnar nerve. This is characterized by numbness and weakness of the fifth digit with partial involvement of the fourth digit as well, the \"ulnar 1½ fingers\"."
+          },
+          {
+            "type": "p",
+            "text": "The hook of hamate is particularly prone to fracture-related complications such as non-union due to its tenuous blood supply."
+          },
+          {
+            "type": "p",
+            "text": "It is also a common injury in baseball players. Several professional baseball players have had the bone removed during the course of their careers. This condition has been called \"Wilson's Wrist\"."
+          },
+          {
+            "type": "p",
+            "text": "The calcification of the hamate bone is seen on X-rays during puberty and is sometimes used in orthodontics to determine if an adolescent patient is suitable for orthognathic intervention (i.e. before or at their growth spurt)."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q752369",
+          "name": "Capitate bone",
+          "ids": [
+            "capitate-bone-left",
+            "capitate-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q114166349",
+          "name": "Capitohamate interosseous ligament",
+          "ids": [
+            "capitohamate-interosseous-ligament-left",
+            "capitohamate-interosseous-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q5298769",
+          "name": "Dorsal carpometacarpal ligaments",
+          "ids": [
+            "dorsal-carpometacarpal-ligaments-left",
+            "dorsal-carpometacarpal-ligaments-right"
+          ]
+        },
+        {
+          "wikidata": "Q724563",
+          "name": "Fifth metacarpal bone",
+          "ids": [
+            "fifth-metacarpal-bone-left",
+            "fifth-metacarpal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q724569",
+          "name": "Fourth metacarpal bone",
+          "ids": [
+            "fourth-metacarpal-bone-left",
+            "fourth-metacarpal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q13141",
+          "name": "Lunate bone",
+          "ids": [
+            "lunate-bone-left",
+            "lunate-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q114159979",
+          "name": "Palmar capitohamate ligament",
+          "ids": [
+            "palmar-capitohamate-ligament-left",
+            "palmar-capitohamate-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q7128142",
+          "name": "Palmar carpometacarpal ligaments",
+          "ids": [
+            "palmar-carpometacarpal-ligaments-left",
+            "palmar-carpometacarpal-ligaments-right"
+          ]
+        },
+        {
+          "wikidata": "Q114154385",
+          "name": "Triquetrohamate ligament",
+          "ids": [
+            "triquetrohamate-ligament-left",
+            "triquetrohamate-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q278417",
+          "name": "Triquetrum bone",
+          "ids": [
+            "triquetrum-bone-left",
+            "triquetrum-bone-right"
+          ]
+        }
+      ]
+    }
+  }
+}

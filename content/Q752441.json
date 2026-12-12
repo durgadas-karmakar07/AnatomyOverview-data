@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "id": "Q752441",
+  "name": "Brachialis muscle",
+  "structures": [
+    "brachialis-muscle-left",
+    "brachialis-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Brachialis muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Brachialis_muscle&oldid=1369774255",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Brachialis_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1369774255,
+      "revisionDate": "2026-08-17T02:21:47Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q752441",
+      "url": "https://www.wikidata.org/w/index.php?title=Q752441&oldid=2575073096",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575073096,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The brachialis (also brachialis anticus or Casserio muscle) is a muscle in the upper arm that flexes the elbow. It lies beneath the biceps brachii, and makes up part of the floor of the region known as the cubital fossa (elbow pit). It originates from the anterior aspect of the distal humerus; it inserts onto the tuberosity of the ulna. It is innervated by the musculocutaneous nerve, and commonly also receives additional innervation from the radial nerve. The brachialis is the prime mover of elbow flexion generating about 50% more power than the biceps."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Origin"
+          },
+          {
+            "type": "p",
+            "text": "The brachialis originates from the anterior surface of the distal half of the humerus, near the insertion of the deltoid muscle, which it embraces by two angular processes. Its origin extends below to within 2.5 cm of the margin of the articular surface of the humerus at the elbow joint."
+          },
+          {
+            "type": "h",
+            "text": "Insertion"
+          },
+          {
+            "type": "p",
+            "text": "Its fibers converge to a thick tendon which is inserted into the tuberosity of the ulna, and the rough depression on the anterior surface of the coronoid process of the ulna."
+          }
+        ]
+      }
+    },
+    "bloodSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Blood supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The brachialis is supplied by muscular branches of the brachial artery and by the recurrent radial artery."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The brachialis muscle is innervated by the musculocutaneous nerve (also Casserio nerve), which runs on its superficial surface, between it and the biceps brachii. However, in 70-80% of people, the muscle has double innervation with the radial nerve (C5-T1). The divide between the two innervations is at the insertion of the deltoid."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The muscle is occasionally doubled; additional muscle slips to the supinator, pronator teres, biceps brachii, lacertus fibrosus, or radius are more rarely found."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The brachialis flexes the arm at the elbow joint. It shares this function with the biceps brachii and the brachioradialis, with the brachialis being the most powerful flexor of the forearm. Unlike the biceps, the brachialis does not insert on the radius, and does not participate in pronation and supination of the forearm."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q113500986",
+          "name": "anterior margin of humerus"
+        },
+        {
+          "wikidata": "Q66572352",
+          "name": "anterolateral surface of humerus"
+        },
+        {
+          "wikidata": "Q66572351",
+          "name": "anteromedial surface of humerus"
+        },
+        {
+          "wikidata": "Q6495623",
+          "name": "Lateral intermuscular septum of arm",
+          "ids": [
+            "lateral-intermuscular-septum-of-arm-left",
+            "lateral-intermuscular-septum-of-arm-right"
+          ]
+        },
+        {
+          "wikidata": "Q6806058",
+          "name": "Medial intermuscular septum of arm",
+          "ids": [
+            "medial-intermuscular-septum-of-arm-left",
+            "medial-intermuscular-septum-of-arm-right"
+          ]
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q727745",
+          "name": "Tuberosity of the ulna"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792089",
+          "name": "flexion of the elbow joint"
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q503643",
+          "name": "Brachial artery",
+          "ids": [
+            "brachial-artery-left",
+            "brachial-artery-right"
+          ]
+        },
+        {
+          "wikidata": "Q543450",
+          "name": "radial recurrent artery"
+        },
+        {
+          "wikidata": "Q707124",
+          "name": "Superior ulnar collateral artery",
+          "ids": [
+            "superior-ulnar-collateral-artery-left",
+            "superior-ulnar-collateral-artery-right"
+          ]
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1758126",
+          "name": "Musculocutaneous nerve",
+          "ids": [
+            "musculocutaneous-nerve-left",
+            "musculocutaneous-nerve-right"
+          ]
+        },
+        {
+          "wikidata": "Q1365325",
+          "name": "Radial nerve",
+          "ids": [
+            "radial-nerve-left",
+            "radial-nerve-right"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "id": "Q1973610",
+  "name": "Epididymis",
+  "structures": [
+    "epididymis-left",
+    "epididymis-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Epididymis",
+      "url": "https://en.wikipedia.org/w/index.php?title=Epididymis&oldid=1390067752",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Epididymis&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1390067752,
+      "revisionDate": "2026-12-07T08:02:20Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Epididymis",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Epididymis&oldid=10228185",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Epididymis&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10228185,
+      "revisionDate": "2025-05-01T02:59:50Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1973610",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1973610&oldid=2574336202",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574336202,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The epididymis (pl.: epididymides or) is an elongated tubular genital organ attached to the posterior side of each one of the two male reproductive glands, the testicles. It is a single, narrow, tightly coiled tube which, in adult humans, is about 6 to 7 centimetres (2.4 to 2.8 in) in length; uncoiled, the tube would be approximately 6 m (20 feet) long. The epididymis connects the testicle to the vas deferens in the male reproductive system. The epididymis serves as an interconnection between the multiple efferent ducts at the rear of a testicle (proximally), and the vas deferens (distally). Its primary function is the storage, maturation, and transport of sperm."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The epididymis is the part of the human male reproductive system. It is the tube that holds the testicles in place. It stretches from the back of each testicle to the van deferens."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The human epididymis is situated posterior and somewhat lateral to the testis. The epididymis is invested completely by the tunica vaginalis (which is continuous with the tunica vaginalis covering the testis)."
+          },
+          {
+            "type": "p",
+            "text": "The epididymis can be divided into three main regions:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The head (Latin: caput). The head of the epididymis receives spermatozoa via the efferent ducts of the mediastinum of the testis at the superior pole of the testis. The head is characterized histologically by a thick epithelium with long stereocilia (described below) and a little smooth muscle. It is involved in absorbing fluid to make the sperm more concentrated. The concentration of the sperm here is dilute.",
+              "The body (Latin: corpus). This has an intermediate epithelium and smooth muscle thickness.",
+              "The tail (Latin: cauda). This has the thinnest epithelium of the three regions and the greatest quantity of smooth muscle. The tail is distally continuous with (the convoluted portion of) the ductus deferens (s. vas deferens)."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Histology"
+          },
+          {
+            "type": "p",
+            "text": "The epididymis is covered by a two-layered pseudostratified epithelium. The epithelium is separated by a basement membrane from the connective tissue wall, which has smooth muscle cells. The major cell types in the epithelium are:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Principal cells: columnar cells that, with the basal cells, form the majority of the epithelium. In the caput (head) region, these cells have long stereocilia that are tuft-like extensions that project into the lumen. The stereocilia are much shorter in the cauda (tail) segment. They also secrete carnitine, sialic acid, glycoproteins, and glycerylphosphorylcholine into the lumen.",
+              "Basal cells: shorter, pyramid-shaped cells, which contact the basal lamina but taper off before their apical surfaces reach the lumen. These are thought to be undifferentiated precursors of principal cells.",
+              "Apical cells: predominantly found in the head region",
+              "Clear cells: predominant in the tail region",
+              "Intraepithelial lymphocytes: distributed throughout the tissue.",
+              "Intraepithelial macrophages"
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Stereocilia"
+          },
+          {
+            "type": "p",
+            "text": "The stereocilia of the epididymis are long cytoplasmic projections that have an actin filament backbone. These filaments have been visualized at high resolution using fluorescent phalloidin that binds to actin filaments. The stereocilia in the epididymis are non-motile. These membrane extensions increase the surface area of the cell, allowing for greater absorption and secretion. It has been shown that the epithelial sodium channel ENaC that allows the flow of Na+ ions into the cell is localized on stereocilia."
+          },
+          {
+            "type": "p",
+            "text": "Because sperm are initially non-motile as they leave the seminiferous tubules, large volumes of fluid are secreted to propel them to the epididymis. The core function of the stereocilia is to resorb 90% of this fluid as the spermatozoa start to become motile. This absorption creates a fluid current that moves the immobile sperm from the seminiferous tubules to the epididymis. Spermatozoa only reach full motility when inside a vagina, where the alkaline pH is neutralized by acidic vaginal fluids."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": "Parts",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The dinges is made up of three parts:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The head (Caput)",
+              "The body (Corpus)",
+              "The tail (Cauda)"
+            ]
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In the embryo, the epididymis develops from tissue that once formed the mesonephros, a primitive kidney found in many aquatic vertebrates. Persistence of the cranial end of the mesonephric duct will leave behind a remnant called the appendix of the epididymis. In addition, some mesonephric tubules can persist as the paradidymis, a small body caudal to the efferent ductules."
+          },
+          {
+            "type": "p",
+            "text": "The epoophoron is a homologous remnant in the female."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Role in storage of sperm and ejaculate"
+          },
+          {
+            "type": "p",
+            "text": "Spermatozoa formed in the testis enter the caput epididymidis, progress to the corpus, and finally reach the cauda region, where they are stored. Sperm entering the caput epididymidis are incomplete—they cannot swim forward (motility) nor fertilize an egg. Epididymal transit takes 2 to 6 days in humans and 10 to 13 days in rodents. During their transit in the epididymis, sperm undergo maturation processes necessary for them to acquire motility and fertility. Final maturation (capacitation) is completed in the female reproductive tract."
+          },
+          {
+            "type": "p",
+            "text": "The epididymis secretes immobilin, a large glycoprotein that is responsible for creating the viscoelastic luminal environment that serves to mechanically immobilize spermatozoa until ejaculation. Immobilin is predominantly secreted into the proximal caput epididymidis before the acquisition of the potential for sperm motility."
+          },
+          {
+            "type": "p",
+            "text": "During emission, sperm flow from the cauda epididymis (which functions as a storage reservoir) into the vas deferens where they are propelled by the peristaltic action of muscle layers in the wall of the vas deferens, and are mixed with the diluting fluids of the prostate, seminal vesicles, and other accessory glands before ejaculation (forming semen)."
+          },
+          {
+            "type": "p",
+            "text": "Contrary to popular belief, sperm are capable of causing a pregnancy even without ever travelling through the epididymis. This has been proven in two cases in the United States in the 1980s where a couple of men's vasa deferentia were directly surgically attached to their efferent ducts and these men both subsequently impregnated their partners within the next couple of years. This has also been proven in a similar case in Western Europe in the early 1990s."
+          },
+          {
+            "type": "h",
+            "text": "Antioxidant defenses"
+          },
+          {
+            "type": "p",
+            "text": "During their transit through the epididymis, the spermatozoa undergo a series of transformations in preparation for their ultimate task of fertilizing the oocyte. To protect the spermatozoa during their transit through the epididymis, the epididymal epithelium produces a variety of antioxidant proteins that help protect the spermatozoa from oxidative damage. The antioxidant proteins produced include catalase, glutathione peroxidases, glutathione-S-transferases, peroxiredoxins, superoxide dismutases, thioredoxin reductase and thioredoxins. Deficiencies in the availability of these antioxidant proteins reduces sperm quality by affecting a variety of the proteins necessary for the motility needed to fertilize oocytes. Reduced antioxidant activity also causes increased oxidative damage to the sperm DNA."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Inflammation"
+          },
+          {
+            "type": "p",
+            "text": "An inflammation of the epididymis is called epididymitis. It is much more common than testicular inflammation, termed orchitis."
+          },
+          {
+            "type": "h",
+            "text": "Surgical removal"
+          },
+          {
+            "type": "p",
+            "text": "Epididymotomy is the placement of an incision into the epididymis and is sometimes considered a treatment option for acute suppurating epididymitis."
+          },
+          {
+            "type": "p",
+            "text": "Epididymectomy is the surgical removal of the epididymis, sometimes performed for post-vasectomy pain syndrome and for refractory cases of epididymitis."
+          },
+          {
+            "type": "p",
+            "text": "Epididymectomy is also performed for sterilization on some male animals of livestock species so they can be used to detect estrus in females ready for artificial insemination."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": "Disease",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "An injury or infection of the epididymis causes epididymitis, a painful condition that can take months to heal. Sometimes the testicle has to be removed. There does not seem to be any single cause, or treatment for this condition. Some doctors treat it with antibiotics, some take a \"wait and see\" attitude. At times just one testicle is affected and at others, both."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q707616",
+          "name": "testicular artery"
+        }
+      ]
+    },
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1169783",
+          "name": "pampiniform venous plexus"
+        }
+      ]
+    }
+  }
+}

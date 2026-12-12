@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "id": "Q211159",
+  "name": "Inguinal region",
+  "structures": [
+    "inguinal-region-left",
+    "inguinal-region-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Groin",
+      "url": "https://en.wikipedia.org/w/index.php?title=Groin&oldid=1355651631",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Groin&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1355651631,
+      "revisionDate": "2026-05-23T02:33:32Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Groin",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Groin&oldid=4390028",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Groin&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 4390028,
+      "revisionDate": "2013-04-30T07:21:48Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In human anatomy, the groin, also known as the inguinal region or iliac region, is the junctional area between the torso and the thigh. The groin is at the front of the body on either side of the pubic tubercle, where the lower part of the abdominal wall meets the thigh. A fold or crease is formed at this junction known as the inguinal groove or crease. This is also the area of the medial compartment of the thigh that contains attachments of the adductor muscles of the hip or the groin muscles. A \"groin pull\" involving a strain of the leg adductor muscle group in the inguinal area is a common sports injury."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The groin is the hollow or fold where the leg meets the torso of the human body."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Gross anatomy",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Where the lower part of the anterior abdominal wall meets the thigh, a crease is formed known as the inguinal groove or crease. The junction is the area of the medial compartment of the thigh that contains the attachments of the adductor muscles of the hip, also known as the groin muscles."
+          },
+          {
+            "type": "p",
+            "text": "The adductor muscles that make up the groin consist of the adductor brevis, adductor longus, adductor magnus, gracilis, and pectineus. These groin muscles adduct the thigh (bring the thigh and knee closer to the midline)."
+          },
+          {
+            "type": "p",
+            "text": "The groin is innervated by branches of the lumbar plexus. The pectineus muscle is innervated by the femoral nerve, and the hamstring portion of adductor magnus is innervated by the tibial nerve."
+          },
+          {
+            "type": "p",
+            "text": "In the groin, underneath the skin, there are three to five deep inguinal lymph nodes that play a role in the immune system. A chain of superficial inguinal lymph nodes drain to the deep nodes."
+          },
+          {
+            "type": "p",
+            "text": "There are two depressions called fossae in an area called the inguinal triangle—the lateral inguinal fossa and the medial inguinal fossa."
+          },
+          {
+            "type": "p",
+            "text": "The inguinal ligament runs from the pubic tubercle to the anterior superior iliac spine, and its anatomy is important for hernia operations."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "A pulled groin muscle usually refers to a painful strain of the hip adductor muscles. This type of injury is related to risk factors including overuse and previous injury."
+          },
+          {
+            "type": "p",
+            "text": "An inguinal hernia is a hernia of the groin and can be either a direct hernia, or an indirect hernia, according to its particular location. Sometimes a direct hernia may be present with an indirect hernia on the same side when it is known as a saddlebag hernia."
+          },
+          {
+            "type": "p",
+            "text": "Like other flexion surfaces of large joints (popliteal fossa, armpit, cubital fossa), it is an area where blood vessels and nerves pass relatively superficially, and with an increased amount of lymph nodes."
+          },
+          {
+            "type": "p",
+            "text": "In a venography procedure, the groin is the preferred site for incisions to enter a catheter into the vascular system."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

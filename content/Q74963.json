@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "id": "Q74963",
+  "name": "Teres minor muscle",
+  "structures": [
+    "teres-minor-muscle-left",
+    "teres-minor-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Teres minor muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Teres_minor_muscle&oldid=1387367472",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Teres_minor_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387367472,
+      "revisionDate": "2026-11-23T17:15:09Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q74963",
+      "url": "https://www.wikidata.org/w/index.php?title=Q74963&oldid=2575109494",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575109494,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The teres minor (Latin teres meaning 'rounded') is a narrow, elongated muscle of the rotator cuff. The muscle originates from the lateral border and adjacent posterior surface of the corresponding right or left scapula and inserts at both the greater tubercle of the humerus and the posterior surface of the joint capsule."
+          },
+          {
+            "type": "p",
+            "text": "The primary function of the teres minor is to modulate the action of the deltoid, preventing the humeral head from sliding upward as the arm is abducted. It also functions to rotate the humerus laterally. The teres minor is innervated by the axillary nerve."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "It arises from the dorsal surface of the axillary border of the scapula for the upper two-thirds of its extent, and from two aponeurotic laminae, one of which separates it from the infraspinatus muscle, the other from the teres major muscle."
+          },
+          {
+            "type": "p",
+            "text": "Its fibers run obliquely upwards and laterally; the upper ones end in a tendon which is inserted into the lowest of the three impressions on the greater tubercle of the humerus; the lowest fibers are inserted directly into the humerus immediately below this impression."
+          },
+          {
+            "type": "p",
+            "text": "A normal anatomical variant of this is a much smaller appearing muscle with an intact tendon. This is referred to as the teres minimis; some literature refer to it as teres micro."
+          },
+          {
+            "type": "h",
+            "text": "Relations"
+          },
+          {
+            "type": "p",
+            "text": "The teres minor originates at the lateral border and adjacent posterior surface of the scapula. It inserts at the greater tubercle of the humerus. The tendon of this muscle passes across, and is united with, the posterior part of the capsule of the shoulder-joint."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The muscle is innervated by the posterior branch of axillary nerve where it forms a pseudoganglion. A pseudoganglion has no nerve cells but nerve fibres are present. Damage to the fibers innervating the teres minor is clinically significant."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sometimes a group of muscle fibres from teres minor may be fused with infraspinatus."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The infraspinatus and teres minor attach to head of the humerus; as part of the rotator cuff they help hold the humeral head in the glenoid cavity of the scapula. They work in tandem with the posterior deltoid to externally (laterally) rotate the humerus, as well as adduction. Teres minor can produce only very small scapular plane adduction during maximal contraction (Hughes RE, An KN 1996) with adductor moment arm of approximately 0.2 cm at 45° of shoulder internal rotation and approximately 0.1 cm at 45° of shoulder external rotation."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Injury"
+          },
+          {
+            "type": "p",
+            "text": "There are two types of rotator cuff injuries: acute tears and chronic tears."
+          },
+          {
+            "type": "p",
+            "text": "Acute tears occur as a result of a sudden movement. This might include throwing a powerful pitch, holding a fast moving rope during water sports, falling over onto an outstretched hand at speed, or making a sudden thrust with the paddle in kayaking."
+          },
+          {
+            "type": "p",
+            "text": "A chronic tear develops over a period of time. They usually occur at or near the tendon, as a result of the tendon rubbing against the underlying bone. The teres minor is typically normal following a rotator cuff tear."
+          },
+          {
+            "type": "h",
+            "text": "Imaging"
+          },
+          {
+            "type": "p",
+            "text": "Atrophy of the teres minor muscle is often a consequence of a rotator cuff tear, but common isolated teres minor atrophies have also been found. A quadrangular space syndrome causes excessive and or chronically compression of the structures which pass through this anatomical tunnel. The axillary nerve and the posterior humeral circumflex artery pass through the space. People affected note shoulder pain and paresthesia down the arm first and foremost in abduction, extension, external rotation and overhead activity. Selective atrophy of the teres minor muscle has been seen and pulled together directly with compression of the corresponding axillary nerve branch or posterior humeral circumflex artery. Fibrous bands, cysts of the glenoid labrum, lipoma or dilated veins can occupy the quadrilateral space pathologically. Similar symptoms are common with anterior shoulder dislocation, humeral neck fracture, brachial plexus injury and thoracic outlet and inlet syndrome. It is important to include those pathologies for a complete as possible differential diagnosis."
+          },
+          {
+            "type": "p",
+            "text": "Ultrasonography is a tool to detect a fatty degenerative atrophy of the teres minor and shows in affected muscles increased echogenicity and betimes a slight reduction in muscle bulk. MR imaging helps to consolidate the diagnosis of neurogenic muscle atrophy. Extracellular edema after traumatic events causing neural damage show an increased signal intensity on T2-weighted MRI sequences and normal intensity on T1-weighted sequences. Posterior humeral circumflex artery compression and reduced blood flow in stressful arm positions and or maneuvers can be diagnosed by a Doppler ultrasonography. The nerve should be detected adjacent to the vessel. In an elevated arm position the axillary neurovascular bundle can be seen at the posterior axillary fold just before it perforates the deltoideus, while the posterior course is well visible in the neutral position. For a detailed assessment of the artery, a MR angiography is required. The major task of an ultrasonographic examination is to rule out any space occupying mass. Additional electromyography is helpful to reveal any decelerated nerve conduction velocity, and thus denervation of the concerned muscle."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q837926",
+          "name": "Infraspinatous fossa"
+        },
+        {
+          "wikidata": "Q13638013",
+          "name": "Infraspinous fascia"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q897631",
+          "name": "greater tubercle"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792065",
+          "name": "adduction of the arm at the shoulder joint"
+        },
+        {
+          "wikidata": "Q28792078",
+          "name": "lateral rotation of the arm at the shoulder joint"
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q707104",
+          "name": "Posterior circumflex humeral artery",
+          "ids": [
+            "posterior-circumflex-humeral-artery-left",
+            "posterior-circumflex-humeral-artery-right"
+          ]
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1547173",
+          "name": "Axillary nerve",
+          "ids": [
+            "axillary-nerve-left",
+            "axillary-nerve-right"
+          ]
+        },
+        {
+          "wikidata": "Q66561602",
+          "name": "nerve to teres minor"
+        }
+      ]
+    }
+  }
+}

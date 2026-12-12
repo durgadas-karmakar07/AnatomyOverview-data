@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "id": "Q43801",
+  "name": "Umbilicus",
+  "structures": [
+    "umbilicus-left",
+    "umbilicus-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Navel",
+      "url": "https://en.wikipedia.org/w/index.php?title=Navel&oldid=1389655003",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Navel&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1389655003,
+      "revisionDate": "2026-12-04T23:23:06Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Umbilicus",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Umbilicus&oldid=9862908",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Umbilicus&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 9862908,
+      "revisionDate": "2024-11-03T21:55:08Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q43801",
+      "url": "https://www.wikidata.org/w/index.php?title=Q43801&oldid=2574345355",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574345355,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The navel (clinically known as the umbilicus; pl.: umbilici or umbilicuses; also known as the belly button or tummy button) is a protruding, flat, or hollowed area on the abdomen at the attachment site of the umbilical cord."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The umbilicus (also called navel or bellybutton) is a place on the body of mammals that is left after a baby loses its umbilical cord. The umbilicus of humans is in the middle of the abdomen. It is usually only easy to see on humans, and is a thin line on many other mammals. In humans, they can be split into two different kinds, the kind that goes in (innie) and the kind that goes out (outie). Different people have different navels that can be different in size, shape, and looks, but these differences are not genetic (you do not get them from looks passed down in your family). The hepatic portal vein passes from the umbilical vein to the liver. When a person becomes fat, the fat usually goes around the umbilicus."
+          },
+          {
+            "type": "p",
+            "text": "It marks the water shed line of the body. The venus blood & lymph do not cross the umbilical plane."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The navel is used to visually separate the abdomen into quadrants."
+          },
+          {
+            "type": "p",
+            "text": "The navel is a prominent scar on the abdomen, with its position being relatively consistent among humans. The skin around the waist at the level of the navel is supplied by the tenth thoracic spinal nerve (T10 dermatome). The navel itself typically lies at a vertical level corresponding to the junction between the L3 and L4 vertebrae (transumbilical plane), with a normal variation among people between the L3 and L5 vertebrae."
+          },
+          {
+            "type": "p",
+            "text": "Parts of the adult navel include the \"umbilical cord remnant\" or \"umbilical tip\", which is the often protruding scar left by the detachment of the umbilical cord, and the \"cicatrix\", which is the puckering centred in the navel created after the umbilical blood vessels and the Wharton's jelly surrounding said vessels retract. These are located in the center of the navel, sometimes described as the belly button. Around the cord remnant is the \"umbilical collar\", formed by the dense fibrous umbilical ring. Surrounding the umbilical collar is the periumbilical skin. Directly behind the navel is a thick fibrous cord formed from the umbilical cord, called the urachus, which originates from the bladder."
+          },
+          {
+            "type": "p",
+            "text": "The navel is unique to each individual due to it being a scar, and various general forms have been classified by medical practitioners.."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Outie: A navel in which the space surrounded by the umbilical collar is completely filled by a large umbilical tip protruding past the periumbilical skin is an outie.",
+              "Swirly/spiral: A rare form in which the umbilical cord scar forms a swirl shape.",
+              "Split: The protruding umbilical cord scar extends outwards, but is cleft in two by a fissure which extends part or all the way through the umbilical cord scar. This form is similar in appearance to a coffee bean.",
+              "Protrusion: The umbilical cord remnant is completely divulged, exposing the full umbilical scar.",
+              "Circlet: Although the entirety of the umbilical cord remnant sits out with the umbilical collar, the centre of the knot is inset by a deep fissure. Unlike a split outie, in this form the fissure is contained centrally and does not extend past the umbilical cord remnant in any direction, much akin to a 'donut' shape.",
+              "Innie: A navel in which the umbilical tip does not protrude past the periumbilical skin. Any navel which is concave.",
+              "Round: Round navels are completely circular with no hooding.",
+              "Vertical: Some navels present in the form of a more elongate hollow parallel with the linea alba.",
+              "Oval: This form consists of three variants; superior hooding, inferior hooding, no hooding.",
+              "T-shaped: As the name states, the scar is in the shape of a T, and may have superior hooding to various extent.",
+              "Horizontal: The scar is the least visible, as the natural lines of the tendinous intersection fold over the scar.",
+              "Inbetweenie: A navel which is at least half concave, but has one or more umbilical cord remnants protruding from inside the centre of the depression. There is usually only one such umbilical cord remnant, but some navels have multiple remnants protruding.",
+              "Distorted: Any navel which does not fit well into any of the other categories."
+            ]
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Disorders"
+          },
+          {
+            "type": "p",
+            "text": "Outies are sometimes mistaken for umbilical hernias; however, they are a completely different shape with no health concern, unlike an umbilical hernia. The navel (specifically abdominal wall) would be considered an umbilical hernia if the protrusion were 5 centimeters or more. The diameter of an umbilical hernia is usually 1/2-inch or more. While the shape of the human navel may be affected by long term changes to diet and exercise, unexpected change in shape may be the result of ascites."
+          },
+          {
+            "type": "p",
+            "text": "In addition to change in shape being a possible side effect from ascites and umbilical hernias, the navel can be involved in umbilical sinus or fistula, which in rare cases can lead to menstrual or fecal discharge from the navel. Menstrual discharge from the navel is a rare disorder associated with umbilical endometriosis."
+          },
+          {
+            "type": "h",
+            "text": "Other disorders"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Omphalitis, an inflammatory condition of the navel in the newborn, usually caused by a bacterial infection."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Surgery"
+          },
+          {
+            "type": "p",
+            "text": "To minimize scarring, the navel is a recommended site of incision for various surgeries, including transgastric appendicectomy, gall bladder surgery, and the umbilicoplasty procedure itself."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1724233",
+          "name": "umbilical artery"
+        }
+      ]
+    },
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1232438",
+          "name": "umbilical vein"
+        }
+      ]
+    }
+  }
+}

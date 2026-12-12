@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "id": "Q719179",
+  "name": "Lateral geniculate body",
+  "structures": [
+    "lateral-geniculate-body-left",
+    "lateral-geniculate-body-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Lateral geniculate nucleus",
+      "url": "https://en.wikipedia.org/w/index.php?title=Lateral_geniculate_nucleus&oldid=1389882800",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Lateral_geniculate_nucleus&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1389882800,
+      "revisionDate": "2026-12-06T07:07:03Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In neuroanatomy, the lateral geniculate nucleus (LGN; also called the lateral geniculate body or lateral geniculate complex) is a structure in the thalamus and a key component of the mammalian visual pathway. It is a small, ovoid, ventral projection of the thalamus where the thalamus connects with the optic nerve. There are two LGNs, one on the left and another on the right side of the thalamus. In humans, both LGNs have six layers of neurons (grey matter) alternating with optic fibers (white matter)."
+          },
+          {
+            "type": "p",
+            "text": "The LGN receives information directly from the ascending retinal ganglion cells via the optic tract and from the reticular activating system. Neurons of the LGN send their axons through the optic radiation, a direct pathway to the primary visual cortex. In addition, the LGN receives many strong feedback connections from the primary visual cortex. In humans as well as other mammals, the two strongest pathways linking the eye to the brain are those projecting to the dorsal part of the LGN in the thalamus, and to the superior colliculus."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Both the left and right hemispheres of the brain have a lateral geniculate nucleus, named after its resemblance to a bent knee (genu is Latin for \"knee\"). In humans as well as in many other primates, the LGN has layers of magnocellular cells and parvocellular cells that are interleaved with layers of koniocellular cells."
+          },
+          {
+            "type": "p",
+            "text": "In humans the LGN is normally described as having six distinctive layers. The inner two layers, (1 and 2) are magnocellular layers, while the outer four layers, (3, 4, 5 and 6), are parvocellular layers. An additional set of neurons, known as the koniocellular layers, are found ventral to each of the magnocellular and parvocellular layers. This layering is variable between primate species, and extra leafleting is variable within species."
+          },
+          {
+            "type": "p",
+            "text": "The average volume of each LGN in an adult human is about 118 mm3. (This is the same volume as a 4.9 mm-sided cube.) A study of 24 hemispheres from 15 normal individuals with average age 59 years at autopsy found variation from about 91 to 157 mm3. The same study found that in each LGN, the magnocellular layers comprised about 28 mm3 in total, and the parvocellular layers comprised about 90 mm3 in total."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

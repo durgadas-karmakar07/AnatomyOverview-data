@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "id": "Q2746562",
+  "name": "Popliteal vein",
+  "structures": [
+    "popliteal-vein-left",
+    "popliteal-vein-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Popliteal vein",
+      "url": "https://en.wikipedia.org/w/index.php?title=Popliteal_vein&oldid=1358145909",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Popliteal_vein&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1358145909,
+      "revisionDate": "2026-06-06T21:42:33Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q2746562",
+      "url": "https://www.wikidata.org/w/index.php?title=Q2746562&oldid=2575073472",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575073472,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The popliteal vein is a vein of the lower limb. It is formed from the anterior tibial vein and the posterior tibial vein. It travels medial to the popliteal artery, and becomes the femoral vein. It drains blood from the leg. It can be assessed using medical ultrasound. It can be affected by popliteal vein entrapment."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The popliteal vein is formed by the junction of the venae comitantes of the anterior tibial vein and the posterior tibial vein at the lower border of the popliteus muscle. It travels on the medial side of the popliteal artery. It is superficial to the popliteal artery. As it ascends through the fossa, it crosses behind the popliteal artery so that it comes to lie on its lateral side. It passes through the adductor hiatus (the opening in the adductor magnus muscle) to become the femoral vein."
+          },
+          {
+            "type": "h",
+            "text": "Tributaries"
+          },
+          {
+            "type": "p",
+            "text": "The tributaries of the popliteal vein include:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Veins that correspond to branches given off by the popliteal artery (see popliteal artery).",
+              "the small saphenous vein, which perforates the deep fascia and passes between the two heads of the gastrocnemius muscle to end in the popliteal vein.",
+              "the fibular veins."
+            ]
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The popliteal vein may be doubled in up to 35% of people."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The popliteal vein drains blood from the leg."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The popliteal vein is readily palpated in the popliteal fossa adjacent to the adductor magnus muscle."
+          },
+          {
+            "type": "p",
+            "text": "The popliteal vein can be visualised using medical ultrasound, including Doppler ultrasonography. It may be affected by a thrombus."
+          },
+          {
+            "type": "h",
+            "text": "Popliteal vein entrapment"
+          },
+          {
+            "type": "p",
+            "text": "The popliteal vein may become trapped. This reduces the flow of blood out of the leg, causing oedema, pain, and venous ulcers. Entrapment is usually caused by gastrocnemius muscle. Venography (using an x-ray) or magnetic resonance imaging can investigate it. Surgery can be used to remove tissue creating pressure."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q707468",
+          "name": "Popliteal artery",
+          "ids": [
+            "popliteal-artery-left",
+            "popliteal-artery-right"
+          ]
+        }
+      ]
+    },
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q368521",
+          "name": "Femoral vein",
+          "ids": [
+            "femoral-vein-left",
+            "femoral-vein-right"
+          ]
+        }
+      ]
+    },
+    "branchOf": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q106563061",
+          "name": "superficial femoral vein"
+        }
+      ]
+    }
+  }
+}

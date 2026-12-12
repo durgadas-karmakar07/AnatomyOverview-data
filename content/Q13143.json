@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "id": "Q13143",
+  "name": "Scaphoid bone",
+  "structures": [
+    "scaphoid-bone-left",
+    "scaphoid-bone-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Scaphoid bone",
+      "url": "https://en.wikipedia.org/w/index.php?title=Scaphoid_bone&oldid=1369788418",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Scaphoid_bone&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1369788418,
+      "revisionDate": "2026-08-17T04:22:50Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q13143",
+      "url": "https://www.wikidata.org/w/index.php?title=Q13143&oldid=2575072515",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575072515,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The scaphoid bone is one of the carpal bones of the wrist. It is situated between the hand and forearm on the thumb side of the wrist (also called the lateral or radial side). It forms the radial border of the carpal tunnel. The scaphoid bone is the largest bone of the proximal row of wrist bones, its long axis being from above downward, lateralward, and forward. It is approximately the size and shape of a medium cashew nut."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The scaphoid is situated between the proximal and distal rows of carpal bones. It is located on the radial side of the wrist, adjacent to the styloid process of the radius. It articulates with the radius, lunate, trapezoid, trapezium, and capitate. Over 80% of the bone is covered in articular cartilage."
+          },
+          {
+            "type": "h",
+            "text": "Bone"
+          },
+          {
+            "type": "p",
+            "text": "The palmar surface of the scaphoid is concave, and forming a distal tubercle, giving attachment to the transverse carpal ligament. The proximal surface is triangular, smooth and convex. The lateral surface is narrow and gives attachment to the radial collateral ligament. The medial surface has two facets, a flattened semi-lunar facet articulating with the lunate bone, and an inferior concave facet, articulating alongside the lunate with the head of the capitate bone."
+          },
+          {
+            "type": "p",
+            "text": "The dorsal surface of the bone is narrow, with a groove running the length of the bone and allowing ligaments to attach, and the surface facing the fingers (anatomically inferior) is smooth and convex, also triangular, and divided into two parts by a slight ridge."
+          },
+          {
+            "type": "h",
+            "text": "In animals"
+          },
+          {
+            "type": "p",
+            "text": "In reptiles, birds, and amphibians, the scaphoid is instead commonly referred to as the radiale because of its articulation with the radius."
+          }
+        ]
+      }
+    },
+    "bloodSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Blood supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "It receives its blood supply primarily from lateral and distal branches of the radial artery, via palmar and dorsal branches. These provide an \"abundant\" supply to middle and distal portions of the bone, but neglect the proximal portion, which relies on retrograde flow. The dorsal branch supplies the majority of the middle and distal portions, with the palmar branch supplying only the distal third of the bone."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The dorsal blood supply, particularly of the proximal portion, is highly variable. Sometimes the fibers of the abductor pollicis brevis emerge from the tubercle."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The carpal bones function as a unit to provide a bony superstructure for the hand. The scaphoid is also involved in movement of the wrist. It, along with the lunate bone, articulates with the radius and ulna to form the major bones involved in movement of the wrist. The scaphoid serves as a link between the two rows of carpal bones. With wrist movement, the scaphoid may flex from its position in the same plane as the forearm to perpendicular."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Fracture"
+          },
+          {
+            "type": "p",
+            "text": "Fractures of the scaphoid are the most common of the carpal bone injuries, because of its connections with the two rows of carpal bones."
+          },
+          {
+            "type": "p",
+            "text": "The scaphoid can be slow to heal because of the limited circulation to the bone. Fractures of the scaphoid must be recognized and treated quickly, as prompt treatment by immobilization or surgical fixation increases the likelihood of the bone healing in anatomic alignment, thus avoiding mal-union or non-union. Delays may compromise healing. Failure of the fracture to heal (\"non-union\") will lead to post-traumatic osteoarthritis of the carpus. One reason for this is because of the \"tenuous\" blood supply to the proximal segment. Even rapidly immobilized fractures may require surgical treatment, including use of a headless compression screw such as the Herbert screw to bind the two halves together."
+          },
+          {
+            "type": "p",
+            "text": "Healing of the fracture with a non-anatomic deformity (frequently, a volar flexed \"humpback\") can also lead to post-traumatic arthritis. Non-unions can result in loss of blood supply to the proximal pole, which can result in avascular necrosis of the proximal segment."
+          },
+          {
+            "type": "p",
+            "text": "Scaphoid fractures may be difficult to diagnose via plain x-ray. A repeat x-ray may be required at a later date, as might cross-sectional imaging via MRI or CT scan."
+          },
+          {
+            "type": "h",
+            "text": "Other diseases"
+          },
+          {
+            "type": "p",
+            "text": "A condition called scapholunate instability can occur when the scapholunate ligament (connecting the scaphoid to the lunate bone) and other surrounding ligaments are disrupted. In this state, the distance between the scaphoid and lunate bones is increased."
+          },
+          {
+            "type": "p",
+            "text": "One rare disease of the scaphoid is called Preiser's Disease."
+          },
+          {
+            "type": "h",
+            "text": "Palpation"
+          },
+          {
+            "type": "p",
+            "text": "The scaphoid can be palpated at the base of the anatomical snuff box. It can also be palpated in the volar (palmar) hand/wrist. Its position is the intersections of the long axes of the four fingers while in a fist, or the base of the thenar eminence. When palpated in this position, the bone will be felt to slide forward during radial deviation (wrist abduction) and flexion."
+          },
+          {
+            "type": "p",
+            "text": "Clicking of the scaphoid or no anterior translation can indicate scapholunate instability."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q662857",
+          "name": "Radial artery",
+          "ids": [
+            "radial-artery-left",
+            "radial-artery-right"
+          ]
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q752369",
+          "name": "Capitate bone",
+          "ids": [
+            "capitate-bone-left",
+            "capitate-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q13141",
+          "name": "Lunate bone",
+          "ids": [
+            "lunate-bone-left",
+            "lunate-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q114136881",
+          "name": "Palmar scaphotriquetral ligament",
+          "ids": [
+            "palmar-scaphotriquetral-ligament-left",
+            "palmar-scaphotriquetral-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q178492",
+          "name": "Radius",
+          "ids": [
+            "radius-left",
+            "radius-right"
+          ]
+        },
+        {
+          "wikidata": "Q114136637",
+          "name": "Scaphocapitate ligament",
+          "ids": [
+            "scaphocapitate-ligament-left",
+            "scaphocapitate-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q1130012",
+          "name": "Scapholunate interosseous ligament",
+          "ids": [
+            "scapholunate-interosseous-ligament-left",
+            "scapholunate-interosseous-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q114135363",
+          "name": "Scaphotrapeziotrapezoidal ligament",
+          "ids": [
+            "scaphotrapeziotrapezoidal-ligament-left",
+            "scaphotrapeziotrapezoidal-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q265617",
+          "name": "Trapezium bone",
+          "ids": [
+            "trapezium-bone-left",
+            "trapezium-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q847084",
+          "name": "Trapezoid bone",
+          "ids": [
+            "trapezoid-bone-left",
+            "trapezoid-bone-right"
+          ]
+        }
+      ]
+    }
+  }
+}

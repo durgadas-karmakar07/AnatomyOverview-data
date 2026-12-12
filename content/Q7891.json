@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "id": "Q7891",
+  "name": "Respiratory system",
+  "structures": [
+    "respiratory-system"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Respiratory system",
+      "url": "https://en.wikipedia.org/w/index.php?title=Respiratory_system&oldid=1382186282",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Respiratory_system&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1382186282,
+      "revisionDate": "2026-10-27T04:12:07Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Respiratory system",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Respiratory_system&oldid=10652246",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Respiratory_system&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10652246,
+      "revisionDate": "2025-11-28T07:34:54Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The respiratory system (also respiratory apparatus, ventilatory system) is a biological system consisting of specific organs and structures used for gas exchange in animals and plants."
+          },
+          {
+            "type": "p",
+            "text": "In land animals, the respiratory surface is internalized as linings of the lungs. Gas exchange in the lungs occurs in millions of small air sacs. In mammals and reptiles, these are called alveoli, and in birds, they are known as atria. These microscopic air sacs have a rich blood supply, bringing the air into close contact with the blood. A system of airways, or hollow tubes, allow the air sacs to interface with the external environment; the largest of these is the trachea, which branches in the middle of the chest into the two main bronchi, which enter the lungs and branch into progressively narrower secondary and tertiary bronchi, which in turn branch into numerous smaller tubes known as the bronchioles in mammals and reptiles. In birds, the bronchioles are termed parabronchi. The bronchioles, or parabronchi, generally open into the microscopic alveoli (in mammals) and atria (in birds). Air has to be pumped from the environment into the alveoli or atria by the process of breathing which involves the muscles of respiration."
+          },
+          {
+            "type": "p",
+            "text": "In most fish, and a number of other aquatic animals (both vertebrates and invertebrates), the respiratory system consists of gills, which are either partially or completely external organs, bathed in the watery environment. This water flows over the gills by a variety of active or passive means. Gas exchange takes place in the gills which consist of thin or very flat filaments and lammellae which expose a very large surface area of highly vascularized tissue to the water."
+          },
+          {
+            "type": "p",
+            "text": "Other animals, such as insects, have respiratory systems with very simple anatomical features, and in amphibians, even the skin plays a vital role in gas exchange. Plants also have respiratory systems but the directionality of gas exchange can be opposite to that in animals. The respiratory system in plants includes anatomical features such as stomata, that are found in various parts of the plant."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "For the biochemical process, see respiration"
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The respiratory system, also called the gas exchange system, is the body getting rid of carbon dioxide and taking in oxygen. Carbon dioxide, a waste product, goes out of the body. Oxygen, which the body needs, comes in. In humans the lungs are the main organ to do this. In other words, the way oxidation of organic compounds happens in cells and energy is released is called the respiratory system."
+          },
+          {
+            "type": "p",
+            "text": "The first step is breathing in air, or inhaling (inspiration). Inhalation means bringing air rich in oxygen into the body. Exhalation means giving out air rich in carbon dioxide from the body. The second step is gas exchange in the lungs where oxygen is diffused into the blood and the carbon dioxide diffuses out of the blood. The third step is cellular respiration which makes the chemical energy that the cells in the body need, and carbon dioxide. Finally, the carbon dioxide from cellular respiration is breathed out of the body from the lungs."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

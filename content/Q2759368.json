@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "id": "Q2759368",
+  "name": "Superficial dorsal veins of penis",
+  "structures": [
+    "superficial-dorsal-veins-of-penis"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Dorsal veins of the penis",
+      "url": "https://en.wikipedia.org/w/index.php?title=Dorsal_veins_of_the_penis&oldid=1387164833",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Dorsal_veins_of_the_penis&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387164833,
+      "revisionDate": "2026-11-22T21:31:19Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q2759368",
+      "url": "https://www.wikidata.org/w/index.php?title=Q2759368&oldid=2529410340",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2529410340,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In human male anatomy, the dorsal veins of the penis are blood vessels that drain the shaft (corpora cavernosa, corpus spongiosum), the skin and the glans of the human penis. They are typically located in the midline on the dorsal aspect of the penis and they comprise the superficial dorsal vein of the penis, that lies in the subcutaneous tissue of the shaft, and the deep dorsal vein of the penis, that lies beneath the deep fascia."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "It is possible but rare for the superficial dorsal vein to rupture during intercourse, which presents in a manner similar to penile fracture."
+          },
+          {
+            "type": "p",
+            "text": "The dorsal veins of the penis can be used for intravenous injections in rats."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q66513339",
+          "name": "superficial external pudendal vein"
+        }
+      ]
+    }
+  }
+}

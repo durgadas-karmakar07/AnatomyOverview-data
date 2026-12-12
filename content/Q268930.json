@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "id": "Q268930",
+  "name": "Meninges",
+  "structures": [
+    "meninges"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Meninges",
+      "url": "https://en.wikipedia.org/w/index.php?title=Meninges&oldid=1387415962",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Meninges&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387415962,
+      "revisionDate": "2026-11-23T21:26:28Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Meninges",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Meninges&oldid=10897809",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Meninges&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10897809,
+      "revisionDate": "2026-06-23T19:55:26Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q268930",
+      "url": "https://www.wikidata.org/w/index.php?title=Q268930&oldid=2580219197",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2580219197,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In anatomy, the meninges (sing. meninx; from Ancient Greek μῆνινξ (mêninx) 'membrane') are protective membranes that cover the brain and spinal cord. In mammals, three meninges have been clearly identified: the dura mater, the arachnoid mater, and the pia mater. Each layer has its own molecularly distinct type of fibroblasts. The meninges act as a physical and immunological protective barrier for the brain and spinal cord, shielding the central nervous system (CNS) from injury. They anchor and support the tissues of the CNS, and provide containment for cerebrospinal fluid (CSF) and the arteries and veins that supply blood to the brain and spinal cord."
+          },
+          {
+            "type": "p",
+            "text": "The dura mater surrounds the arachnoid mater and supports the dural sinuses, which carry blood from the brain to the heart. The area between the arachnoid and pia mater is known as the subarachnoid space. It contains cerebrospinal fluid. The arachnoid and pia maters produce prostaglandin D2 synthase, a major cerebrospinal fluid protein. The arachnoid mater provides a restrictive permeability barrier between the cerebrospinal fluid in the subarachnoid space and the circulation of blood in the dura. The pia mater is a thin sheet of connective tissue that interfaces with the glial limitans superficialis."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The meninges are the membranes that surround and protect the brain and the spinal cord. In mammals, the meninges have three layers: the dura mater, the arachnoid mater, and the pia mater."
+          },
+          {
+            "type": "p",
+            "text": "In the space between the arachnoid mater and the pia mater (called the \"subarachnoid space\"), there is cerebrospinal fluid (CSF). CSF is a special fluid which bathes the brain and spinal cord. The meninges and the CSF work together to cushion and protect the central nervous system (the brain and spinal cord)."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Intracranial hemorrhage"
+          },
+          {
+            "type": "p",
+            "text": "Three types of intracranial hemorrhage can involve the meninges: epidural, subdural, and subarachnoid."
+          },
+          {
+            "type": "list",
+            "items": [
+              "A subarachnoid hemorrhage is acute bleeding under the arachnoid; it may occur spontaneously or as a result of trauma.",
+              "A subdural hematoma (SDH) is an extracerebral collection of blood located in the potential space that can separate arachnoid from the dura mater. The origin is usually venous, caused by injury to the bridging veins that connect the dura mater and the arachnoid. Once these are torn, blood leaks into this area. SDHs occur in about 30% cases of severe head trauma.",
+              "An epidural hematoma (EDH) is a collection of blood between the skull and the dura mater, underlying a bare bone surface. It is often associated with skull fracture. EDH may be arterial (caused by injury of a meningeal artery) or venous (related to damage to of a dural venous sinus or bleeding from diploic veins)."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Meningioma"
+          },
+          {
+            "type": "p",
+            "text": "Meningiomas are the most common type of primary brain tumors to occur in adults. They are thought to arise from meningothelial arachnoid cells in the meninges. Most commonly they attach firmly to the inner surface of the dura and are well-circumscribed; but some tumors may show brain invasion. More rarely, leptomeningeal cancers may metastasize from tumors elsewhere in the body to the cerebrospinal fluid and leptomeninges."
+          },
+          {
+            "type": "h",
+            "text": "Meningitis"
+          },
+          {
+            "type": "p",
+            "text": "Other medical conditions that affect the meninges include meningitis, which usually arises from a viral, bacterial, or fungal infection."
+          },
+          {
+            "type": "h",
+            "text": "Migraine"
+          },
+          {
+            "type": "p",
+            "text": "Migraine is a complex neurovascular pain disorder involving blood vessels, neurons, and cerebrospinal fluid within the meninges. The trigeminal nerve, located within the dura mater, carries sensory information about pain, touch, heat and cold from the face to the brain. The hypothalamus receives input from the trigeminal nerve and can modulate trigeminal nerve activity. Migraine patients appear to experience impairments in cortical habituation, a process which would normally decrease cortical responses to repetitive sensory stimuli."
+          },
+          {
+            "type": "p",
+            "text": "Initiation of a migraine attack may begin with disruption in the hypothalamus and limbic system. Gradually increasing hypothalamic activity has been observed in the period leading up to a migraine attack, followed by a disruption or collapse of hypothalamic connectivity to the limbic system during an attack. Disruption of the connection between the hypothalamus and limbic system may increase activity in the pain pathway from the trigeminal nerve to the brain, resulting in a migraine attack."
+          },
+          {
+            "type": "p",
+            "text": "The meninges, particularly the dura mater, are rich in pain-sensitive nerve endings. Sensory information travels along trigeminal nerve fibers to cell bodies located within the trigeminal ganglion (TG). Axons of the trigeminal ganglion neurons enter the brainstem and travel to the trigeminal nucleus caudalis (TNC)."
+          },
+          {
+            "type": "p",
+            "text": "The activity of calcitonin gene-related peptide (CGRP) in the meninges is linked to migraine. CGRP is released from both the trigeminal ganglion (TG) and the trigeminal nucleus caudalis (TNC) in response to trigeminal nerve activation. CGRP activates receptors on meningeal blood vessels, causing dilation and changes in blood flow. CGRP also activates specialized nerve endings on the dura mater (nociceptors) that transmit pain signals from the dura to the central nervous system. Increased neuronal activity in the trigeminal pain pathway reaches higher cortical pain regions via the brainstem, midbrain and thalamus."
+          },
+          {
+            "type": "p",
+            "text": "Stimulation of the trigeminal nerve may result in release of neuropeptides such as CGRP, vasodilation of cerebral and dural blood vessels, neurogenic inflammation, and the transmission of pain signals via nerves in the meninges. Cerebrospinal fluid may also play a role in migraine by transferring signals released from the brain to overlying pain-sensitive meningeal tissues, including dura mater."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q500563",
+          "name": "Middle meningeal artery",
+          "ids": [
+            "middle-meningeal-artery-left",
+            "middle-meningeal-artery-right"
+          ]
+        }
+      ]
+    }
+  }
+}

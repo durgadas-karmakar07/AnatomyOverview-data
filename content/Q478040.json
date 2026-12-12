@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "id": "Q478040",
+  "name": "Adductor magnus",
+  "structures": [
+    "adductor-magnus-left",
+    "adductor-magnus-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Adductor magnus muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Adductor_magnus_muscle&oldid=1389462586",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Adductor_magnus_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1389462586,
+      "revisionDate": "2026-12-03T21:29:13Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q478040",
+      "url": "https://www.wikidata.org/w/index.php?title=Q478040&oldid=2575069028",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575069028,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The adductor magnus is a large triangular muscle, situated on the medial side of the thigh."
+          },
+          {
+            "type": "p",
+            "text": "It consists of two parts. The portion which arises from the ischiopubic ramus (a small part of the inferior ramus of the pubis, and the inferior ramus of the ischium) is called the pubofemoral portion, adductor portion, or adductor minimus, and the portion arising from the tuberosity of the ischium is called the ischiocondylar portion, extensor portion, or \"hamstring portion\". Due to its common embryonic origin, innervation, and action, the ischiocondylar portion (or hamstring portion) is often considered part of the hamstring group of muscles. The ischiocondylar portion of the adductor magnus is considered a muscle of the posterior compartment of the thigh while the pubofemoral portion of the adductor magnus is considered a muscle of the medial compartment."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Pubofemoral (adductor) portion"
+          },
+          {
+            "type": "p",
+            "text": "Those fibers which originate from the ramus of the pubis are short, horizontal in direction, and are inserted into the rough line of the femur leading from the greater trochanter to the linea aspera, medial to the gluteus maximus."
+          },
+          {
+            "type": "p",
+            "text": "Those fibers from the ramus of the ischium are directed downward and laterally with different degrees of tilt, to be inserted, by means of a broad aponeurosis, into the linea aspera and the upper part of its medial prolongation below."
+          },
+          {
+            "type": "h",
+            "text": "Ischiocondylar (hamstring) portion"
+          },
+          {
+            "type": "p",
+            "text": "The medial portion of the muscle, composed principally of the fibers originating from the tuberosity of the ischium, forms a thick fleshy mass consisting of coarse bundles which descend almost vertically, and end about the lower third of the thigh in a rounded tendon which is inserted into the adductor tubercle on the medial condyle of the femur, and is connected by a fibrous expansion to the line leading upward from the tubercle to the linea aspera."
+          },
+          {
+            "type": "h",
+            "text": "Relations"
+          },
+          {
+            "type": "p",
+            "text": "It is bounded by the following:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "By its anterior surface in relation with the pectineus, adductor brevis, adductor longus, femoral artery and vein, profunda artery and vein, with their branches, and with the posterior branches of the obturator artery, obturator vein and obturator nerve.",
+              "By its posterior surface with the semitendinosus, semimembranosus, biceps, and gluteus maximus muscle.",
+              "By its inner border with the gracilis and sartorius.",
+              "By its upper border with the obturator externus, and quadratus femoris."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Osseoaponeurotic openings"
+          },
+          {
+            "type": "p",
+            "text": "At the insertion of the muscle, there is a series of five osseoaponeurotic openings, formed by tendinous arches attached to the bone. The upper four openings are small, and give passage to the perforating branches of the profunda femoris artery. The lowest (often referred to as the adductor hiatus) is large, and transmits the femoral vessels to the popliteal fossa."
+          }
+        ]
+      }
+    },
+    "bloodSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Blood supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The adductor magnus has multiple varying arteries to supply blood flow. The major arteries in the magnus can be divided into the three categories. The primary blood supplier which consist of branches from the profunda femoris (Deep femoral artery), the superior supplier that is the Medial Femoral circumflex artery, and the inferior suppliers that are the femoral, popliteal and genicular arteries"
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "It is a composite muscle as the adductor and hamstring portions of the muscle are innervated by two different nerves. The adductor portion is innervated by the posterior division of the obturator nerve while the hamstring portion is innervated by the sciatic nerve."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The upper, lateral part of the adductor magnus is an incompletely separated division often considered a separate muscle — the adductor minimus. These two muscles are frequently separated by a branch of the superior perforating branch of the profunda femoris artery."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The adductor magnus is a powerful adductor of the thigh, made especially active when the legs are moved from a wide spread position to one in which the legs parallel each other. The part attached to the linea aspera acts as a lateral rotator. The part which reaches the medial epicondyle acts as a medial rotator when the leg is rotated outwards and flexed, and also acts to extend the hip joint.The posterior part of the adductor magnus is an effective hip extensor due to it containing the largest moment arm compared to the hamstring muscles, this moment arm increases until the hip reaches a flexion of 60 degrees."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The adductor magnus has relevance to physiotherapy due to its possibility in contributing to knee pain due to tight adductors. Consistent overuse of the adductors and adductor magnus has a chance to cause adductor tendinopathy"
+          },
+          {
+            "type": "h",
+            "text": "Training"
+          },
+          {
+            "type": "p",
+            "text": "The adductor magnus can be trained using weight and resistance training. Although it is difficult to completely isolate the adductor magnus during training, it is still possible to put emphasis on this muscle with specific exercises. An exercise that's demonstrated large magnus contraction is the isometric hip adduction with bent knees."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q16972973",
+          "name": "ischiopubic ramus"
+        },
+        {
+          "wikidata": "Q7850869",
+          "name": "tuberosity of the ischium"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q4681417",
+          "name": "adductor tubercle of femur"
+        },
+        {
+          "wikidata": "Q3240164",
+          "name": "linea aspera"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792778",
+          "name": "adducting of the hip joint"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q7234170",
+          "name": "Posterior branch of obturator nerve",
+          "ids": [
+            "posterior-branch-of-obturator-nerve-left",
+            "posterior-branch-of-obturator-nerve-right"
+          ]
+        },
+        {
+          "wikidata": "Q1978198",
+          "name": "Tibial nerve",
+          "ids": [
+            "tibial-nerve-left",
+            "tibial-nerve-right"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "id": "Q1758798",
+  "name": "Glenohumeral joint",
+  "structures": [
+    "glenohumeral-joint"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Shoulder joint",
+      "url": "https://en.wikipedia.org/w/index.php?title=Shoulder_joint&oldid=1387369068",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Shoulder_joint&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387369068,
+      "revisionDate": "2026-11-23T17:25:51Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1758798",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1758798&oldid=2574367330",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574367330,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The shoulder joint (or glenohumeral joint from Greek glene, eyeball, + -oid, 'form of', + Latin humerus, shoulder) is structurally classified as a synovial ball-and-socket joint and functionally as a diarthrosis and multiaxial joint. It involves an articulation between the glenoid fossa of the scapula (shoulder blade) and the head of the humerus (upper arm bone). Due to the very loose joint capsule, it gives a limited interface of the humerus and scapula and is the most mobile joint of the human body. Comparatively, the shoulder joint differs in other species, providing different movements, locations, etc, in comparison to humans."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The shoulder joint is a ball-and-socket joint between the scapula and the humerus. The socket of the glenoid fossa of the scapula is itself quite shallow, but it is made deeper by the addition of the glenoid labrum. The glenoid labrum is a ring of cartilaginous fibre attached to the circumference of the cavity. This ring is continuous with the tendon of the biceps brachii above."
+          },
+          {
+            "type": "h",
+            "text": "Spaces"
+          },
+          {
+            "type": "p",
+            "text": "Significant joint spaces are:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "The normal glenohumeral space is 4–5 mm."
+            ]
+          },
+          {
+            "type": "list",
+            "items": [
+              "The normal subacromial space in shoulder radiographs is 9–10 mm; this space is significantly greater in men, with a slight reduction with age. In middle age, a subacromial space less than 6 mm is pathological, and may indicate a rupture of the tendon of the supraspinatus muscle."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The axillary space is an anatomic space between the associated muscles of the shoulder. This space transmits the subscapular artery and the axillary nerve."
+          },
+          {
+            "type": "h",
+            "text": "Capsule"
+          },
+          {
+            "type": "p",
+            "text": "The shoulder joint has a very loose joint capsule, which can sometimes predispose the shoulder to dislocate."
+          },
+          {
+            "type": "p",
+            "text": "The \"U shaped\" dependent portion of the axillary part of the capsule, located between the anterior and posterior bands of inferior glenohumeral ligament, is called \"axillary pouch\"."
+          },
+          {
+            "type": "p",
+            "text": "Synovium extends below the long head of biceps and subscapularis tendon to form subscapular bursa. Therefore, long head of biceps is extrasynovial and intracapsular, attaching to supraglenoid tubercle."
+          },
+          {
+            "type": "h",
+            "text": "Bursae"
+          },
+          {
+            "type": "p",
+            "text": "A number of small fluid-filled sacs known as synovial bursae are located around the capsule to aid mobility:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Between the joint capsule and the deltoid muscle is the subacromial-subdeltoid bursa.",
+              "Between the capsule and the acromion is the subacromial bursa.",
+              "The subcoracoid bursa is between the capsule and the coracoid process of the scapula.",
+              "The coracobrachial bursa is between the subscapularis muscle and the tendon of the coracobrachialis muscle.",
+              "Between the capsule and the tendon of the subscapularis muscle is the subscapular bursa, this is also known as the subtendinous bursa of the scapularis."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "The supra-acromial bursa does not normally communicate with the shoulder joint."
+          },
+          {
+            "type": "h",
+            "text": "Muscles"
+          },
+          {
+            "type": "p",
+            "text": "The shoulder joint is muscle-dependent, as it lacks strong ligaments. The primary stabilizers of the shoulder include the biceps brachii on the anterior side of the arm and tendons of the rotator cuff, which are fused to all sides of the capsule except the inferior margin."
+          },
+          {
+            "type": "p",
+            "text": "The tendon of the long head of the biceps brachii passes through the bicipital groove on the humerus and inserts on the superior margin of the glenoid cavity to press the head of the humerus against the glenoid cavity. Other long muscles such as pectoralis major, latissimus dorsi, teres major and deltoid muscles also provide support to the shoulder joint."
+          },
+          {
+            "type": "p",
+            "text": "The tendons of the rotator cuff and their respective muscles (supraspinatus muscle, infraspinatus, teres minor, and subscapularis) stabilize and fix the joint. The supraspinatus, infraspinatus and teres minor muscles aid in abduction and external rotation."
+          },
+          {
+            "type": "h",
+            "text": "Ligaments"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Superior, middle and inferior glenohumeral ligaments. It is the thickenings of the capsule that passes from the upper part of glenoid to lesser tuberosity and inferior part of the head of humerus. These ligaments are weak unlike its posterior part which is supported by the infraspinatus muscle.",
+              "Coracohumeral ligament",
+              "Transverse humeral ligament",
+              "Coraco-acromial ligament"
+            ]
+          }
+        ]
+      }
+    },
+    "bloodSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Blood supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The shoulder joint is supplied with blood by branches of the anterior and posterior circumflex humeral arteries, the suprascapular artery and the scapular circumflex artery."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The nerves supplying the shoulder joint all arise in the brachial plexus. They are the suprascapular nerve, the axillary nerve and the lateral pectoral nerve."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The rotator cuff muscles of the shoulder produce a high tensile force, and help to pull the head of the humerus into the glenoid cavity."
+          },
+          {
+            "type": "p",
+            "text": "The glenoid cavity is shallow and contains the glenoid labrum which deepens it and aids stability. With 120 degrees of unassisted flexion, the shoulder joint is the most mobile joint in the body."
+          },
+          {
+            "type": "p",
+            "text": "The movement of the scapula across the rib cage in relation to the humerus is known as the scapulohumeral rhythm, and this helps to achieve a further range of movement. This range can be compromised by anything that changes the position of the scapula. This could be an imbalance in parts of the large trapezius muscles that hold the scapula in place. Such an imbalance could cause a forward head carriage which in turn can affect the range of movements of the shoulder."
+          },
+          {
+            "type": "h",
+            "text": "Movements"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Flexion and extension of the shoulder joint in the (sagittal plane).",
+              "Flexion is carried out by the anterior fibres of the deltoid, pectoralis major and the coracobrachialis.",
+              "Extension is carried out by the latissimus dorsi and posterior fibres of the deltoid.",
+              "Abduction and adduction of the shoulder (frontal plane).",
+              "Abduction is carried out by the deltoid and the supraspinatus in the first 90 degrees. From 90-180 degrees it is the trapezius and the serratus anterior.",
+              "Adduction is carried out by the pectoralis major, latissimus dorsi, teres major and the subscapularis.",
+              "Horizontal abduction and horizontal adduction of the shoulder (transverse plane)",
+              "Medial and lateral rotation of the shoulder (also known as internal and external rotation).",
+              "Medial rotation is carried out by the anterior fibres of the deltoid, teres major, subscapularis, pectoralis major and the latissimus dorsi.",
+              "Lateral rotation is carried out by the posterior fibres of the deltoid, infraspinatus and the teres minor.",
+              "Circumduction of the shoulder (a combination of flexion/extension and abduction/adduction)."
+            ]
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The capsule can become inflamed and stiff, with abnormal bands of tissue (adhesions) growing between the joint surfaces, causing pain and restricting the movement of the shoulder, a condition known as frozen shoulder or adhesive capsulitis."
+          },
+          {
+            "type": "p",
+            "text": "A SLAP tear (superior labrum anterior to posterior) is a rupture in the glenoid labrum. SLAP tears are characterized by shoulder pain in specific positions, pain associated with overhead activities such as tennis or overhand throwing sports, and weakness of the shoulder. This type of injury often requires surgical repair."
+          },
+          {
+            "type": "p",
+            "text": "Anterior dislocation of the glenohumeral joint occurs when the humeral head is displaced in the anterior direction. Anterior shoulder dislocation often is a result of a blow to the shoulder while the arm is in an abducted position. In younger people, these dislocation events are most commonly associated with fractures on the humerus and/or glenoid and can lead to recurrent instability. In older people, recurrent instability is rare but people often suffer rotator cuff tears. It is not uncommon for the arteries and nerves (axillary nerve) in the axillary region to be damaged as a result of a shoulder dislocation; which if left untreated can result in weakness, muscle atrophy, or paralysis."
+          },
+          {
+            "type": "p",
+            "text": "Subacromial bursitis is a painful condition caused by inflammation which often presents a set of symptoms known as subacromial impingement."
+          },
+          {
+            "type": "p",
+            "text": "Arthrography of shoulder joint (with or without computed tomography) is performed by injecting contrast below and lateral to the coracoid process to outline the shoulder joint. Axillary pouch of the shoulder can be seen on external rotation, while subscapular (subcoracoid) bursa can be seen on internal rotation of arm. The contrast should not enter subacromial bursa unless supraspinatus tendon is completely ruptured."
+          },
+          {
+            "type": "p",
+            "text": "MRI with surface coils is used to image the shoulder joint."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q707098",
+          "name": "Anterior circumflex humeral artery",
+          "ids": [
+            "anterior-circumflex-humeral-artery-left",
+            "anterior-circumflex-humeral-artery-right"
+          ]
+        },
+        {
+          "wikidata": "Q707112",
+          "name": "Circumflex scapular artery",
+          "ids": [
+            "circumflex-scapular-artery-left",
+            "circumflex-scapular-artery-right"
+          ]
+        },
+        {
+          "wikidata": "Q707104",
+          "name": "Posterior circumflex humeral artery",
+          "ids": [
+            "posterior-circumflex-humeral-artery-left",
+            "posterior-circumflex-humeral-artery-right"
+          ]
+        },
+        {
+          "wikidata": "Q493426",
+          "name": "Suprascapular artery",
+          "ids": [
+            "suprascapular-artery-left",
+            "suprascapular-artery-right"
+          ]
+        }
+      ]
+    }
+  }
+}

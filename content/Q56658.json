@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "id": "Q56658",
+  "name": "Teres major muscle",
+  "structures": [
+    "teres-major-muscle-left",
+    "teres-major-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Teres major muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Teres_major_muscle&oldid=1387369750",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Teres_major_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387369750,
+      "revisionDate": "2026-11-23T17:29:45Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q56658",
+      "url": "https://www.wikidata.org/w/index.php?title=Q56658&oldid=2575072918",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575072918,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The teres major muscle is a muscle of the upper limb. It attaches to the scapula and the humerus and is one of the seven scapulohumeral muscles. It is a thick but somewhat flattened muscle."
+          },
+          {
+            "type": "p",
+            "text": "The teres major muscle (from Latin teres, meaning \"rounded\") is positioned above the latissimus dorsi muscle and assists in the extension and medial rotation of the humerus. This muscle is commonly confused as a rotator cuff muscle, but it is not, because it does not attach to the capsule of the shoulder joint, unlike the teres minor muscle, for example."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The teres major muscle originates on the dorsal surface of the inferior angle and the lower part of the lateral border of the scapula."
+          },
+          {
+            "type": "p",
+            "text": "The fibers of teres major insert into the medial lip of the intertubercular sulcus of the humerus."
+          },
+          {
+            "type": "h",
+            "text": "Relations"
+          },
+          {
+            "type": "p",
+            "text": "The tendon, at its insertion, lies behind that of the latissimus dorsi, from which it is separated by a bursa, the two tendons being, however, united along their lower borders for a short distance. The fibers of these two muscles run parallel to each other, and both muscles insert at the crest of the lesser tubercle of the humerus (also described as the medial lip of the intertubercular sulcus)."
+          },
+          {
+            "type": "p",
+            "text": "Together with teres minor muscle, teres major muscle forms the axillary space, through which several important arteries and veins pass."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Teres major is supplied primarily by the lower subscapular nerve and additionally by the thoracodorsal nerve (middle subscapular nerve). These are distal to the upper subscapular nerve. These three nerves branch off the posterior cord of the brachial plexus. The nerves that innervate teres major consist of fibers from spinal nerves C5-C8."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The teres major is a medial rotator and adductor of the humerus and assists the latissimus dorsi in drawing the previously raised humerus downwards and backwards (extension, but not hyperextension). It also helps stabilise the humeral head in the glenoid cavity."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Injury",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Isolated teres major injuries are rare. They are almost exclusively encountered in professional and high-level recreational athletes— baseball pitchers in particular. These injuries can be debilitating, requiring lengthy rehabilitation periods and missed seasons of athletics. No clear indications for surgical treatment exist. Outcomes have been generally good after both nonoperative and operative treatment."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q725616",
+          "name": "inferior angle of the scapula"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q724537",
+          "name": "intertubercular sulcus of the humerus"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792065",
+          "name": "adduction of the arm at the shoulder joint"
+        },
+        {
+          "wikidata": "Q28792055",
+          "name": "extension of the arm via the shoulder joint"
+        },
+        {
+          "wikidata": "Q28792076",
+          "name": "medial rotation of the arm at the shoulder joint"
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q707104",
+          "name": "Posterior circumflex humeral artery",
+          "ids": [
+            "posterior-circumflex-humeral-artery-left",
+            "posterior-circumflex-humeral-artery-right"
+          ]
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q623365",
+          "name": "Inferior subscapular nerve",
+          "ids": [
+            "inferior-subscapular-nerve-left",
+            "inferior-subscapular-nerve-right"
+          ]
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q725616",
+          "name": "inferior angle of the scapula"
+        },
+        {
+          "wikidata": "Q724537",
+          "name": "intertubercular sulcus of the humerus"
+        }
+      ]
+    }
+  }
+}

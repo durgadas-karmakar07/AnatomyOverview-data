@@ -1,0 +1,213 @@
+{
+  "version": 1,
+  "id": "Q645694",
+  "name": "Digastric muscle",
+  "structures": [
+    "digastric-muscle"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Digastric muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Digastric_muscle&oldid=1387366022",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Digastric_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387366022,
+      "revisionDate": "2026-11-23T17:05:01Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q645694",
+      "url": "https://www.wikidata.org/w/index.php?title=Q645694&oldid=2574354416",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574354416,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The digastric muscle (also digastricus or musculus biventer mandibulae) (named digastric as it has two 'bellies') is a bilaterally paired suprahyoid muscle located under the jaw. Its posterior belly is attached to the mastoid notch of temporal bone, and its anterior belly is attached to the digastric fossa of mandible; the two bellies are united by an intermediate tendon which is held in a loop that attaches to the hyoid bone. The anterior belly is innervated via the mandibular nerve (cranial nerve V), and the posterior belly is innervated via the facial nerve (cranial nerve VII). It may act to depress the mandible or elevate the hyoid bone."
+          },
+          {
+            "type": "p",
+            "text": "The term \"digastric muscle\" refers to this specific muscle even though there are other muscles in the body to feature two bellies."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Anatomy",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The digastric muscle consists of two muscular bellies united by an intermediate tendon with the posterior belly longer than the anterior belly. The two bellies of the digastric muscle have different embryological origins - the anterior belly is derived from the first brachial arch and the posterior belly from the second brachial arch and thus differ in their innervation."
+          },
+          {
+            "type": "h",
+            "text": "Structure"
+          },
+          {
+            "type": "h",
+            "text": "Posterior belly"
+          },
+          {
+            "type": "p",
+            "text": "The posterior belly attaches at the mastoid notch of the temporal bone (which is located upon the inferior surface of the skull, medial to the mastoid process of the temporal bone - between the mastoid process and the styloid process of the temporal bone)."
+          },
+          {
+            "type": "p",
+            "text": "It extends antero-inferiorly from its osseous attachment toward the intermediate tendon."
+          },
+          {
+            "type": "h",
+            "text": "Anterior belly"
+          },
+          {
+            "type": "p",
+            "text": "The anterior belly attaches at the digastric fossa of mandible (situated at the base of the mandible near the midline)."
+          },
+          {
+            "type": "p",
+            "text": "It extends postero-inferiorly from its origin toward the intermediate tendon."
+          },
+          {
+            "type": "h",
+            "text": "Intermediate tendon"
+          },
+          {
+            "type": "p",
+            "text": "The two bellies meet at the intermediate tendon which perforates the stylohyoideus muscle. The tendon is embraced by a fibrous sling which attaches the body and greater cornu of hyoid bone. The tendon occasionally features a synovial sheath."
+          },
+          {
+            "type": "h",
+            "text": "Relations"
+          },
+          {
+            "type": "p",
+            "text": "The posterior belly is situated posterior to the parotid gland while the anterior belly is closer to the sub-mandibular salivary gland which is a content of the digastric triangle."
+          },
+          {
+            "type": "h",
+            "text": "Triangles of the neck"
+          },
+          {
+            "type": "p",
+            "text": "The digastric muscle divides the anterior triangle of the neck into four smaller triangles: the submandibular triangle (digastric triangle), the carotid triangle, the submental triangle (suprahyoid triangle), and the inferior carotid triangle (muscular triangle)."
+          },
+          {
+            "type": "h",
+            "text": "Actions/movements"
+          },
+          {
+            "type": "p",
+            "text": "The muscle depresses the mandible, and may elevate the hyoid bone."
+          },
+          {
+            "type": "p",
+            "text": "It depresses the mandible when the hyoid bone is held in place (by the infrahyoid muscles)."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The anterior belly receives motor innervation from the mylohyoid nerve (a branch of the inferior alveolar nerve, which is in turn a branch of the mandibular division of the trigeminal nerve (CN V3))."
+          },
+          {
+            "type": "p",
+            "text": "The posterior belly is supplied by the digastric branch of facial nerve."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The intermediate tendon may be absent. The posterior belly may arise partly (by a supplemental strip of muscle) or entirely from the styloid process of the temporal bone. It may be connected by a muscle slip to the middle or inferior constrictor."
+          },
+          {
+            "type": "p",
+            "text": "The anterior belly may be double, or extra slips from this belly may pass to the jaw or mylohyoideus or decussate with a similar slip on opposite side. It may be absent and posterior belly inserted into the middle of the jaw or hyoid bone. It may fuse with the mylohyoid muscle."
+          },
+          {
+            "type": "p",
+            "text": "The tendon may pass in front, more rarely behind the stylohyoideus. The mentohyoideus muscle passes from the body of hyoid bone to chin."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The digastric muscle is involved in any complex jaw action such as speaking, swallowing, chewing, and breathing. The posterior belly is particularly functionally involved in swallowing and chewing."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q6785590",
+          "name": "mastoid notch"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28456595",
+          "name": "Digastric fossa of Mandible"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q242160",
+          "name": "Facial nerve (VII)",
+          "ids": [
+            "facial-nerve-vii-left",
+            "facial-nerve-vii-right"
+          ]
+        },
+        {
+          "wikidata": "Q6947748",
+          "name": "Nerve to mylohyoid muscle",
+          "ids": [
+            "nerve-to-mylohyoid-muscle-left",
+            "nerve-to-mylohyoid-muscle-right"
+          ]
+        }
+      ]
+    }
+  }
+}

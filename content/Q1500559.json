@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "id": "Q1500559",
+  "name": "Flexor hallucis longus",
+  "structures": [
+    "flexor-hallucis-longus-left",
+    "flexor-hallucis-longus-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Flexor hallucis longus muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Flexor_hallucis_longus_muscle&oldid=1380890547",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Flexor_hallucis_longus_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1380890547,
+      "revisionDate": "2026-10-18T15:36:45Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1500559",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1500559&oldid=2575071981",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575071981,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The flexor hallucis longus muscle (FHL) attaches to the plantar surface of phalanx of the great toe and is responsible for flexing that toe. The FHL is one of the three deep muscles of the posterior compartment of the leg, the others being the flexor digitorum longus and the tibialis posterior. The tibialis posterior is the most powerful of these deep muscles. All three muscles are innervated by the tibial nerve which comprises half of the sciatic nerve."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The flexor hallucis longus is situated on the fibular (lateral) side of the leg. It arises from the inferior two-thirds of the posterior surface of the body of the fibula, with the exception of 2.5 cm at its lowest part; from the lower part of the interosseous membrane; from an intermuscular septum between it and the peroneus muscles, laterally, and from the fascia covering the tibialis posterior, medially."
+          },
+          {
+            "type": "p",
+            "text": "The fibers pass obliquely downward and backward, where it passes through the tarsal tunnel on the medial side of the foot and end in a tendon which occupies nearly the whole length of the posterior surface of the muscle."
+          },
+          {
+            "type": "p",
+            "text": "This tendon lies in a groove which crosses the posterior surface of the lower end of the tibia, between the medial and lateral tubercles of the posterior surface of the talus, and the under surface of the sustentaculum tali of the calcaneus; in the sole of the foot it runs forward between the two heads of the flexor hallucis brevis, and is inserted into the base of the last phalanx of the great toe. The grooves on the talus and calcaneus, which contain the tendon of the muscle, are converted by tendinous fibers into distinct canals, lined by a mucous sheath."
+          },
+          {
+            "type": "p",
+            "text": "As the tendon passes forward in the sole of the foot, it is situated above, and crosses from the lateral to the medial side of the tendon of the flexor digitorum longus (at the so-called chiasma plantare), to which it is connected by a fibrous slip."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Usually a slip runs to the flexor digitorum and frequently an additional slip runs from the flexor digitorum to the flexor hallucis. Peroneocalcaneus internus, rare, arises below or outside the flexor hallucis from the back of the fibula, passes over the sustentaculum tali with the flexor hallucis and inserts into the calcaneum."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Similar to the flexor digitorum longus and tibialis posterior muscles, the flexor hallucis longus muscle functions to plantar flex and invert the foot. However, it is unique in that it also functions to flex the great toe and helps supinate the ankle."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q12636757",
+          "name": "Interosseous membrane of leg",
+          "ids": [
+            "interosseous-membrane-of-leg-left",
+            "interosseous-membrane-of-leg-right"
+          ]
+        },
+        {
+          "wikidata": "Q66526589",
+          "name": "posterior surface of fibula"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28843402",
+          "name": "distal phalanx of foot"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792998",
+          "name": "flexion of the toes"
+        },
+        {
+          "wikidata": "Q28792947",
+          "name": "plantar flexion the ankle"
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q707659",
+          "name": "Posterior tibial artery",
+          "ids": [
+            "posterior-tibial-artery-left",
+            "posterior-tibial-artery-right"
+          ]
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1978198",
+          "name": "Tibial nerve",
+          "ids": [
+            "tibial-nerve-left",
+            "tibial-nerve-right"
+          ]
+        }
+      ]
+    }
+  }
+}

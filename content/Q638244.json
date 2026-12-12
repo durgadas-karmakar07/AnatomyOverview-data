@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "id": "Q638244",
+  "name": "Cricoid cartilage",
+  "structures": [
+    "cricoid-cartilage"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Cricoid cartilage",
+      "url": "https://en.wikipedia.org/w/index.php?title=Cricoid_cartilage&oldid=1387367668",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Cricoid_cartilage&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387367668,
+      "revisionDate": "2026-11-23T17:16:35Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q638244",
+      "url": "https://www.wikidata.org/w/index.php?title=Q638244&oldid=2575081061",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575081061,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The cricoid cartilage, or simply cricoid (from the Greek krikoeides meaning \"ring-shaped\") or cricoid ring, is the only complete ring of cartilage around the trachea. It forms the back part of the voice box and functions as an attachment site for muscles, cartilages, and ligaments involved in opening and closing the airway and in producing speech."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Anatomy",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The cricoid cartilage is the only laryngeal cartilage to form a complete circle around the airway. It is smaller yet thicker and tougher than the thyroid cartilage above."
+          },
+          {
+            "type": "p",
+            "text": "It articulates superiorly with the thyroid cartilage, and the paired arytenoid cartilage. Inferiorly, the trachea attaches onto it. It occurs at the level of the C6 vertebra."
+          },
+          {
+            "type": "h",
+            "text": "Structure"
+          },
+          {
+            "type": "p",
+            "text": "The posterior part of the cricoid cartilage (cricoid lamina) is somewhat broader than the anterior and lateral part (cricoid arch). Its shape is said to resemble a signet ring."
+          },
+          {
+            "type": "h",
+            "text": "Cricoid arch"
+          },
+          {
+            "type": "p",
+            "text": "The cricoid arch is the curved and vertically narrow anterior portion of the cricoid cartilage. Anteriorly, it measures 5–7 mm superoinferiorly; it becomes wider on eithers side towards its transition into the cricoid lamina of that side."
+          },
+          {
+            "type": "p",
+            "text": "The superior margin of the cricoid arch is rather elliptical in outline; the inferior margin is nearly horizontal and circular in outline."
+          },
+          {
+            "type": "p",
+            "text": "The cricoid arch is palpable inferior to the laryngeal prominence, with an interval containing a depression (beneath which is the conus elasticus) between the two."
+          },
+          {
+            "type": "h",
+            "text": "Cricoid lamina"
+          },
+          {
+            "type": "p",
+            "text": "The cricoid lamina is the roughly quadrilateral broader and flatter posterior portion of the cricoid cartilage. It measures 2–3 cm superoposteriorly."
+          },
+          {
+            "type": "p",
+            "text": "The cricoid lamina exhibits a midline vertical ridge posteriorly; the ridge creates posterior concavities to either side."
+          },
+          {
+            "type": "h",
+            "text": "Relations"
+          },
+          {
+            "type": "p",
+            "text": "It is anatomically related to the thyroid gland; although the thyroid isthmus is inferior to it, the two lobes of the thyroid extend superiorly on each side of the cricoid as far as the thyroid cartilage above."
+          },
+          {
+            "type": "h",
+            "text": "Attachments"
+          },
+          {
+            "type": "p",
+            "text": "The thyroid cartilage and cricoid cartilage are connected medially by the median cricothyroid ligament, and postero-laterally by the cricothyroid joints."
+          },
+          {
+            "type": "p",
+            "text": "The cricoid is joined with the first tracheal ring inferiorly by the cricotracheal ligament."
+          },
+          {
+            "type": "p",
+            "text": "The cricothyroid muscle attaches to the anterior and lateral external aspects of the cricoid arch."
+          },
+          {
+            "type": "p",
+            "text": "The cricopharyngeus part of inferior pharyngeal constrictor muscle attaches onto the cricoid arch posterior to the attachment of the cricothyroid muscle."
+          },
+          {
+            "type": "h",
+            "text": "Histology"
+          },
+          {
+            "type": "p",
+            "text": "It is made of hyaline cartilage, and so can become calcified or even ossified, particularly in old age."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The function of the cricoid cartilage is to provide attachments for the cricothyroid muscle, posterior cricoarytenoid muscle and lateral cricoarytenoid muscle muscles, cartilages, and ligaments involved in opening and closing the airway and in speech production."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "When intubating a patient under general anesthesia prior to surgery, the anesthesiologist will press on the cricoid cartilage to compress the esophagus behind it so as to prevent gastric reflux from occurring: this is known as the Sellick manoeuvre. The Sellick Manoeuvre is typically only applied during a Rapid Sequence Induction (RSI), an induction technique reserved for those at high risk of aspiration."
+          },
+          {
+            "type": "p",
+            "text": "The Sellick maneuver was considered the standard of care during rapid sequence induction for many years. The American Heart Association still advocates the use of cricoid pressure during resuscitation using a bag valve mask (BVM) and during emergent oral endotracheal intubation. However, recent research increasingly suggests that cricoid pressure may not be as advantageous as once thought. The initial article by Sellick was based on a small sample size at a time when high tidal volumes, head-down positioning, and barbiturate anesthesia were the rule."
+          },
+          {
+            "type": "p",
+            "text": "Cricoid pressure may frequently be applied incorrectly. Cricoid pressure may frequently displace the esophagus laterally, instead of compressing it as described by Sellick. Several studies demonstrate some degree of glottic compression reduction in tidal volume and increase in peak pressures. Based on the current literature, the widespread recommendation that cricoid pressure be applied during every rapid sequence intubation is quickly falling out of favor."
+          },
+          {
+            "type": "p",
+            "text": "Gastric reflux could cause aspiration if this is not done considering the general anesthesia can cause relaxation of the gastroesophageal sphincter allowing stomach contents to ascend through the esophagus into the trachea."
+          },
+          {
+            "type": "p",
+            "text": "A medical procedure known as a cricoidectomy can be performed in which part or all of the cricoid cartilage is removed. This is commonly done to relieve blockages within the trachea."
+          },
+          {
+            "type": "p",
+            "text": "Fractures of the cricoid cartilage can be seen after manual strangulation also known as throttling."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "location": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q9637",
+          "name": "Larynx",
+          "ids": [
+            "larynx"
+          ]
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q629371",
+          "name": "cricothyroid ligament"
+        },
+        {
+          "wikidata": "Q261411",
+          "name": "cricothyroid muscle"
+        }
+      ]
+    }
+  }
+}

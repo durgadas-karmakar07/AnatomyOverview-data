@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "id": "Q16331",
+  "name": "Ethmoid bone",
+  "structures": [
+    "ethmoid-bone"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Ethmoid bone",
+      "url": "https://en.wikipedia.org/w/index.php?title=Ethmoid_bone&oldid=1381765570",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Ethmoid_bone&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1381765570,
+      "revisionDate": "2026-10-24T17:34:24Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Ethmoid bone",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Ethmoid_bone&oldid=9576043",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Ethmoid_bone&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 9576043,
+      "revisionDate": "2024-06-01T18:37:44Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q16331",
+      "url": "https://www.wikidata.org/w/index.php?title=Q16331&oldid=2575074554",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575074554,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The ethmoid bone (from Ancient Greek: ἡθμός, romanized: hēthmós, lit. 'sieve') is an unpaired bone in the skull that separates the nasal cavity from the brain. It is located at the roof of the nose, between the two orbits. The cubical (cube-shaped) bone is lightweight due to a spongy construction. The ethmoid bone is one of the bones that make up the orbit of the eye."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The ethmoid bone (from Greek ethmos, \"sieve\") is a bone in the skull that separates the nasal cavity from the brain. As such, it is located at the roof of the nose, between the two orbits. The cubical bone is lightweight due to a spongy construction."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The ethmoid bone is an anterior cranial bone located between the eyes. It contributes to the medial wall of the orbit, the nasal cavity, and the nasal septum. The ethmoid has three parts: cribriform plate, ethmoidal labyrinth, and perpendicular plate. The cribriform plate forms the roof of the nasal cavity and also contributes to formation of the anterior cranial fossa, the ethmoidal labyrinth consists of a large mass on either side of the perpendicular plate, and the perpendicular plate forms the superior two-thirds of the nasal septum. Between the orbital plate and the nasal conchae are the ethmoidal sinuses or ethmoidal air cells, which are a variable number of small cavities in the lateral mass of the ethmoid."
+          },
+          {
+            "type": "h",
+            "text": "Articulations"
+          },
+          {
+            "type": "p",
+            "text": "The ethmoid articulates with thirteen bones:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "two bones of the neurocranium—the frontal, and the sphenoid (at the sphenoidal body and at the sphenoidal conchae).",
+              "eleven bones of the viscerocranium—two nasal bones, two maxillae, two lacrimals, two palatines, two inferior nasal conchae, and the vomer."
+            ]
+          },
+          {
+            "type": "h",
+            "text": "Borders"
+          },
+          {
+            "type": "p",
+            "text": "The ethmoid bone anatomically separates the respiratory and inter cranial compartments, bordered superiorly by the frontal bone and inferiorly by the perpendicular plate meeting the vomer and septal cartilage. It articulates anteriorly with the nasal bones and maxilla, posteriorly with the sphenoid bone, and laterally via the lamina papyracea to form the medial walls of the orbits."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": "Parts",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The ethmoid bone is made up of four parts:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "the horizontal Cribriform plate (lamina cribrosa), part of the cranial base",
+              "the vertical Perpendicular plate (lamina perpendicularis), which is part of the nasal septum",
+              "the two lateral masses or labyrinths."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "Head trauma or insult (such as a blow to the head) can shear off the olfactory nerves that pass though the ethmoid bone and cause anosmia, an irreversible loss of the sense of smell and a great reduction in the sense of taste (because most of this depends on smell). This not only deprives life of some of its pleasures, but can also be dangerous, as when a person fails to smell smoke, gas, or spoiled food."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The ethmoid is ossified in the cartilage of the nasal capsule by three centers: one for the perpendicular plate, and one for each labyrinth."
+          },
+          {
+            "type": "p",
+            "text": "The labyrinths are first developed, ossific granu. At birth, the bone consists of the two labyrinths, which are small and ill-developed. During the first year after birth, the perpendicular plate and crista galli begin to ossify from a single center, and are joined to the labyrinths about the beginning of the second year."
+          },
+          {
+            "type": "p",
+            "text": "The cribriform plate is ossified partly from the perpendicular plate and partly from the labyrinths."
+          },
+          {
+            "type": "p",
+            "text": "The development of the ethmoidal cells begins during fetal life."
+          },
+          {
+            "type": "p",
+            "text": "The ethmoid forms from the fusion of four distinct ossification centers—the cribriform plate, the mesethmoid, and paired ectethmoids."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Role in magnetoception"
+          },
+          {
+            "type": "p",
+            "text": "Some birds and other migratory animals have deposits of biological magnetite in their ethmoid bones which allow them to sense the direction of the Earth's magnetic field. Humans have a similar magnetite deposit (ferric iron), but it is believed to be vestigial."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Fracture of the lamina papyracea, the lateral plate of the ethmoid labyrinth bone, permits communication between the nasal cavity and the orbit on the same side of the body through the inferomedial orbital wall, resulting in orbital emphysema. Increased pressure within the nasal cavity, as seen during sneezing, for example, leads to temporary exophthalmos."
+          },
+          {
+            "type": "p",
+            "text": "The porous fragile nature of the ethmoid bone makes it particularly susceptible to fractures. The ethmoid is usually fractured from an upward force to the nose. This could occur by hitting the dashboard in a car crash or landing on the ground after a fall. The ethmoid fracture can produce bone fragments that penetrate the cribriform plate. This trauma can lead to a leak of cerebrospinal fluid into the nasal cavity. These openings allow opportunistic bacteria within the nasal cavity to enter the sterile environment of the central nervous system (CNS), which can lead to meningitis or intracranial abscess."
+          },
+          {
+            "type": "p",
+            "text": "An ethmoid fracture can also sever the olfactory nerve. This injury results in anosmia (loss of smell). A reduction in the ability to taste is also a side effect because it is based so heavily on smell. This injury is not fatal, but can be dangerous, as when a person fails to smell smoke, gas, or spoiled food. In fact, older people with anosmia were more than four times as likely to die in five years compared to those with a healthy sense of smell."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q16295",
+          "name": "Frontal bone",
+          "ids": [
+            "frontal-bone"
+          ]
+        },
+        {
+          "wikidata": "Q552439",
+          "name": "Inferior nasal concha bone",
+          "ids": [
+            "inferior-nasal-concha-bone-left",
+            "inferior-nasal-concha-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q212721",
+          "name": "Lacrimal bone",
+          "ids": [
+            "lacrimal-bone-left",
+            "lacrimal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q182895",
+          "name": "Maxilla",
+          "ids": [
+            "maxilla-left",
+            "maxilla-right"
+          ]
+        },
+        {
+          "wikidata": "Q38155",
+          "name": "Nasal bone",
+          "ids": [
+            "nasal-bone-left",
+            "nasal-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q500634",
+          "name": "nasal septum"
+        },
+        {
+          "wikidata": "Q237632",
+          "name": "Palatine bone",
+          "ids": [
+            "palatine-bone-left",
+            "palatine-bone-right"
+          ]
+        },
+        {
+          "wikidata": "Q16321",
+          "name": "Sphenoid bone",
+          "ids": [
+            "sphenoid-bone"
+          ]
+        },
+        {
+          "wikidata": "Q193527",
+          "name": "Vomer",
+          "ids": [
+            "vomer"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "id": "Q629460",
+  "name": "Coronary sinus",
+  "structures": [
+    "coronary-sinus"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Coronary sinus",
+      "url": "https://en.wikipedia.org/w/index.php?title=Coronary_sinus&oldid=1387369566",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Coronary_sinus&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387369566,
+      "revisionDate": "2026-11-23T17:28:28Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q629460",
+      "url": "https://www.wikidata.org/w/index.php?title=Q629460&oldid=2575100225",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575100225,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The coronary sinus (from Latin corona 'crown') is the largest vein of the heart. It drains over half of the deoxygenated blood from the heart muscle into the right atrium. It begins on the backside of the heart, in between the left atrium, and left ventricle; it begins at the junction of the great cardiac vein, and oblique vein of the left atrium. It receives multiple tributaries. It passes across the backside of the heart along a groove between left atrium and left ventricle, then drains into the right atrium at the orifice of the coronary sinus (which is usually guarded by the valve of coronary sinus)."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Origin"
+          },
+          {
+            "type": "p",
+            "text": "The coronary sinus arises upon the posterior aspect of the heart between the left atrium, and left ventricle. The coronary sinus commences at the union of the great cardiac vein, and the oblique vein of the left atrium. The origin of the coronary sinus is marked by the Vieussens valve of the coronary sinus which is situated at the endpoint of the great cardiac vein."
+          },
+          {
+            "type": "h",
+            "text": "Course"
+          },
+          {
+            "type": "p",
+            "text": "The coronary sinus runs transversely in the left atrioventricular groove (coronary sulcus) on the posterior aspect of the heart. The sinus, before entering the right atrium, is considerably dilated - nearly to the size of the end of the little finger."
+          },
+          {
+            "type": "h",
+            "text": "Fate"
+          },
+          {
+            "type": "p",
+            "text": "The coronary sinus drains through the posterior wall of right atrium at the orifice of the coronary sinus. This orifice is located at the posteroinferior aspect of the right atrium, just medial and to the left of the orifice of inferior vena cava, and between the inferior vena cava and the right atrioventricular orifice/tricuspid valve. The orifice is usually guarded by the valve of coronary sinus (a thin, crescent-shaped valve located on the anteroinferior part of the opening into the right atrium)."
+          },
+          {
+            "type": "h",
+            "text": "Tributaries"
+          },
+          {
+            "type": "p",
+            "text": "The coronary sinus receives blood mainly from the small, middle, great, and oblique cardiac veins. It also receives blood from the left marginal vein and the left posterior ventricular vein."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Great cardiac vein (runs upwards in the anterior interventricular sulcus to the left atrioventricular groove to form the coronary sinus;",
+              "Middle cardiac vein (ascends posterior interventricular sulcus to drain into coronary sinus);",
+              "Small cardiac vein (accompanies right coronary artery in the right atrioventricular groove to drain into the right side of the coronary sinus;",
+              "Posterior vein of left ventricle (accompanies the left marginal artery, ascends the posterior wall of left ventricle to drain into the coronary sinus);",
+              "Oblique vein of left atrium."
+            ]
+          },
+          {
+            "type": "p",
+            "text": "All veins that empty into the coronary sinus except for the oblique vein of the left atrium have valves at their junction with the coronary sinus."
+          },
+          {
+            "type": "p",
+            "text": "The anterior cardiac veins do not drain into the coronary sinus but drain directly into the right atrium. Some small veins known as Thebesian veins drain directly into any of the four chambers of the heart."
+          },
+          {
+            "type": "h",
+            "text": "Microanatomy"
+          },
+          {
+            "type": "p",
+            "text": "The wall of the coronary sinus is partly muscular."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The coronary sinus is responsible for venous return of about 55% of the cardiac blood supply."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Electrodes can be inserted into and through the coronary sinus to study the electrophysiology of the heart. This includes for a coronary sinus electrogram. The coronary sinus connects directly with the right atrium. It will dilate as a result of any condition that causes elevated right atrial pressure, such as pulmonary hypertension. Dilated coronary sinus is also seen in some congenital cardiovascular conditions, such as persistent left superior vena cava, and total anomalous pulmonary venous return."
+          },
+          {
+            "type": "p",
+            "text": "In Cardiac Resynchronization Therapy (CRT) procedures, a critical step involves the insertion of a pacing lead into the coronary vein system. However, the anatomical configuration of the coronary sinus (CS) exhibits significant variability, necessitating that cardiologists assess and evaluate its characteristics during the procedure. Complications may arise when tactical decisions must be made before the endovascular implantation of the left ventricular electrode, which can be challenging due to the unique anatomical features of the CS."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1652353",
+          "name": "Right atrium",
+          "ids": [
+            "right-atrium"
+          ]
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1652353",
+          "name": "Right atrium",
+          "ids": [
+            "right-atrium"
+          ]
+        }
+      ]
+    }
+  }
+}

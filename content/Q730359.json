@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "id": "Q730359",
+  "name": "Coracobrachialis muscle",
+  "structures": [
+    "coracobrachialis-muscle-left",
+    "coracobrachialis-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Coracobrachialis muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Coracobrachialis_muscle&oldid=1378219774",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Coracobrachialis_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1378219774,
+      "revisionDate": "2026-10-03T15:09:47Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q730359",
+      "url": "https://www.wikidata.org/w/index.php?title=Q730359&oldid=2574376802",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574376802,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The coracobrachialis muscle is a muscle in the upper medial part of the arm. It is located within the anterior compartment of the arm. It originates from the coracoid process of the scapula; it inserts onto the middle of the medial aspect of the body of the humerus. It is innervated by the musculocutaneous nerve. It acts to adduct and flex the arm."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Origin"
+          },
+          {
+            "type": "p",
+            "text": "Coracobrachialis muscle arises from the (deep surface of the) apex of the coracoid process of the scapula (a common origin with the short head of the biceps brachii). It additionally also arises from the proximal portion of tendon of origin of the biceps brachii muscle."
+          },
+          {
+            "type": "h",
+            "text": "Insertion"
+          },
+          {
+            "type": "p",
+            "text": "It is inserted (by means of a flat tendon) into an impression at the middle of the medial border of the body of the humerus (shaft of the humerus) between the attachments of the medial head of the triceps brachii and the brachialis."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Coracobrachialis muscle is perforated by and innervated by the musculocutaneous nerve, which arises from the anterior division of the upper trunk (C5, C6) and middle trunk (C7) of the brachial plexus."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The coracobrachialis muscle has been classified into distinct superficial and deep layers. In 16% of individuals the muscle is fully divided into these layers, in 8% of individuals there is incomplete separation, and in the 76% there is no discernible separation of the layers."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The coracobrachialis is functionally insignificant. It is a weak flexor and adductor of the arm at the glenohumeral joint (shoulder joint)."
+          },
+          {
+            "type": "p",
+            "text": "It additionally also resists deviation of the arm from the frontal plane during abduction."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The overuse of the coracobrachialis can lead to stiffening of the muscle. Common causes of injury include chest workouts or activities that require one to press the arm very tight towards the body, e.g. work on the rings in gymnastics."
+          },
+          {
+            "type": "p",
+            "text": "Symptoms of overuse or injury are pain in the arm and shoulder, radiating down to the back of the hand. In more severe cases, the musculocutaneous nerve can get trapped, causing disturbances in sensation to the skin on the radial part of the forearm and weakened flexion of the elbow, as the nerve also supplies the biceps brachii and brachialis muscles."
+          },
+          {
+            "type": "p",
+            "text": "Rupture of the coracobrachialis muscle is extremely rare. Very few case reports exist in the literature, and it is reported to be caused by direct trauma to the contracted muscle. Avulsion of the muscle's origin from the coracoid as a result of indirect forces is even more unusual."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q905716",
+          "name": "coracoid process"
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q66572351",
+          "name": "anteromedial surface of humerus"
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28792065",
+          "name": "adduction of the arm at the shoulder joint"
+        },
+        {
+          "wikidata": "Q28792025",
+          "name": "flexion of the arm at the shoulder joint"
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q707098",
+          "name": "Anterior circumflex humeral artery",
+          "ids": [
+            "anterior-circumflex-humeral-artery-left",
+            "anterior-circumflex-humeral-artery-right"
+          ]
+        },
+        {
+          "wikidata": "Q503643",
+          "name": "Brachial artery",
+          "ids": [
+            "brachial-artery-left",
+            "brachial-artery-right"
+          ]
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1758126",
+          "name": "Musculocutaneous nerve",
+          "ids": [
+            "musculocutaneous-nerve-left",
+            "musculocutaneous-nerve-right"
+          ]
+        }
+      ]
+    }
+  }
+}

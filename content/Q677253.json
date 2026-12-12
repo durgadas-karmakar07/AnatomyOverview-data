@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "id": "Q677253",
+  "name": "Sigmoid colon",
+  "structures": [
+    "sigmoid-colon"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Sigmoid colon",
+      "url": "https://en.wikipedia.org/w/index.php?title=Sigmoid_colon&oldid=1387366607",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Sigmoid_colon&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387366607,
+      "revisionDate": "2026-11-23T17:08:43Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q677253",
+      "url": "https://www.wikidata.org/w/index.php?title=Q677253&oldid=2575070104",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575070104,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The sigmoid colon (or pelvic colon) is the part of the large intestine that is closest to the rectum and anus. It forms a loop that averages about 35–40 centimetres (14–16 in) in length. The loop is typically shaped like a Greek letter sigma (ς) or Latin letter S (thus sigma + -oid). This part of the colon normally lies within the pelvis, but due to its freedom of movement it is liable to be displaced into the abdominal cavity."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The sigmoid colon begins at the superior aperture of the lesser pelvis, where it is continuous with the iliac colon, and passes transversely across the front of the sacrum to the right side of the pelvis."
+          },
+          {
+            "type": "p",
+            "text": "It then curves on itself and turns toward the left to reach the middle line at the level of the third piece of the sacrum, where it bends downward and ends in the rectum."
+          },
+          {
+            "type": "p",
+            "text": "Its function is to expel solid and gaseous waste from the gastrointestinal tract. The curving path it takes toward the anus allows it to store gas in the superior arched portion, enabling the colon to expel gas without excreting feces simultaneously."
+          },
+          {
+            "type": "h",
+            "text": "Coverings"
+          },
+          {
+            "type": "p",
+            "text": "The sigmoid colon is completely surrounded by peritoneum (and thus is not retroperitoneal), which forms a mesentery (sigmoid mesocolon), which diminishes in length from the center toward the ends of the loop, where it disappears, so that the loop is fixed at its junctions with the iliac colon and rectum, but enjoys a considerable range of movement in its central portion."
+          },
+          {
+            "type": "h",
+            "text": "Relations"
+          },
+          {
+            "type": "p",
+            "text": "Behind the sigmoid colon are the external iliac vessels, ovary, obturator nerve, the left piriformis, and left sacral plexus of nerves."
+          },
+          {
+            "type": "p",
+            "text": "In front, it is separated from the bladder in the male, and the uterus in the female, by some coils of the small intestine."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Pelvic splanchnic nerves are the primary source for parasympathetic innervation. Lumbar splanchnic nerves provide sympathetic innervation via the inferior mesenteric ganglion."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Diverticulosis often occurs in the sigmoid colon in association with increased intraluminal pressure and focal weakness in the colonic wall. It is a common cause of hematochezia."
+          },
+          {
+            "type": "p",
+            "text": "Volvulus occurs when a portion of the bowel twists around its mesentery, which can lead to obstruction and infarction. Volvulus in the elderly commonly occurs in the sigmoid colon, whereas in infants and children it is more likely to occur in the midgut. This may correct itself spontaneously or the rotation may continue until the blood supply of the gut is cut off completely."
+          },
+          {
+            "type": "p",
+            "text": "There are pioneering sonographic examinations to assess the sigmoid colon mesentery in living fetuses."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q707384",
+          "name": "Inferior mesenteric artery",
+          "ids": [
+            "inferior-mesenteric-artery"
+          ]
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q6029368",
+          "name": "inferior mesenteric ganglion"
+        },
+        {
+          "wikidata": "Q937076",
+          "name": "spinal nerve"
+        }
+      ]
+    },
+    "connectsWith": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q2562565",
+          "name": "Descending colon",
+          "ids": [
+            "descending-colon"
+          ]
+        },
+        {
+          "wikidata": "Q158716",
+          "name": "rectum"
+        }
+      ]
+    }
+  }
+}

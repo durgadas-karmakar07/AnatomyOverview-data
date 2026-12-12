@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "id": "Q535352",
+  "name": "Pulmonary veins",
+  "structures": [
+    "pulmonary-veins"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Pulmonary vein",
+      "url": "https://en.wikipedia.org/w/index.php?title=Pulmonary_vein&oldid=1387367334",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Pulmonary_vein&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387367334,
+      "revisionDate": "2026-11-23T17:14:05Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Pulmonary vein",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Pulmonary_vein&oldid=11034042",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Pulmonary_vein&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 11034042,
+      "revisionDate": "2026-10-18T13:13:34Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q535352",
+      "url": "https://www.wikidata.org/w/index.php?title=Q535352&oldid=2575076874",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575076874,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The pulmonary veins are the veins that transfer oxygenated blood from the lungs to the heart. The largest pulmonary veins are the four main pulmonary veins, two from each lung that drain into the left atrium of the heart. The pulmonary veins are part of the pulmonary circulation."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "In pulmonary circulation, the vein which carries oxygenated blood from lungs to the heart is pulmonary vein. Unlike ordinary veins which bring the deoxygenated blood from heart to purify upto the lungs, the pulmonary veins do the opposite."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "There are four main pulmonary veins, two from each lung – an inferior and a superior main vein, emerging from each hilum. The main pulmonary veins receive blood from three or four feeding veins in each lung, and drain into the left atrium. The peripheral feeding veins do not follow the bronchial tree. They run between the pulmonary segments from which they drain the blood."
+          },
+          {
+            "type": "p",
+            "text": "At the root of the lung, the right superior pulmonary vein lies in front of and a little below the pulmonary artery; the inferior is situated at the lowest part of the lung hilum. Behind the pulmonary artery is the bronchus. The right main pulmonary veins (contains oxygenated blood) pass behind the right atrium and superior vena cava; the left in front of the descending thoracic aorta."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Occasionally the three lobar veins on the right side remain separate, and not infrequently the two left lobar veins end by a common opening into the left atrium. Therefore, the number of pulmonary veins opening into the left atrium can vary between three and five in the healthy population."
+          },
+          {
+            "type": "p",
+            "text": "The two left lobar veins may be united as a single pulmonary vein in about 25% of people; the two right veins may be united in about 3%."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The pulmonary veins play an essential role in respiration, by receiving blood that has been oxygenated in the alveoli and returning it to the left atrium."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "As part of the pulmonary circulation they carry oxygenated blood back to the heart, as opposed to the veins of the systemic circulation which carry deoxygenated blood. By definition, a vein is a blood vessel that carries blood to the heart, whether oxygenated or deoxygenated."
+          },
+          {
+            "type": "p",
+            "text": "A groundbreaking study published in 1998 identified the pulmonary vein as the predominant trigger for atrial fibrillation. Atrial fibrillation frequently results from bursts of tachycardia that originate in muscle bundles extending from the atrium to the pulmonary veins. Pulmonary vein anatomy is highly variable among atrial fibrillation patients. Pulmonary vein isolation by transcatheter ablation can restore sinus rhythm. As atrial fibrillation becomes more persistent, the junction between the pulmonary veins and the left atrium becomes less of an initiator and the left atrium becomes an independent source of arrhythmias. Pulmonary vein isolation ablation technology has used thermal methods (radiofrequency ablation or cryoablation), which can damage adjacent tissues, notably the esophagus, lung or phrenic nerve. Electroporation, however, eliminates the risk of thermal damage. Atrial fibrillation most often recurs after ablation because of pulmonary vein reconnection."
+          },
+          {
+            "type": "p",
+            "text": "On chest X-ray, the diameters of pulmonary veins increases from upper to lower lobes, from 3 mm at the first intercoastal space, to 6 mm just above the diaphragm."
+          },
+          {
+            "type": "p",
+            "text": "A rare genetic defect of the pulmonary veins can cause them to drain into the pulmonary circulation in whole or in part, this is known as a total anomalous pulmonary venous connection (or drainage), or partial anomalous pulmonary connection, respectively."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1989441",
+          "name": "Left atrium",
+          "ids": [
+            "left-atrium"
+          ]
+        }
+      ]
+    }
+  }
+}

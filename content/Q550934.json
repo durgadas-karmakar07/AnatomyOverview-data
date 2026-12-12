@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "id": "Q550934",
+  "name": "Putamen",
+  "structures": [
+    "putamen-left",
+    "putamen-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Putamen",
+      "url": "https://en.wikipedia.org/w/index.php?title=Putamen&oldid=1388806192",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Putamen&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1388806192,
+      "revisionDate": "2026-11-30T05:06:23Z",
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The putamen (from Latin, meaning \"nutshell\") is a subcortical nucleus with a rounded structure, in the basal ganglia nuclear group. It is located at the base of the forebrain and above the midbrain."
+          },
+          {
+            "type": "p",
+            "text": "The putamen and caudate nucleus together form the dorsal striatum. Through various pathways, the putamen is connected to the substantia nigra, the globus pallidus, the claustrum, and the thalamus, in addition to many regions of the cerebral cortex. A primary function of the putamen is to regulate movements at various stages such as in preparation and execution; and to influence various types of learning. It employs GABA, acetylcholine, and enkephalin to perform its functions. The putamen also plays a role in neurodegenerative diseases, such as Parkinson's disease."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Anatomy",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The putamen is a structure in the forebrain. Along with the caudate nucleus it forms the dorsal striatum. The caudate and putamen contain the same types of neurons and circuits – many neuroanatomists consider the dorsal striatum to be a single structure, divided into two parts by a large fiber tract, the internal capsule, passing through the middle. The putamen, together with the globus pallidus, makes up the lentiform nucleus. The putamen is the outermost portion of the basal ganglia. These are a group of nuclei in the brain that are interconnected with the cerebral cortex, thalamus, and brainstem. The basal ganglia include the striatum, substantia nigra, nucleus accumbens, and the subthalamic nucleus."
+          },
+          {
+            "type": "p",
+            "text": "In mammals, the basal ganglia are associated with motor control, cognition, emotions, learning, and domain-general functions important for executive functioning as well as support for domain-specific languages. The basal ganglia are located bilaterally and have rostral and caudal divisions. The putamen is located in the rostral division as part of the striatum. The basal ganglia receives input from the cerebral cortex via the striatum."
+          },
+          {
+            "type": "h",
+            "text": "Caudate nucleus"
+          },
+          {
+            "type": "p",
+            "text": "The caudate works with the putamen to receive the input from the cerebral cortex. Collectively, they can be considered the \"entrance\" to the basal ganglia. Projections from the putamen reach the caudate directly via the caudolenticular grey bridges. The putamen and caudate are jointly connected with the substantia nigra, however the caudate outputs more densely to the substantia nigra pars reticulata while the putamen sends more afferents to the internal globus pallidus."
+          },
+          {
+            "type": "h",
+            "text": "Substantia nigra"
+          },
+          {
+            "type": "p",
+            "text": "The substantia nigra contains two parts: the substantia nigra pars compacta (SNpc) and the substantia nigra pars reticulata (SNpr). The SNpc obtains input from the putamen and caudate, and sends information back. The SNpr also obtains input from the putamen and caudate. However, it sends the input outside the basal ganglia to control head and eye movements. The SNpc produces dopamine, which is crucial for movements. The SNpc degenerates during Parkinson's disease."
+          },
+          {
+            "type": "h",
+            "text": "Globus pallidus"
+          },
+          {
+            "type": "p",
+            "text": "The globus pallidus contains two parts: the external globus pallidus (GPe) and the internal globus pallidus (GPi). Both regions acquire input from the putamen and caudate and communicate with the subthalamic nucleus. However, mostly the GPi sends GABAergic inhibitory output to the thalamus. The GPi also sends projections to parts of the midbrain, which have been assumed to affect posture control."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Physiology",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Types of pathways"
+          },
+          {
+            "type": "p",
+            "text": "The putamen (and striatum in general) has numerous, parallel circuits that allow for cortico-subcortico-cortico communication loops. These have been described, broadly, as the direct, indirect, and hyper direct pathways. GABAergic projections of the putamen have an inhibitory effect on the thalamus. Thalamic projections from the centromedian and parafascicular nuclei have an excitatory effect on the putamen. Unlike the thalamus, which has broad reciprocal connectivity, cortical projections with the putamen are afferent, thus sending information as opposed to receiving it. Cortical communication is accomplished via multi-fiber pathways as outlined previously (i.e. via other subcortical structures)."
+          },
+          {
+            "type": "h",
+            "text": "Dopamine"
+          },
+          {
+            "type": "p",
+            "text": "The putamen is part of the nigrostriatal pathway. The Substantia nigra pars compacta, a structure in the brainstem that contains dopaminergic neurons, releases dopamine to the dorsal striatum, which consists of the putamen and caudate nucleus. This dopamine release is highly important for motor control, involving mechanisms for movement promotion (via the Direct Pathway), as well as mechanisms for movement inhibition (via the Indirect Pathway). Striatal neurons expressing D1 type dopaminergic receptors are involved in the Direct Pathway, whereas D2 type dopaminergic receptors are expressed in striatal neurons of the Indirect Pathway."
+          },
+          {
+            "type": "p",
+            "text": "In order to control the amount of dopamine in the synaptic cleft, and the amount of dopamine binding to post synaptic terminals, presynaptic dopaminergic neurons function to reuptake the excess dopamine."
+          },
+          {
+            "type": "p",
+            "text": "The dopaminergic release to the putamen and caudate might be implicated in addictive behaviour as this release seems to play an important role in habit learning."
+          },
+          {
+            "type": "h",
+            "text": "Other neurotransmitters"
+          },
+          {
+            "type": "p",
+            "text": "The putamen also plays a role in modulation of other neurotransmitters. It releases GABA, enkephalin, substance P, and acetylcholine. It receives serotonin and glutamate."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Pathology",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Parkinson's disease"
+          },
+          {
+            "type": "p",
+            "text": "After discovering the function of the putamen, it has become apparent to neurologists that the putamen and other parts of the basal ganglia play an important role in Parkinson's disease and other diseases that involve the degeneration of neurons."
+          },
+          {
+            "type": "p",
+            "text": "Parkinson's disease is the slow and steady loss of dopaminergic neurons in substantia nigra pars compacta. In Parkinson's disease the putamen plays a key role because its inputs and outputs are interconnected to the substantia nigra and the globus pallidus. In Parkinson's disease the activity in direct pathways to interior globus pallidus decreases and activity in indirect pathways to external globus pallidus increases. It has also been noted that Parkinson's patients have a difficult time with motor planning."
+          },
+          {
+            "type": "h",
+            "text": "Other diseases and disorders"
+          },
+          {
+            "type": "p",
+            "text": "The following diseases and disorders are linked with the putamen:"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Cognitive decline in Alzheimer's disease",
+              "Huntington's disease",
+              "Wilson's disease",
+              "Dementia with Lewy bodies",
+              "Corticobasal degeneration",
+              "Tourette syndrome",
+              "Schizophrenia",
+              "Depression",
+              "Attention deficit hyperactivity disorder",
+              "Chorea",
+              "Obsessive-Compulsive Disorder",
+              "Kernicterus",
+              "Other anxiety disorders"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "facts": {}
+}

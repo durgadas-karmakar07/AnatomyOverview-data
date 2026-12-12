@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "id": "Q1427665",
+  "name": "Transversus abdominis muscle",
+  "structures": [
+    "transversus-abdominis-muscle-left",
+    "transversus-abdominis-muscle-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Transverse abdominal muscle",
+      "url": "https://en.wikipedia.org/w/index.php?title=Transverse_abdominal_muscle&oldid=1387362948",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Transverse_abdominal_muscle&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1387362948,
+      "revisionDate": "2026-11-23T16:43:00Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q1427665",
+      "url": "https://www.wikidata.org/w/index.php?title=Q1427665&oldid=2575070396",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575070396,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The transverse abdominal muscle (TVA), also known as the transverse abdominis, transversalis muscle and transversus abdominis muscle, is a muscle layer of the anterior and lateral (front and side) abdominal wall, deep to (layered below) the internal oblique muscle. It serves to compress and retain the contents of the abdomen as well as assist in exhalation."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The transverse abdominal, so called for the direction of its fibers, is the innermost of the flat muscles of the abdomen. It is positioned immediately deep to the internal oblique muscle."
+          },
+          {
+            "type": "p",
+            "text": "The transverse abdominal arises as fleshy fibers, from the lateral third of the inguinal ligament, from the anterior three-fourths of the inner lip of the iliac crest, from the inner surfaces of the cartilages of the lower six ribs, interdigitating with the diaphragm, and from the thoracolumbar fascia. It ends anteriorly in a broad aponeurosis (the Spigelian fascia), the lower fibers of which curve inferomedially (medially and downward), and are inserted, together with those of the internal oblique muscle, into the crest of the pubis and pectineal line, forming the inguinal conjoint tendon also called the aponeurotic falx. In layperson's terms, the muscle ends in the middle line of a person's abdomen."
+          },
+          {
+            "type": "p",
+            "text": "Throughout the rest of its extent the aponeurosis passes horizontally to the middle line, and is inserted into the linea alba; its upper three-fourths lie behind the rectus muscle and blend with the posterior lamella of the aponeurosis of the internal oblique; its lower fourth is in front of the rectus abdominis."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The transverse abdominal is innervated by the lower intercostal nerves (thoracoabdominal, nerve roots T7-T11), as well as the iliohypogastric nerve and the ilioinguinal nerve."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The transverse abdominal helps to compress the ribs and viscera, providing thoracic and pelvic stability. It can contract during the exhalation phase of respiration to force air out of the thorax. The transverse abdominal also helps a pregnant person to deliver a child."
+          },
+          {
+            "type": "p",
+            "text": "Without a stable spine, one aided by proper contraction of the TVA, the nervous system fails to recruit the muscles in the extremities efficiently, and functional movements cannot be properly performed. The transverse abdominal and the segmental stabilizers (e.g. the multifidi) of the spine have evolved to work in tandem."
+          },
+          {
+            "type": "p",
+            "text": "It is true that the TVA is vital to back and core health, the muscle also has the effect of pulling in what would otherwise be a protruding abdomen (hence its nickname, the \"corset muscle\"). Training the rectus abdominis muscles alone will not and can not give one a \"flat\" belly; this effect is achieved only through training the TVA. Thus, to the extent that traditional abdominal exercises (e.g. crunches) or more advanced abdominal exercises tend to \"flatten\" the belly, this is owed to the tangential training of the TVA inherent in such exercises. Recently, the transverse abdominal has become the subject of debate between biokineticists, kinesiologists, strength trainers, and physical therapists. The two positions on the muscle are (1) that the muscle is effective and capable of bracing the human core during extremely heavy lifts and (2) that it is not. Specifically, one recent systematic review has found that the baseline dysfunction of TVA cannot predict the clinical outcomes of low back pain. Similarly, another systematic review has revealed that the changes in TVA function or morphology after different nonsurgical treatments are unrelated to the improvement of pain intensity or low back pain related-disability. These findings have challenged the traditional emphasis of using TVA-targeted intervention to treat low back pain."
+          },
+          {
+            "type": "h",
+            "text": "Exercise"
+          },
+          {
+            "type": "p",
+            "text": "The most well known method of strengthening the TVA is the vacuum exercise. The TVA also (involuntarily) contracts during many lifts; it is the body's natural weight-lifting belt, stabilizing the spine and pelvis during lifting movements. It has been estimated that the contraction of the TVA and other muscles reduces the vertical pressure on the intervertebral discs by as much as 40%. Failure to engage the TVA during higher intensity lifts is dangerous and encourages injury to the spine. The TVA acts as a girdle or corset by creating hoop tension around the midsection."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "origin": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q4357062",
+          "name": "Costal cartilages",
+          "ids": [
+            "costal-cartilages"
+          ]
+        },
+        {
+          "wikidata": "Q3774464",
+          "name": "iliac crest"
+        },
+        {
+          "wikidata": "Q285715",
+          "name": "Inguinal ligament",
+          "ids": [
+            "inguinal-ligament-left",
+            "inguinal-ligament-right"
+          ]
+        },
+        {
+          "wikidata": "Q1397352",
+          "name": "Thoracolumbar fascia",
+          "ids": [
+            "thoracolumbar-fascia"
+          ]
+        }
+      ]
+    },
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q942068",
+          "name": "Linea alba",
+          "ids": [
+            "linea-alba"
+          ]
+        },
+        {
+          "wikidata": "Q220815",
+          "name": "pubic bone"
+        },
+        {
+          "wikidata": "Q1571074",
+          "name": "Pubic symphysis",
+          "ids": [
+            "pubic-symphysis"
+          ]
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q2197000",
+          "name": "exhalation"
+        },
+        {
+          "wikidata": "Q28793085",
+          "name": "raising intra-abdominal pressure"
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q5645489",
+          "name": "Subcostal artery",
+          "ids": [
+            "subcostal-artery-left",
+            "subcostal-artery-right"
+          ]
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q27056994",
+          "name": "Anterior ramus of first lumbar nerve"
+        },
+        {
+          "wikidata": "Q27057094",
+          "name": "Anterior ramus of fourth sacral nerve"
+        },
+        {
+          "wikidata": "Q27057093",
+          "name": "Anterior ramus of third sacral nerve"
+        },
+        {
+          "wikidata": "Q27058100",
+          "name": "eighth intercostal nerve"
+        },
+        {
+          "wikidata": "Q27058105",
+          "name": "eleventh intercostal nerve"
+        },
+        {
+          "wikidata": "Q1460988",
+          "name": "Ilio-inguinal nerve",
+          "ids": [
+            "ilio-inguinal-nerve-left",
+            "ilio-inguinal-nerve-right"
+          ]
+        },
+        {
+          "wikidata": "Q478619",
+          "name": "Iliohypogastric nerve",
+          "ids": [
+            "iliohypogastric-nerve-left",
+            "iliohypogastric-nerve-right"
+          ]
+        },
+        {
+          "wikidata": "Q27058102",
+          "name": "ninth intercostal nerve"
+        },
+        {
+          "wikidata": "Q27058564",
+          "name": "perineal branch of pudendal nerve"
+        },
+        {
+          "wikidata": "Q27058099",
+          "name": "seventh intercostal nerve"
+        },
+        {
+          "wikidata": "Q7630977",
+          "name": "subcostal nerve"
+        },
+        {
+          "wikidata": "Q27058103",
+          "name": "tenth intercostal nerve"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "version": 1,
+  "id": "Q9654",
+  "name": "Diaphragm",
+  "structures": [
+    "diaphragm"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "Thoracic diaphragm",
+      "url": "https://en.wikipedia.org/w/index.php?title=Thoracic_diaphragm&oldid=1388110927",
+      "authors": "https://en.wikipedia.org/w/index.php?title=Thoracic_diaphragm&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1388110927,
+      "revisionDate": "2026-11-26T17:17:07Z",
+      "importedAt": "2026-12-11"
+    },
+    "simplewiki": {
+      "name": "Simple English Wikipedia",
+      "title": "Diaphragm",
+      "url": "https://simple.wikipedia.org/w/index.php?title=Diaphragm&oldid=10251261",
+      "authors": "https://simple.wikipedia.org/w/index.php?title=Diaphragm&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 10251261,
+      "revisionDate": "2025-05-11T15:41:33Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q9654",
+      "url": "https://www.wikidata.org/w/index.php?title=Q9654&oldid=2574513764",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2574513764,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The thoracic diaphragm, or simply the diaphragm (Ancient Greek: διάφραγμα, romanized: diáphragma, lit. 'partition'), is a sheet of internal skeletal muscle in humans and other mammals that extends across the bottom of the thoracic cavity. The diaphragm is the most important muscle of respiration, and separates the thoracic cavity, containing the heart and lungs, from the abdominal cavity: as the diaphragm contracts, the volume of the thoracic cavity increases, creating a negative pressure there, which draws air into the lungs. Its high oxygen consumption is indicated by the many mitochondria and capillaries present; more than in any other skeletal muscle."
+          },
+          {
+            "type": "p",
+            "text": "The term diaphragm in anatomy, created by Gerard of Cremona, can refer to other flat structures such as the urogenital diaphragm or pelvic diaphragm, but \"the diaphragm\" generally refers to the thoracic diaphragm. In humans, the diaphragm is slightly asymmetric—its right half is higher up (superior) to the left half, since the large liver rests beneath the right half of the diaphragm."
+          },
+          {
+            "type": "p",
+            "text": "Other mammals have diaphragms, and other vertebrates such as amphibians and reptiles have diaphragm-like structures, but important details of the anatomy may vary, such as the position of the lungs in the thoracic cavity."
+          }
+        ]
+      },
+      "basic": {
+        "source": "simplewiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The diaphragm is a muscle that is at the bottom of the ribcage of mammals."
+          },
+          {
+            "type": "p",
+            "text": "When breathing in, the diaphragm pulls down so that the size of the lungs increases, allowing air to enter the lungs. When breathing out, the diaphragm rests and goes up making a dome shape, decreasing the size of the lungs and pushing air out. This increases the surface area of the air so that there is more oxygen that the lungs can hold."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Structure",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The diaphragm is an upward curved, c-shaped structure of muscle and fibrous tissue that separates the thoracic cavity from the abdomen. The superior surface of the dome forms the floor of the thoracic cavity, and the inferior surface the roof of the abdominal cavity."
+          },
+          {
+            "type": "p",
+            "text": "As a dome, the diaphragm has peripheral attachments to structures that make up the abdominal and chest walls. The muscle fibres from these attachments converge in a central tendon, which forms the crest of the dome. Its peripheral part consists of muscular fibers that take origin from the circumference of the inferior thoracic aperture and converge to be inserted into a central tendon."
+          },
+          {
+            "type": "p",
+            "text": "The muscle fibres of the diaphragm radiate outward from the central tendon. While the diaphragm is one muscle, it is composed of two distinct muscle regions: the costal, which serves as the driver in the work of breathing, and crural diaphragm, which serves as an \"anchor;\" attaching the muscle to the lower ribs and lumbar vertebrae. The costal diaphragm is further divided into ventral, medial, and dorsal costal portions."
+          },
+          {
+            "type": "p",
+            "text": "The vertebral part of the diaphragm arises from the crura and arcuate ligaments. Right crus arises from L1-L3 vertebral bodies and their intervertebral discs. Smaller left crus arises from L1, L2 vertebral bodies and their intervertebral discs. Medial arcuate ligament arises from the fascia thickening from body of L2 vertebrae to transverse process of L1 vertebrae, crossing over the body of the psoas major muscle. The lateral arcuate ligament arises from the transverse process of L1 vertebrae and is attached laterally to the 12th rib. The lateral arcuate ligament also arises from fascia thickening that covers the quadratus lumborum muscle. The median arcuate ligament arises from the fibrous parts of right and left crura where descending thoracic aorta passes behind it. No diaphragmatic muscle arises from the median arcuate ligament. Both adrenal glands lie near the diaphragmatic crus and arcuate ligament."
+          },
+          {
+            "type": "p",
+            "text": "The costal part of diaphragm arises from the lower four ribs (7 to 10) costal cartilages."
+          },
+          {
+            "type": "p",
+            "text": "The central tendon of the diaphragm is a thin but strong aponeurosis near the center of the vault formed by the muscle, closer to the front than to the back of the thorax. The central part of the tendon is attached above to pericardium. The both sides of the posterior fibres are attached to paracolic gutters (the curving of ribs before attaching to both sides of the vertebral bodies)."
+          },
+          {
+            "type": "h",
+            "text": "Openings"
+          },
+          {
+            "type": "p",
+            "text": "There are a number of openings in the diaphragm through which structures pass between the thorax and abdomen. There are three large openings — one for the aorta (aortic hiatus), one for the esophagus (esophageal hiatus), and one for the inferior vena cava (the caval opening), as well as a series of smaller openings."
+          },
+          {
+            "type": "p",
+            "text": "The inferior vena cava passes through the caval opening, a quadrilateral opening at the junction of the right and middle leaflets of the central tendon, so that its margins are tendinous. Surrounded by tendons, the opening is stretched open every time inspiration occurs. However, there has been argument that the caval opening actually constricts during inspiration. Since thoracic pressure decreases upon inspiration and draws the caval blood upwards toward the right atrium, increasing the size of the opening allows more blood to return to the heart, maximizing the efficacy of lowered thoracic pressure returning blood to the heart. The aorta does not pierce the diaphragm but rather passes behind it in between the left and right crus."
+          },
+          {
+            "type": "p",
+            "text": "There are several structures that pierce through the diaphragm, including: left phrenic nerve pierces through the central tendon, greater, lesser, and least thoracic splanchnic nerves pierces through bilateral crura, and lymphatic vessels that pierce throughout the diaphragm, especially behind the diaphragm."
+          }
+        ]
+      }
+    },
+    "bloodSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Blood supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Arteries and veins above and below the diaphragm supply and drain blood."
+          },
+          {
+            "type": "p",
+            "text": "From above, the diaphragm receives blood from branches of the internal thoracic arteries, namely the pericardiacophrenic artery and musculophrenic artery; from the superior phrenic arteries, which arise directly from the thoracic aorta; and from the lower internal intercostal arteries. From below, the inferior phrenic arteries supply the diaphragm."
+          },
+          {
+            "type": "p",
+            "text": "The diaphragm drains blood into the brachiocephalic veins, azygos veins, and veins that drain into the inferior vena cava and left suprarenal vein."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Nerve supply",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The diaphragm is primarily innervated by the phrenic nerve which is formed from the cervical nerves C3, C4 and C5. While the central portion of the diaphragm sends sensory afferents via the phrenic nerve, the peripheral portions of the diaphragm send sensory afferents via the intercostal (T5–T11) and subcostal nerves (T12)."
+          }
+        ]
+      }
+    },
+    "development": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Development",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The thoracic diaphragm develops during embryogenesis, beginning in the third week after fertilization with two processes known as transverse folding and longitudinal folding. The septum transversum, the primitive central tendon of the diaphragm, originates at the rostral pole of the embryo and is relocated during longitudinal folding to the ventral thoracic region. Transverse folding brings the body wall anteriorly to enclose the gut and body cavities. The pleuroperitoneal membrane and body wall myoblasts, from somatic lateral plate mesoderm, meet the septum transversum to close off the pericardio-peritoneal canals on either side of the presumptive esophagus, forming a barrier that separates the peritoneal and pleuropericardial cavities. Furthermore, dorsal mesenchyme surrounding the presumptive esophagus form the muscular crura of the diaphragm."
+          },
+          {
+            "type": "p",
+            "text": "Because the earliest element of the embryological diaphragm, the septum transversum, forms in the cervical region, the phrenic nerve that innervates the diaphragm originates from the cervical spinal cord (C3,4, and 5). As the septum transversum descends inferiorly, the phrenic nerve follows, accounting for its circuitous route from the upper cervical vertebrae, around the pericardium, finally to innervate the diaphragm."
+          }
+        ]
+      }
+    },
+    "variation": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Variation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The sternal portion of the muscle is sometimes wanting and more rarely defects occur in the lateral part of the central tendon or adjoining muscle fibers."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The diaphragm is the main muscle of respiration and functions in breathing. During inhalation, the diaphragm contracts and moves in the inferior direction, enlarging the volume of the thoracic cavity and reducing intra-thoracic pressure (the external intercostal muscles also participate in this enlargement), forcing the lungs to expand. In other words, the diaphragm's movement downwards creates a partial vacuum in the thoracic cavity, which forces the lungs to expand to fill the void, drawing air in the process."
+          },
+          {
+            "type": "p",
+            "text": "Cavity expansion happens in two extremes, along with intermediary forms. When the lower ribs are stabilized and the central tendon of the diaphragm is mobile, a contraction brings the insertion (central tendon) towards the origins and pushes the lower cavity towards the pelvis, allowing the thoracic cavity to expand downward. This is often called belly breathing. When the central tendon is stabilized and the lower ribs are mobile, a contraction lifts the origins (ribs) up towards the insertion (central tendon) which works in conjunction with other muscles to allow the ribs to slide and the thoracic cavity to expand laterally and upwards."
+          },
+          {
+            "type": "p",
+            "text": "When the diaphragm relaxes (moves in the superior direction), air is exhaled by elastic recoil process of the lung and the tissues lining the thoracic cavity. Assisting this function with muscular effort (called forced exhalation) involves the internal intercostal muscles used in conjunction with the abdominal muscles, which act as an antagonist paired with the diaphragm's contraction. Diaphragm dysfunction is a well-known factor associated with various complications in patients, such as prolonged respiratory failure, difficulties in weaning from mechanical ventilation, extended hospitalization, increased morbidity, and mortality. Studies have reported that a thin diaphragm leads to greater lung compliance, which can contribute to respiratory failure. Furthermore, reduction in diaphragm thickness during the early stages of disease can serve as a prognostic marker in sepsis patients, and COVID-19 patients."
+          },
+          {
+            "type": "p",
+            "text": "The diaphragm is also involved in non-respiratory functions. It helps to expel vomit, feces, and urine from the body by increasing intra-abdominal pressure, aids in childbirth, and prevents acid reflux by exerting pressure on the esophagus as it passes through the esophageal hiatus."
+          }
+        ]
+      }
+    },
+    "clinical": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Clinical significance",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "Paralysis"
+          },
+          {
+            "type": "p",
+            "text": "If either the phrenic nerve, cervical spine or brainstem is damaged, this will sever the nervous supply to the diaphragm. Litten's sign can be used to detect this on physical examination. The most common damage to the phrenic nerve is by bronchial cancer, which usually only affects one side of the diaphragm. Other causes include Guillain–Barré syndrome and systemic lupus erythematosus."
+          },
+          {
+            "type": "h",
+            "text": "Herniation"
+          },
+          {
+            "type": "p",
+            "text": "A hiatus hernia is a hernia in which parts of the lower esophagus or stomach that are normally in the abdomen pass abnormally through the diaphragm and are present in the thorax. Hernias are described as rolling, in which the hernia is beside the oesophagus, or sliding, in which the hernia directly involves the esophagus. These hernias are implicated in the development of reflux, as the different pressures between the thorax and abdomen normally act to keep pressure on the esophageal hiatus. With herniation, this pressure is no longer present, and the angle between the cardia of the stomach and the oesophagus disappears. Not all hiatus hernias cause symptoms, although almost all people with Barrett's oesophagus or oesophagitis have a hiatus hernia."
+          },
+          {
+            "type": "p",
+            "text": "Hernias may also occur as a result of congenital malformation, a congenital diaphragmatic hernia. When the pleuroperitoneal membranes fail to fuse, the diaphragm does not act as an effective barrier between the abdomen and thorax. Herniation is usually of the left, and commonly through the posterior lumbocostal triangle, although rarely through the anterior foramen of Morgagni. The contents of the abdomen, including the intestines, may be present in the thorax, which may impact development of the growing lungs and lead to hypoplasia. This condition is present in 0.8 - 5/10,000 births. A large herniation has high mortality rate, and requires immediate surgical repair."
+          },
+          {
+            "type": "h",
+            "text": "Imaging"
+          },
+          {
+            "type": "p",
+            "text": "Due to its position separating the thorax and abdomen, fluid abnormally present in the thorax, or air abnormally present in the abdomen, may collect on one side of the diaphragm. An X-ray may reveal this. Pleural effusion, in which there is fluid abnormally present between the two pleurae of the lungs, is detected by an X-ray of the chest, showing fluid collecting in the angle between the ribs and diaphragm. An X-ray may also be used to reveal a pneumoperitoneum, in which there is gas in the abdomen."
+          },
+          {
+            "type": "p",
+            "text": "An X-ray may also be used to check for herniation."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "insertion": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q5175003",
+          "name": "costal margin"
+        },
+        {
+          "wikidata": "Q405478",
+          "name": "lumbar vertebrae"
+        },
+        {
+          "wikidata": "Q196672",
+          "name": "Ribs",
+          "ids": [
+            "ribs"
+          ]
+        },
+        {
+          "wikidata": "Q578786",
+          "name": "thoracic vertebra"
+        },
+        {
+          "wikidata": "Q16359",
+          "name": "Xiphoid process",
+          "ids": [
+            "xiphoid-process"
+          ]
+        }
+      ]
+    },
+    "action": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q28793111",
+          "name": "inspiration movement"
+        }
+      ]
+    },
+    "arterialSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q6321762",
+          "name": "pericardiacophrenic artery"
+        }
+      ]
+    },
+    "venousDrainage": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q7643666",
+          "name": "superior phrenic vein"
+        }
+      ]
+    },
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q737313",
+          "name": "phrenic nerve"
+        }
+      ]
+    }
+  }
+}

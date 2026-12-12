@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "id": "Q2379958",
+  "name": "External anal sphincter",
+  "structures": [
+    "external-anal-sphincter-left",
+    "external-anal-sphincter-right"
+  ],
+  "sources": {
+    "enwiki": {
+      "name": "English Wikipedia",
+      "title": "External anal sphincter",
+      "url": "https://en.wikipedia.org/w/index.php?title=External_anal_sphincter&oldid=1389209829",
+      "authors": "https://en.wikipedia.org/w/index.php?title=External_anal_sphincter&action=history",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "revision": 1389209829,
+      "revisionDate": "2026-12-02T10:30:43Z",
+      "importedAt": "2026-12-11"
+    },
+    "wikidata": {
+      "name": "Wikidata",
+      "title": "Q2379958",
+      "url": "https://www.wikidata.org/w/index.php?title=Q2379958&oldid=2575071259",
+      "licence": "CC0 1.0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "revision": 2575071259,
+      "importedAt": "2026-12-11"
+    }
+  },
+  "sections": {
+    "overview": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": null,
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The external anal sphincter (or sphincter ani externus) is an oval tube of skeletal muscle fibers. Distally, it is adherent to the skin surrounding the margin of the anus. It exhibits a resting state of tonic contraction and also contracts during the bulbospongiosus reflex."
+          }
+        ]
+      }
+    },
+    "structure": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Anatomy",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The external anal sphincter is far more substantial than the internal anal sphincter. The proximal portion of external anal sphincter overlaps the internal anal sphincter (which terminates distally a little distance proximal to the anal orifice) superficially; where the two overlap, they are separated by the intervening conjoint longitudinal muscle."
+          },
+          {
+            "type": "h",
+            "text": "Structure"
+          },
+          {
+            "type": "p",
+            "text": "Historically, the sphincter was described as consisting of three parts (deep, superficial, and subcutaneous). This is not supported by current anatomical knowledge. Some sources still describe it in two layers, deep (or proximal) and superficial (or distal or subcutaneous)."
+          },
+          {
+            "type": "p",
+            "text": "Some of the muscles fibres decussate at the anterior midline and posterior midline, so forming an anterior commissure and posterior commissure."
+          },
+          {
+            "type": "h",
+            "text": "Attachments"
+          },
+          {
+            "type": "p",
+            "text": "The muscle attaches anteriorly onto the perineal body, and posteriorly onto the anococcygeal ligament."
+          },
+          {
+            "type": "h",
+            "text": "Histology"
+          },
+          {
+            "type": "p",
+            "text": "The sphincter consists mostly of slow twitch fibers that allow extended continuous contraction."
+          }
+        ]
+      }
+    },
+    "nerveSupply": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Innervation",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The sphincter receives innervation from the bilaterally paired inferior anal nerve (each a branch of the pudendal nerve which is derived from ventral rami of S2-S4). It may also receive additional motor innervation from the nerve to levator ani."
+          }
+        ]
+      }
+    },
+    "function": {
+      "mbbs": {
+        "source": "enwiki",
+        "heading": "Function",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "The external anal sphincter keeps feces retained inside the rectum and prevents them from coming out of the rectum involuntarily."
+          }
+        ]
+      }
+    }
+  },
+  "facts": {
+    "nerveSupply": {
+      "source": "wikidata",
+      "items": [
+        {
+          "wikidata": "Q1623349",
+          "name": "set of inferior anal nerves"
+        }
+      ]
+    }
+  }
+}
